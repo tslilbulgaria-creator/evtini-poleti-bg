@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "count": 8,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,20 @@
    "name": "Шатра MUHLER G1104, 3x3 m. Сив",
    "promo": 99.9,
    "discount": 0.535,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Уред за почистване на лице Beautifly B-Derma Basic, 0.75 W, 200 mAh, 61 kPa, 4 режима на мощност, Диамантени микрочастици, 6 сменяеми глави, Бял",
+   "promo": 22.9,
+   "discount": 0.796,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Issey Miyake L&#039;Eau d&#039;Issey Pivoine парфюм за жени 100 мл - EDT",
+   "promo": 44.9,
+   "discount": 0.573,
    "currency": "EUR"
   }
  ],
