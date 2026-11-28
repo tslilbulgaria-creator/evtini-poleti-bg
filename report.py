@@ -21,6 +21,9 @@ STATE = ROOT / "state"
 TZ = ZoneInfo("Europe/Sofia")
 
 TP_TOKEN = os.environ.get("TP_TOKEN", "")
+PS_API_USER = os.environ.get("PS_API_USER", "")
+PS_API_KEY = os.environ.get("PS_API_KEY", "")
+PS_API_URL = "https://api.profitshare.bg/"
 TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
 REPORT_CHAT_ID = os.environ.get("REPORT_CHAT_ID", "")
 FLIGHTS_CHANNEL = os.environ.get("TG_CHANNEL", "@evtini_poleti_bg")
@@ -108,6 +111,69 @@ def tp_stats(start, end, raw=False):
         return None
 
 
+def ps_request(api, params=None):
+    """Signed GET to the Profitshare affiliate API (same scheme as the official clients)."""
+    import hashlib
+    import hmac
+    from email.utils import formatdate
+    qs = ""
+    if params:
+        qs = "/?" + urllib.parse.unquote(urllib.parse.urlencode(params))
+    date = formatdate(usegmt=True)
+    sig = hmac.new(PS_API_KEY.encode(), f"GET{api}{qs}/{PS_API_USER}{date}".encode(), hashlib.sha1).hexdigest()
+    req = urllib.request.Request(PS_API_URL + api + qs, headers={
+        "Date": date, "X-PS-Client": PS_API_USER, "X-PS-Accept": "json", "X-PS-Auth": sig})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode())
+
+
+def ps_stats(start, end, raw=False):
+    """Orders and commission (EUR) from Profitshare over the period; clicks if the API offers them."""
+    if not (PS_API_USER and PS_API_KEY):
+        return None
+    out = {"orders": 0, "commission": 0.0, "approved": 0.0, "clicks": None, "by_shop": Counter()}
+    try:
+        page = 1
+        while True:
+            r = ps_request("affiliate-commissions", {"filters[date_from]": start, "filters[date_to]": end, "page": page})
+            if raw and page == 1:
+                print("PS commissions:", str(r)[:1200])
+            res = r.get("result") or {}
+            items = res.get("commissions") or []
+            for c in items:
+                if str(c.get("order_status", "")).lower() in ("cancelled", "canceled", "rejected"):
+                    continue
+                val = sum(float(x) for x in str(c.get("items_commision_value") or "0").split("|") if x.strip())
+                out["orders"] += 1
+                out["commission"] += val
+                if str(c.get("order_status", "")).lower() == "approved":
+                    out["approved"] += val
+                out["by_shop"][str(c.get("advertiser_id"))] += 1
+            pages = int((res.get("paginator") or {}).get("totalPages") or 1)
+            if page >= pages or not items:
+                break
+            page += 1
+    except Exception as e:
+        print("profitshare commissions failed:", e)
+        return None
+    for api in ("affiliate-clicks", "affiliate-statistics"):
+        try:
+            r = ps_request(api, {"filters[date_from]": start, "filters[date_to]": end})
+            if raw:
+                print(api, str(r)[:600])
+            res = r.get("result")
+            if isinstance(res, dict):
+                for k in ("clicks", "total_clicks", "nr_clicks"):
+                    if k in res:
+                        out["clicks"] = int(res[k])
+            if out["clicks"] is not None:
+                break
+        except Exception as e:
+            if raw:
+                print(api, "not available:", e)
+    return out
+
+
 def delta(now, before):
     if now is None:
         return "—"
@@ -148,6 +214,12 @@ def build():
         shops = Counter(i["text"] for i in deals).most_common(4)
         lines.append("• חנויות: " + ", ".join(f"{s} ({n})" for s, n in shops))
     lines.append(f"• מנויים בטלגרם: {delta(cur['tg_deals'], prev.get('tg_deals'))}")
+    ps = ps_stats(since.date().isoformat(), now.date().isoformat())
+    if ps is not None:
+        if ps["clicks"] is not None:
+            lines.append(f"• הקלקות: {ps['clicks']}")
+        lines.append(f"• הזמנות: {ps['orders']}")
+        lines.append(f"• עמלות השבוע: {ps['commission']:.2f}€ (מתוכן מאושרות {ps['approved']:.2f}€)")
     lines.append("")
     lines.append("👍 פייסבוק (עוקבים)")
     for name, _, _ in FB_PAGES:
@@ -164,8 +236,6 @@ def build():
         lines.append(f"• הקלקות על טיסות: {stats['clicks']}")
         lines.append(f"• הזמנות: {stats['bookings']}")
         lines.append(f"• עמלות השבוע: {stats['profit']:.2f}€")
-    lines.append("")
-    lines.append("עמלות Profitshare: profitshare.bg ← Reports")
     return "\n".join(lines), cur
 
 
@@ -193,6 +263,7 @@ def main():
     if "--debug" in sys.argv:
         now = datetime.now(TZ)
         print(tp_stats((now - timedelta(days=7)).date().isoformat(), now.date().isoformat(), raw=True))
+        print(ps_stats((now - timedelta(days=30)).date().isoformat(), now.date().isoformat(), raw=True))
         print(build()[0])
         return
     text, cur = build()

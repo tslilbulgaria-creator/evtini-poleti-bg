@@ -36,6 +36,8 @@ jobs:
           FB_DEALS_PAGE_ID: ${{ secrets.FB_DEALS_PAGE_ID }}
           FB_DEALS_PAGE_TOKEN: ${{ secrets.FB_DEALS_PAGE_TOKEN }}
           REPORT_CHAT_ID: ${{ secrets.REPORT_CHAT_ID }}
+          PS_API_USER: ${{ secrets.PS_API_USER }}
+          PS_API_KEY: ${{ secrets.PS_API_KEY }}
           MODE: ${{ github.event.inputs.mode || 'send' }}
         run: |
           case "$MODE" in
