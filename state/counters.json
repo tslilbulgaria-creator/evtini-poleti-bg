@@ -60,8 +60,12 @@
   {
    "price": 47,
    "route_text": "Варна ⇄ Рим"
+  },
+  {
+   "price": 91,
+   "route_text": "Варна ⇄ Франкфурт"
   }
  ],
- "posts": 15,
+ "posts": 16,
  "verifies": 8
 }
