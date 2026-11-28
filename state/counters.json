@@ -44,8 +44,12 @@
   {
    "price": 69,
    "route_text": "София ⇄ Ница"
+  },
+  {
+   "price": 94,
+   "route_text": "Варна ⇄ Барселона"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 8
 }
