@@ -26,7 +26,7 @@ POSTED_FILE = STATE / "deals_posted.json"
 DAY_FILE = STATE / "deals_day.json"
 TZ = ZoneInfo("Europe/Sofia")
 
-FEED_URLS = [u for k in ("PS_FEED_URL", "PS_FEED_URL_2", "PS_FEED_URL_3", "PS_FEED_URL_4")
+FEED_URLS = [u for k in ("PS_FEED_URL", "PS_FEED_URL_2", "PS_FEED_URL_3", "PS_FEED_URL_4", "PS_FEED_URL_5")
              for u in os.environ.get(k, "").split() if u.startswith("http")]
 TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
 DEALS_CHANNEL = os.environ.get("TG_DEALS_CHANNEL") or "@evtini_oferti_bg"
