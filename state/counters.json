@@ -48,8 +48,12 @@
   {
    "price": 94,
    "route_text": "Варна ⇄ Барселона"
+  },
+  {
+   "price": 87,
+   "route_text": "Варна ⇄ Лондон"
   }
  ],
- "posts": 12,
+ "posts": 13,
  "verifies": 8
 }
