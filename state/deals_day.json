@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -71,7 +71,21 @@
    "promo": 44.9,
    "discount": 0.573,
    "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки обувки от естествена кожа ST.FLY BOMBER 4 CAMO GREEN",
+   "promo": 25.51,
+   "discount": 0.773,
+   "currency": "EUR"
+  },
+  {
+   "adv": "armadabg.eu",
+   "name": "Вечерна чанта тип клъч 20059PK",
+   "promo": 6.44,
+   "discount": 0.7,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
