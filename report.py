@@ -76,29 +76,33 @@ def tp_balance():
         return None
 
 
-def tp_stats(start, end):
-    """Clicks / bookings / profit for all programs over the period. None if the API refuses."""
+def tp_stats(start, end, raw=False):
+    """Count clicks (redirects) / bookings / profit from raw rows. None if the API refuses."""
     try:
         q = {
-            "fields": ["redirects_count", "processing_actions_count", "paid_actions_count",
-                       "processing_profit_eur_sum", "paid_profit_eur_sum"],
+            "fields": ["type", "state", "paid_profit_eur", "processing_profit_eur"],
             "filters": [{"field": "date", "op": "ge", "value": start},
-                        {"field": "date", "op": "le", "value": end}],
-            "limit": 10,
+                        {"field": "date", "op": "le", "value": end},
+                        {"field": "type", "op": "in", "value": ["redirect", "action"]}],
+            "limit": 5000,
         }
         r = http("https://api.travelpayouts.com/statistics/v1/execute_query", data=q,
                  headers={"X-Access-Token": TP_TOKEN, "Content-Type": "application/json"})
-        rows = r.get("results") or r.get("data") or []
-        if isinstance(rows, dict):
-            rows = [rows]
+        if raw:
+            print(str(r)[:1500])
+        rows = r.get("results") or r.get("data") or r.get("rows") or []
         tot = Counter()
         for row in rows:
-            for k, v in row.items():
-                try:
-                    tot[k] += float(v)
-                except (TypeError, ValueError):
-                    pass
-        return tot if tot else None
+            if row.get("type") == "redirect":
+                tot["clicks"] += 1
+            elif row.get("type") == "action" and row.get("state") != "cancelled":
+                tot["bookings"] += 1
+                for k in ("paid_profit_eur", "processing_profit_eur"):
+                    try:
+                        tot["profit"] += float(row.get(k) or 0)
+                    except (TypeError, ValueError):
+                        pass
+        return tot
     except Exception as e:
         print("tp stats failed:", e)
         return None
@@ -156,11 +160,10 @@ def build():
         ch = f" ({'+' if bal - pb >= 0 else ''}{bal - pb:.2f}€ השבוע)" if pb is not None else ""
         lines.append(f"• יתרה: {bal:.2f}€{ch}")
     stats = tp_stats(since.date().isoformat(), now.date().isoformat())
-    if stats:
-        lines.append(f"• הקלקות: {int(stats.get('redirects_count', 0))}")
-        lines.append(f"• הזמנות: {int(stats.get('processing_actions_count', 0) + stats.get('paid_actions_count', 0))}")
-        prof = stats.get("processing_profit_eur_sum", 0) + stats.get("paid_profit_eur_sum", 0)
-        lines.append(f"• עמלות השבוע: {prof:.2f}€")
+    if stats is not None:
+        lines.append(f"• הקלקות על טיסות: {stats['clicks']}")
+        lines.append(f"• הזמנות: {stats['bookings']}")
+        lines.append(f"• עמלות השבוע: {stats['profit']:.2f}€")
     lines.append("")
     lines.append("עמלות Profitshare: profitshare.bg ← Reports")
     return "\n".join(lines), cur
@@ -168,9 +171,9 @@ def build():
 
 def main():
     if "--debug" in sys.argv:
-        print(http("https://api.travelpayouts.com/statistics/v1/get_fields_list", headers={"X-Access-Token": TP_TOKEN}))
         now = datetime.now(TZ)
-        print(tp_stats((now - timedelta(days=7)).date().isoformat(), now.date().isoformat()))
+        print(tp_stats((now - timedelta(days=7)).date().isoformat(), now.date().isoformat(), raw=True))
+        print(build()[0])
         return
     text, cur = build()
     print(text)
