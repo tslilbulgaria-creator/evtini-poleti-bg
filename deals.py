@@ -64,6 +64,20 @@ def log(*a):
     print(datetime.now(TZ).strftime("%H:%M:%S"), *a, flush=True)
 
 
+
+def log_post(kind, text, price):
+    """Append to state/post_log.json (kept 60 days) - used by the weekly report."""
+    path = STATE / "post_log.json"
+    try:
+        items = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    except Exception:
+        items = []
+    now = datetime.now(TZ)
+    items.append({"t": now.isoformat(timespec="minutes"), "kind": kind, "text": text, "price": price})
+    cutoff = (now - timedelta(days=60)).isoformat()
+    items = [i for i in items if i["t"] >= cutoff]
+    path.write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding="utf-8")
+
 def load(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -354,6 +368,7 @@ def run(debug=False):
             posted[key_of(p)] = {"at": now.isoformat(), "promo": p["promo"]}
             day["count"] += 1
             day["posted"].append({k: p[k] for k in ("adv", "name", "promo", "discount", "currency")})
+            log_post("deal", p["adv"], p["promo"])
 
     if not day["teaser"] and now.hour >= TEASER_HOUR and FLIGHTS_CHANNEL and not DRY_RUN:
         try:

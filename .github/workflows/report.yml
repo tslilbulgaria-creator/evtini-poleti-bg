@@ -1,0 +1,55 @@
+name: Weekly report
+
+on:
+  schedule:
+    - cron: "40 16 * * 0"   # Sunday ~19:00 Sofia
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "send / print / debug / chats"
+        default: print
+
+permissions:
+  contents: write
+
+concurrency:
+  group: report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Report
+        env:
+          TP_TOKEN: ${{ secrets.TP_TOKEN }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
+          TG_DEALS_CHANNEL: ${{ secrets.TG_DEALS_CHANNEL }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_DEALS_PAGE_ID: ${{ secrets.FB_DEALS_PAGE_ID }}
+          FB_DEALS_PAGE_TOKEN: ${{ secrets.FB_DEALS_PAGE_TOKEN }}
+          REPORT_CHAT_ID: ${{ secrets.REPORT_CHAT_ID }}
+          MODE: ${{ github.event.inputs.mode || 'send' }}
+        run: |
+          case "$MODE" in
+            chats) python deals.py --chats ;;
+            debug) python report.py --debug ;;
+            print) python report.py --print ;;
+            *) python report.py ;;
+          esac
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "deal-bot"
+          git config user.email "deal-bot@users.noreply.github.com"
+          git add state/ || true
+          git diff --cached --quiet || git commit -q -m "report state [skip ci]"
+          git pull --rebase -q || true
+          git push -q || true

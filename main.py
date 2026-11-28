@@ -78,6 +78,20 @@ def http_multipart(url, fields, file_field, filename, content, mime="image/jpeg"
     return _open(req, timeout)
 
 
+
+def log_post(kind, text, price):
+    """Append to state/post_log.json (kept 60 days) - used by the weekly report."""
+    path = STATE / "post_log.json"
+    try:
+        items = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    except Exception:
+        items = []
+    now = datetime.now(TZ)
+    items.append({"t": now.isoformat(timespec="minutes"), "kind": kind, "text": text, "price": price})
+    cutoff = (now - timedelta(days=60)).isoformat()
+    items = [i for i in items if i["t"] >= cutoff]
+    path.write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding="utf-8")
+
 def load(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -602,6 +616,7 @@ def run():
         posted_now += 1
         counters["posts"] += 1
         log(f"POSTED {deal['route']} {deal['price']}€")
+        log_post("flight", counters["deals"][-1]["route_text"], deal["price"])
 
     # Never let the channel go quiet: fallback post if nothing went out for a while
     last_at = max((datetime.fromisoformat(v["at"]) for v in posted.values()), default=None)
@@ -623,6 +638,8 @@ def run():
                                           "price": deal["price"]})
                 counters["posts"] += 1
             log(f"POSTED (filler) {deal['route']} {deal['price']}€")
+            if not C.DRY_RUN:
+                log_post("flight", counters["deals"][-1]["route_text"], deal["price"])
             break
         else:
             log("filler: nothing suitable")
