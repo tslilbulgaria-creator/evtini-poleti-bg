@@ -169,7 +169,27 @@ def build():
     return "\n".join(lines), cur
 
 
+def find_owner_chat():
+    """Private chat of whoever pressed Start on the bot; remembered in state/report_chat.json."""
+    saved = load("report_chat.json", {}).get("id")
+    url = (f"https://api.telegram.org/bot{TG_BOT_TOKEN}/getUpdates?allowed_updates="
+           + urllib.parse.quote(json.dumps(["message", "my_chat_member", "channel_post"])))
+    try:
+        for u in http(url).get("result", []):
+            chat = (u.get("message") or {}).get("chat") or {}
+            if chat.get("type") == "private":
+                saved = chat["id"]
+    except Exception as e:
+        print("getUpdates failed:", e)
+    if saved:
+        (STATE / "report_chat.json").write_text(json.dumps({"id": saved}), encoding="utf-8")
+    return saved
+
+
 def main():
+    if "--chat" in sys.argv:
+        print("owner chat:", find_owner_chat())
+        return
     if "--debug" in sys.argv:
         now = datetime.now(TZ)
         print(tp_stats((now - timedelta(days=7)).date().isoformat(), now.date().isoformat(), raw=True))
@@ -179,10 +199,11 @@ def main():
     print(text)
     if "--print" in sys.argv:
         return
-    if not REPORT_CHAT_ID:
-        sys.exit("REPORT_CHAT_ID missing")
+    chat_id = REPORT_CHAT_ID or find_owner_chat()
+    if not chat_id:
+        sys.exit("No private chat yet - press Start on the bot")
     http(f"https://api.telegram.org/bot{TG_BOT_TOKEN}/sendMessage",
-         data={"chat_id": REPORT_CHAT_ID, "text": text, "disable_web_page_preview": "true"})
+         data={"chat_id": chat_id, "text": text, "disable_web_page_preview": "true"})
     (STATE / "report_last.json").write_text(json.dumps(cur, ensure_ascii=False), encoding="utf-8")
 
 
