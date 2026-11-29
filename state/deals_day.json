@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 8,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,20 @@
    "name": "Yonos Pico 1.0 25/1-4-130 - Циркулационна помпа за отопление и климатизация",
    "promo": 100.0,
    "discount": 0.528,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Въздушен охладител Beper P206RAF200, 5W, 3 скорости, Автономия 8 часа, 750 мл, LED, USB, Бял",
+   "promo": 13.5,
+   "discount": 0.824,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Инвертор 150 W",
+   "promo": 9.9,
+   "discount": 0.723,
    "currency": "EUR"
   }
  ],
