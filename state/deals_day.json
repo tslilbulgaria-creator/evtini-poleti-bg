@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -71,7 +71,21 @@
    "promo": 9.9,
    "discount": 0.723,
    "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки боти от естествена кожа ST.FLY SPACE MAN 11 4109 Beige",
+   "promo": 30.64,
+   "discount": 0.745,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Trussardi Walking in Porta Venezia - Le Vie Di Milano Collection унисекс парфюм 100 мл - EDP",
+   "promo": 55.9,
+   "discount": 0.544,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
