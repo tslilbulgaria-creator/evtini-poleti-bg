@@ -2,7 +2,7 @@ name: Scan flight deals
 
 on:
   schedule:
-    - cron: "3,18,33,48 * * * *"
+    - cron: "7 * * * *"   # hourly is enough: each run loops ~5.3h, the queued run takes over when it ends
   workflow_dispatch:
     inputs:
       mode:

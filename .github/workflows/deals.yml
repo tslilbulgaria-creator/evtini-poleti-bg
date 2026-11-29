@@ -2,7 +2,7 @@ name: Product deals
 
 on:
   schedule:
-    - cron: "20 6-19/2 * * *"   # every 2 hours, roughly 08:20-21:20 Sofia time
+    - cron: "15 6-19 * * *"   # hourly, roughly 08:15-21:15 Sofia time (posts are paced in deals.py)
   workflow_dispatch:
     inputs:
       mode:

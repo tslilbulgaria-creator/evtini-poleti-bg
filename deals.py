@@ -351,9 +351,15 @@ def run(debug=False):
         log(f"{len(cands)} candidates after filters")
         used_adv = {d.get("adv") for d in day["posted"][-3:]}
         cands.sort(key=lambda p: (p["adv"] in used_adv, -p["score"]))  # rotate shops
+        # Pace posts over the day: by hour h we may have posted at most MAX_PER_DAY * share of the window,
+        # so the channel does not use up the daily quota by early evening.
+        elapsed = (now.hour - HOUR_START + 0.5) / (HOUR_END - HOUR_START)
+        quota_now = min(MAX_PER_DAY, math.ceil(MAX_PER_DAY * elapsed))
+        run_limit = max(0, min(MAX_PER_RUN, quota_now - day["count"]))
+        log(f"pacing: {day['count']} posted today, quota so far {quota_now}, this run up to {run_limit}")
         sent = 0
         for p in cands:
-            if sent >= MAX_PER_RUN or day["count"] >= MAX_PER_DAY:
+            if sent >= run_limit or day["count"] >= MAX_PER_DAY:
                 break
             recent = [d.get("adv") for d in day["posted"][-2:]]
             if p["adv"] in recent and any(c["adv"] not in recent for c in cands):
