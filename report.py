@@ -257,6 +257,18 @@ def find_owner_chat():
 
 
 def main():
+    if "--isgdprobe" in sys.argv:
+        import re
+        short = urllib.request.urlopen(urllib.request.Request(
+            "https://is.gd/create.php?format=simple&logstats=1&url=" + urllib.parse.quote("https://t.me/evtini_oferti_bg", safe=""),
+            headers={"User-Agent": "evtini-bot/1.0"}), timeout=20).read().decode().strip()
+        print("short:", short)
+        code = short.rsplit("/", 1)[-1]
+        page = urllib.request.urlopen(urllib.request.Request(f"https://is.gd/stats.php?url={code}",
+                                      headers={"User-Agent": "evtini-bot/1.0"}), timeout=20).read().decode(errors="replace")
+        txt = re.sub(r"<[^>]+>", " ", page)
+        print(re.sub(r"\s+", " ", txt)[:2500])
+        return
     if "--psprobe" in sys.argv:
         import hashlib, hmac, urllib.error
         from email.utils import formatdate
