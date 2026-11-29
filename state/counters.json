@@ -56,8 +56,12 @@
   {
    "price": 123,
    "route_text": "София ⇄ Дъблин"
+  },
+  {
+   "price": 94,
+   "route_text": "София ⇄ Малага"
   }
  ],
- "posts": 14,
+ "posts": 15,
  "verifies": 1
 }
