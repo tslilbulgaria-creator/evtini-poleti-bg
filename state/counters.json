@@ -32,8 +32,12 @@
   {
    "price": 63,
    "route_text": "София ⇄ Валенсия"
+  },
+  {
+   "price": 79,
+   "route_text": "София ⇄ Шарм ел Шейх"
   }
  ],
- "posts": 8,
+ "posts": 9,
  "verifies": 1
 }
