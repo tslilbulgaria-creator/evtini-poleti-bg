@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -42,6 +42,20 @@
    "name": "Moncler pour Femme парфюм за жени 100 мл - EDP",
    "promo": 45.97,
    "discount": 0.563,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки боти от естествена кожа ST.FLY SPACE MAN 11 4109 Blue",
+   "promo": 30.64,
+   "discount": 0.745,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Yonos Pico 1.0 25/1-4-130 - Циркулационна помпа за отопление и климатизация",
+   "promo": 100.0,
+   "discount": 0.528,
    "currency": "EUR"
   }
  ],
