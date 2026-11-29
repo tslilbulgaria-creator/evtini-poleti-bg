@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Мъжки кецове от естествена кожа ST.FLY BOMBER 6 BROWN RAW",
    "promo": 25.51,
    "discount": 0.762,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Прахосмукачка робот Xiaomi Roborock S8+, черна",
+   "promo": 454.01,
+   "discount": 0.489,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Хладилник с фризер Crown GN-3130E, 268L, Клас E, LED осветление, Бял",
+   "promo": 245.9,
+   "discount": 0.466,
    "currency": "EUR"
   }
  ],

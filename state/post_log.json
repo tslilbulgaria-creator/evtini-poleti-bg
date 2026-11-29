@@ -34,5 +34,17 @@
 "kind": "flight",
 "text": "София ⇄ Виена",
 "price": 69
+},
+{
+"t": "2026-11-29T11:12+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 454.01
+},
+{
+"t": "2026-11-29T11:12+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 245.9
 }
 ]
