@@ -28,8 +28,12 @@
   {
    "price": 71,
    "route_text": "София ⇄ Букурещ"
+  },
+  {
+   "price": 63,
+   "route_text": "София ⇄ Валенсия"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 1
 }
