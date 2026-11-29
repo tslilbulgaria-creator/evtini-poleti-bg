@@ -43,6 +43,7 @@ jobs:
           case "$MODE" in
             chats) python report.py --chat ;;
             debug) python report.py --debug ;;
+            psprobe) python report.py --psprobe ;;
             print) python report.py --print ;;
             *) python report.py ;;
           esac

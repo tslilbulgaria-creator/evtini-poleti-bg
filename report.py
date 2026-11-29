@@ -257,6 +257,21 @@ def find_owner_chat():
 
 
 def main():
+    if "--psprobe" in sys.argv:
+        global PS_API_URL
+        import urllib.error
+        for host in ("https://api.profitshare.bg/", "http://api.profitshare.bg/", "https://api.profitshare.ro/"):
+            PS_API_URL = host
+            for api, params in (("affiliate-advertisers", None),
+                                ("affiliate-commissions", {"filters[date_from]": "2026-11-01", "filters[date_to]": "2026-11-29"})):
+                try:
+                    r = ps_request(api, params)
+                    print(host, api, "OK", str(r)[:300])
+                except urllib.error.HTTPError as e:
+                    print(host, api, e.code, e.read().decode(errors="replace")[:300])
+                except Exception as e:
+                    print(host, api, "ERR", e)
+        return
     if "--chat" in sys.argv:
         print("owner chat:", find_owner_chat())
         return
