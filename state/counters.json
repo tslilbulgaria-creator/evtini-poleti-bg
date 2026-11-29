@@ -52,8 +52,12 @@
   {
    "price": 105,
    "route_text": "София ⇄ Копенхаген"
+  },
+  {
+   "price": 123,
+   "route_text": "София ⇄ Дъблин"
   }
  ],
- "posts": 13,
+ "posts": 14,
  "verifies": 1
 }

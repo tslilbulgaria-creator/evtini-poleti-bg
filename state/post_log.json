@@ -156,5 +156,11 @@
 "text": "perfume-bg.eu",
 "price": 55.9,
 "short": "https://is.gd/QdoBkl"
+},
+{
+"t": "2026-11-29T19:31+02:00",
+"kind": "flight",
+"text": "София ⇄ Дъблин",
+"price": 123
 }
 ]
