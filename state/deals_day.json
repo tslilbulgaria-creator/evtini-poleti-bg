@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 4,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,20 @@
    "name": "Хладилник с фризер Crown GN-3130E, 268L, Клас E, LED осветление, Бял",
    "promo": 245.9,
    "discount": 0.466,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Конвекторен отоплител Oliver Voltz OV51974D, 2400W, Дистанционно управление, WiFi, Tuya, Бял",
+   "promo": 73.19,
+   "discount": 0.681,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Moncler pour Femme парфюм за жени 100 мл - EDP",
+   "promo": 45.97,
+   "discount": 0.563,
    "currency": "EUR"
   }
  ],

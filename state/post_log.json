@@ -58,5 +58,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Basel",
 "price": 49
+},
+{
+"t": "2026-11-29T13:11+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 73.19,
+"short": "https://is.gd/1MyDPB"
+},
+{
+"t": "2026-11-29T13:12+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 45.97,
+"short": "https://is.gd/MGnCFB"
 }
 ]
