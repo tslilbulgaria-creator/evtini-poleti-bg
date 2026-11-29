@@ -10,5 +10,17 @@
 "kind": "flight",
 "text": "София ⇄ Будапеща",
 "price": 32
+},
+{
+"t": "2026-11-29T09:39+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 699.9
+},
+{
+"t": "2026-11-29T09:40+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 25.51
 }
 ]

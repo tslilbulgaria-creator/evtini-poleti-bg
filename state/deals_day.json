@@ -1,91 +1,21 @@
 {
- "day": "2026-11-28",
- "count": 12,
+ "day": "2026-11-29",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Кантар-анализатор Klausberg KB 7941, До 180 кг, BIA, Bluetooth, LCD, Закалено стъкло, Smart, Бял",
-   "promo": 34.99,
-   "discount": 0.772,
+   "name": "Прахосмукачка робот с AI Roborock Saros 10R, 65W, 20000 Pa, 270 мл, SMART, Сухо и мокро почистване, LiDAR, StarSight 2.0, 180 мин автономност, Черен",
+   "promo": 699.9,
+   "discount": 0.533,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Мъжки обувки от естествена кожа ST.FLY ALEX 2 BRUSH OFF LIMO BLUE",
-   "promo": 30.67,
-   "discount": 0.774,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Магическо одеяло, светещо в тъмното Rila Crafts",
-   "promo": 2.5,
-   "discount": 0.875,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Mugler Angel Elixir парфюм за жени 100 мл - EDP",
-   "promo": 69.9,
-   "discount": 0.553,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Масажираща седалка Medivon Cosy Mesh MD-R4505, 4 зони, 5 режима, Затопляне, Таймер до 60 мин, Черен/сив",
-   "promo": 54.9,
-   "discount": 0.732,
-   "currency": "EUR"
-  },
-  {
-   "adv": "armadabg.eu",
-   "name": "Дамски сив клъч велур 20060GY",
-   "promo": 6.44,
-   "discount": 0.7,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки боти от естествена кожа ST.FLY ALEX 1 11015 TOUR",
-   "promo": 35.74,
-   "discount": 0.752,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Шатра MUHLER G1104, 3x3 m. Сив",
-   "promo": 99.9,
-   "discount": 0.535,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Уред за почистване на лице Beautifly B-Derma Basic, 0.75 W, 200 mAh, 61 kPa, 4 режима на мощност, Диамантени микрочастици, 6 сменяеми глави, Бял",
-   "promo": 22.9,
-   "discount": 0.796,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Issey Miyake L&#039;Eau d&#039;Issey Pivoine парфюм за жени 100 мл - EDT",
-   "promo": 44.9,
-   "discount": 0.573,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки обувки от естествена кожа ST.FLY BOMBER 4 CAMO GREEN",
+   "name": "Мъжки кецове от естествена кожа ST.FLY BOMBER 6 BROWN RAW",
    "promo": 25.51,
-   "discount": 0.773,
-   "currency": "EUR"
-  },
-  {
-   "adv": "armadabg.eu",
-   "name": "Вечерна чанта тип клъч 20059PK",
-   "promo": 6.44,
-   "discount": 0.7,
+   "discount": 0.762,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
