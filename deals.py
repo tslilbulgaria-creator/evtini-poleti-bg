@@ -68,7 +68,7 @@ def log(*a):
 
 
 
-def log_post(kind, text, price):
+def log_post(kind, text, price, short=None):
     """Append to state/post_log.json (kept 60 days) - used by the weekly report."""
     path = STATE / "post_log.json"
     try:
@@ -76,7 +76,7 @@ def log_post(kind, text, price):
     except Exception:
         items = []
     now = datetime.now(TZ)
-    items.append({"t": now.isoformat(timespec="minutes"), "kind": kind, "text": text, "price": price})
+    items.append({"t": now.isoformat(timespec="minutes"), "kind": kind, "text": text, "price": price, "short": short})
     cutoff = (now - timedelta(days=60)).isoformat()
     items = [i for i in items if i["t"] >= cutoff]
     path.write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding="utf-8")
@@ -220,7 +220,7 @@ def caption(p):
         # shop name as plain text, never a link (a bare "shop.bg" would be auto-linked by Telegram and lose the cookie)
         f"🏬 {e(no_autolink(shop))}" + (" · 🚚 безплатна доставка" if p["free_ship"] else ""),
         "",
-        f'👉 <a href="{e(p["link"], quote=True)}">Виж офертата</a>',
+        f'👉 <a href="{e(p.get("short") or p["link"], quote=True)}">Виж офертата</a>',
         "",
         "⚠️ Цените и наличностите се променят бързо.",
     ]
@@ -238,9 +238,10 @@ def tg(method, data):
     return res
 
 
-def shorten(url):
+def shorten(url, stats=False):
     q = urllib.parse.quote(url, safe="")
-    for api in (f"https://is.gd/create.php?format=simple&url={q}", f"https://tinyurl.com/api-create.php?url={q}"):
+    isgd = f"https://is.gd/create.php?format=simple&url={q}" + ("&logstats=1" if stats else "")
+    for api in (isgd, f"https://tinyurl.com/api-create.php?url={q}"):
         try:
             req = urllib.request.Request(api, headers={"User-Agent": "evtini-deals-bot/1.0"})
             with urllib.request.urlopen(req, timeout=15) as r:
@@ -261,7 +262,7 @@ def fb_text(p):
         f"💰 Спестяваш {money(p['price'] - p['promo'], p['currency'])}",
         f"🏬 {no_autolink(shop)}" + (" · 🚚 безплатна доставка" if p["free_ship"] else ""),
         "",
-        f"👉 Виж офертата: {shorten(p['link'])}",
+        f"👉 Виж офертата: {p.get('short') or shorten(p['link'])}",
         "",
         "⚠️ Цените и наличностите се променят бързо.",
         "",
@@ -357,6 +358,7 @@ def run(debug=False):
             recent = [d.get("adv") for d in day["posted"][-2:]]
             if p["adv"] in recent and any(c["adv"] not in recent for c in cands):
                 continue  # vary shops: skip a shop that was just posted if another shop has deals
+            p["short"] = shorten(p["link"], stats=True)  # one tracked link for Telegram + Facebook
             try:
                 if not DRY_RUN:
                     publish(p)
@@ -371,7 +373,7 @@ def run(debug=False):
             posted[key_of(p)] = {"at": now.isoformat(), "promo": p["promo"]}
             day["count"] += 1
             day["posted"].append({k: p[k] for k in ("adv", "name", "promo", "discount", "currency")})
-            log_post("deal", p["adv"], p["promo"])
+            log_post("deal", p["adv"], p["promo"], p["short"] if "is.gd/" in p["short"] else None)
 
     if not day["teaser"] and now.hour >= TEASER_HOUR and FLIGHTS_CHANNEL and not DRY_RUN:
         try:

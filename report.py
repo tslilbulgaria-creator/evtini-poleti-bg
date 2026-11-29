@@ -150,7 +150,7 @@ def ps_stats(start, end, raw=False):
                 if str(c.get("order_status", "")).lower() == "approved":
                     out["approved"] += val
                 out["by_shop"][str(c.get("advertiser_id"))] += 1
-            pages = int((res.get("paginator") or {}).get("totalPages") or 1)
+            pages = int(res.get("total_pages") or (res.get("paginator") or {}).get("totalPages") or 1)
             if page >= pages or not items:
                 break
             page += 1
@@ -173,6 +173,19 @@ def ps_stats(start, end, raw=False):
             if raw:
                 print(api, "not available:", e)
     return out
+
+
+def isgd_clicks(short):
+    import re
+    try:
+        code = short.rsplit("/", 1)[-1]
+        page = urllib.request.urlopen(urllib.request.Request(f"https://is.gd/stats.php?url={code}",
+                                      headers={"User-Agent": "evtini-bot/1.0"}), timeout=20).read().decode(errors="replace")
+        m = re.search(r"Visits since creation:\s*(?:<[^>]+>\s*)*([\d,]+)", page)
+        return int(m.group(1).replace(",", "")) if m else 0
+    except Exception as e:
+        print("is.gd stats failed:", e)
+        return None
 
 
 def delta(now, before):
@@ -215,10 +228,12 @@ def build():
         shops = Counter(i["text"] for i in deals).most_common(4)
         lines.append("• חנויות: " + ", ".join(f"{s} ({n})" for s, n in shops))
     lines.append(f"• מנויים בטלגרם: {delta(cur['tg_deals'], prev.get('tg_deals'))}")
+    tracked = [i for i in deals if i.get("short")]
+    if tracked:
+        counts = [isgd_clicks(i["short"]) for i in tracked]
+        lines.append(f"• הקלקות על מוצרים: {sum(c or 0 for c in counts)}")
     ps = ps_stats(since.date().isoformat(), now.date().isoformat())
     if ps is not None:
-        if ps["clicks"] is not None:
-            lines.append(f"• הקלקות: {ps['clicks']}")
         lines.append(f"• הזמנות: {ps['orders']}")
         lines.append(f"• עמלות השבוע: {ps['commission']:.2f}€ (מתוכן מאושרות {ps['approved']:.2f}€)")
     lines.append("")
