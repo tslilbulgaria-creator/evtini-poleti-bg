@@ -21,8 +21,8 @@ STATE = ROOT / "state"
 TZ = ZoneInfo("Europe/Sofia")
 
 TP_TOKEN = os.environ.get("TP_TOKEN", "")
-PS_API_USER = os.environ.get("PS_API_USER", "")
-PS_API_KEY = os.environ.get("PS_API_KEY", "")
+PS_API_USER = os.environ.get("PS_API_USER", "").strip()
+PS_API_KEY = os.environ.get("PS_API_KEY", "").strip()
 PS_API_URL = "https://api.profitshare.bg/"
 TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
 REPORT_CHAT_ID = os.environ.get("REPORT_CHAT_ID", "")
@@ -258,19 +258,23 @@ def find_owner_chat():
 
 def main():
     if "--psprobe" in sys.argv:
-        global PS_API_URL
-        import urllib.error
-        for host in ("https://api.profitshare.bg/", "http://api.profitshare.bg/", "https://api.profitshare.ro/"):
-            PS_API_URL = host
-            for api, params in (("affiliate-advertisers", None),
-                                ("affiliate-commissions", {"filters[date_from]": "2026-11-01", "filters[date_to]": "2026-11-29"})):
-                try:
-                    r = ps_request(api, params)
-                    print(host, api, "OK", str(r)[:300])
-                except urllib.error.HTTPError as e:
-                    print(host, api, e.code, e.read().decode(errors="replace")[:300])
-                except Exception as e:
-                    print(host, api, "ERR", e)
+        import hashlib, hmac, urllib.error
+        from email.utils import formatdate
+        print("user len", len(PS_API_USER), "key len", len(PS_API_KEY))
+        base = "https://api.profitshare.bg/"
+        for path in ("affiliate-advertisers/", "affiliate-advertisers/?", "affiliate-advertisers", "affiliate-campaigns/?page=1"):
+            for sigpath in {path, path.rstrip("/?"), path.rstrip("?")}:
+                for variant in ("A", "B"):
+                    date = formatdate(usegmt=True)
+                    msg = f"GET{sigpath}/{PS_API_USER}{date}" if variant == "A" else f"GET{sigpath}{PS_API_USER}{date}"
+                    sig = hmac.new(PS_API_KEY.encode(), msg.encode(), hashlib.sha1).hexdigest()
+                    req = urllib.request.Request(base + path, headers={"Date": date, "X-PS-Client": PS_API_USER,
+                                                                      "X-PS-Accept": "json", "X-PS-Auth": sig})
+                    try:
+                        with urllib.request.urlopen(req, timeout=30) as r:
+                            print("OK", path, "| sig:", sigpath, variant, r.read()[:150])
+                    except urllib.error.HTTPError as e:
+                        print(e.code, path, "| sig:", sigpath, variant, e.read()[:90])
         return
     if "--chat" in sys.argv:
         print("owner chat:", find_owner_chat())
