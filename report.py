@@ -10,6 +10,7 @@ import json
 import os
 import sys
 import urllib.parse
+import urllib.error
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta
@@ -270,7 +271,7 @@ def main():
         print(re.sub(r"\s+", " ", txt)[:2500])
         return
     if "--psprobe" in sys.argv:
-        import hashlib, hmac, urllib.error
+        import hashlib, hmac
         from email.utils import formatdate
         print("user len", len(PS_API_USER), "key len", len(PS_API_KEY))
         base = "https://api.profitshare.bg/"
