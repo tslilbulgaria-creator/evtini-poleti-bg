@@ -4,8 +4,12 @@
   {
    "price": 38,
    "route_text": "Варна ⇄ Милано"
+  },
+  {
+   "price": 32,
+   "route_text": "София ⇄ Будапеща"
   }
  ],
- "posts": 1,
- "verifies": 0
+ "posts": 2,
+ "verifies": 1
 }
