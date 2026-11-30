@@ -212,5 +212,12 @@
 "kind": "flight",
 "text": "София ⇄ Лондон",
 "price": 72
+},
+{
+"t": "2026-11-30T11:41+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 360.82,
+"short": "https://is.gd/wz9kMZ"
 }
 ]
