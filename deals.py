@@ -238,7 +238,14 @@ def tg(method, data):
     return res
 
 
+# Short links (is.gd / tinyurl) are switched off: is.gd fails to open on some phones and networks
+# (DNS / ad-blockers) and Facebook distrusts link shorteners. Posts use the affiliate link itself.
+USE_SHORTENER = bool(os.environ.get("USE_SHORTENER"))
+
+
 def shorten(url, stats=False):
+    if not USE_SHORTENER:
+        return url
     q = urllib.parse.quote(url, safe="")
     isgd = f"https://is.gd/create.php?format=simple&url={q}" + ("&logstats=1" if stats else "")
     for api in (isgd, f"https://tinyurl.com/api-create.php?url={q}"):

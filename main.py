@@ -9,6 +9,7 @@ State (price history, what was posted) is kept in state/*.json.
 """
 import html as htmllib
 import json
+import os
 import re
 import uuid
 import statistics
@@ -404,7 +405,10 @@ _SHORT = {}
 
 
 def shorten(url):
-    """Short link via is.gd (fallback tinyurl); returns the long URL if both fail."""
+    """Short link via is.gd (fallback tinyurl); returns the long URL if both fail.
+    Off by default: is.gd fails to open on some phones/networks and Facebook distrusts shorteners."""
+    if not os.environ.get("USE_SHORTENER"):
+        return url
     if url in _SHORT:
         return _SHORT[url]
     q = urllib.parse.quote(url, safe="")
