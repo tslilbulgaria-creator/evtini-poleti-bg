@@ -1,6 +1,6 @@
 {
  "day": "2026-11-30",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "Прахосмукачка робот Eureka J15 Ultra, 19000 Pa, 3 л, Автономия 150 мин, Lidar + RGB камера, FlexiRazor, Гласов контрол, Бял",
    "promo": 349.0,
    "discount": 0.545,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки боти от естествена кожа ST.FLY 9011 Melange Brown",
+   "promo": 35.74,
+   "discount": 0.696,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Abercrombie&amp;Fitch Naturally Fierce парфюм за жени 50 мл - EDP",
+   "promo": 15.9,
+   "discount": 0.638,
    "currency": "EUR"
   }
  ],
