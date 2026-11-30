@@ -1,91 +1,21 @@
 {
- "day": "2026-11-29",
- "count": 12,
+ "day": "2026-11-30",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Прахосмукачка робот с AI Roborock Saros 10R, 65W, 20000 Pa, 270 мл, SMART, Сухо и мокро почистване, LiDAR, StarSight 2.0, 180 мин автономност, Черен",
-   "promo": 699.9,
-   "discount": 0.533,
+   "name": "Електрическа кутия за обяд Beper 90.920G, 40W, 1 л, До 60C, 2 подвижни oтделения, Светлинен индикатор, Бял/Жълт",
+   "promo": 12.98,
+   "discount": 0.819,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Мъжки кецове от естествена кожа ST.FLY BOMBER 6 BROWN RAW",
-   "promo": 25.51,
-   "discount": 0.762,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Прахосмукачка робот Xiaomi Roborock S8+, черна",
-   "promo": 454.01,
-   "discount": 0.489,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Хладилник с фризер Crown GN-3130E, 268L, Клас E, LED осветление, Бял",
-   "promo": 245.9,
-   "discount": 0.466,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Конвекторен отоплител Oliver Voltz OV51974D, 2400W, Дистанционно управление, WiFi, Tuya, Бял",
-   "promo": 73.19,
-   "discount": 0.681,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Moncler pour Femme парфюм за жени 100 мл - EDP",
-   "promo": 45.97,
-   "discount": 0.563,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки боти от естествена кожа ST.FLY SPACE MAN 11 4109 Blue",
-   "promo": 30.64,
-   "discount": 0.745,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Yonos Pico 1.0 25/1-4-130 - Циркулационна помпа за отопление и климатизация",
-   "promo": 100.0,
-   "discount": 0.528,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Въздушен охладител Beper P206RAF200, 5W, 3 скорости, Автономия 8 часа, 750 мл, LED, USB, Бял",
-   "promo": 13.5,
-   "discount": 0.824,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Инвертор 150 W",
-   "promo": 9.9,
-   "discount": 0.723,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки боти от естествена кожа ST.FLY SPACE MAN 11 4109 Beige",
-   "promo": 30.64,
-   "discount": 0.745,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Trussardi Walking in Porta Venezia - Le Vie Di Milano Collection унисекс парфюм 100 мл - EDP",
-   "promo": 55.9,
-   "discount": 0.544,
+   "name": "Мъжки боти от естествена кожа ST.FLY 9011 Mauve/Black",
+   "promo": 35.74,
+   "discount": 0.709,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }

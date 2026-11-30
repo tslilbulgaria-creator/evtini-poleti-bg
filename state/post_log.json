@@ -186,5 +186,19 @@
 "kind": "flight",
 "text": "София ⇄ Рим",
 "price": 38
+},
+{
+"t": "2026-11-30T09:52+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 12.98,
+"short": "https://is.gd/0x9dxy"
+},
+{
+"t": "2026-11-30T09:52+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 35.74,
+"short": "https://is.gd/SZgy3b"
 }
 ]
