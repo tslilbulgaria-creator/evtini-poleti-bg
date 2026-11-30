@@ -1,6 +1,6 @@
 {
  "day": "2026-11-30",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Moncler pour Homme парфюм за мъже 100 мл - EDP",
    "promo": 47.9,
    "discount": 0.545,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Топ матрак Dormeo Нейчър Алое Вера II D110081456, 5см, 140х200см, 3D пяна Orthocell, CleanEffect, AirX System, Нехлъзгащ се, Бял/зелен",
+   "promo": 99.9,
+   "discount": 0.638,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки боти от естествена кожа ST.FLY 9011 Mauve",
+   "promo": 35.74,
+   "discount": 0.709,
    "currency": "EUR"
   }
  ],
