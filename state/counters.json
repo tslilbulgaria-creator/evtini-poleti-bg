@@ -28,8 +28,12 @@
   {
    "price": 47,
    "route_text": "София ⇄ Брюксел"
+  },
+  {
+   "price": 54,
+   "route_text": "София ⇄ Париж"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 2
 }

@@ -286,5 +286,11 @@
 "text": "alleop.bg",
 "price": 349.0,
 "short": null
+},
+{
+"t": "2026-11-30T19:21+02:00",
+"kind": "flight",
+"text": "София ⇄ Париж",
+"price": 54
 }
 ]
