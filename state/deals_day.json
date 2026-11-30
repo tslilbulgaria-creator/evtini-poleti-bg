@@ -1,6 +1,6 @@
 {
  "day": "2026-11-30",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,20 @@
    "name": "Мъжки боти от естествена кожа ST.FLY 9011 Mauve",
    "promo": 35.74,
    "discount": 0.709,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Безкабелна прахосмукачка Adler AD-7086, 140W, 0.6L, 3 степени, LED дисплей, HEPA H12, LED DUST SCANNER, Черно/Златно",
+   "promo": 65.9,
+   "discount": 0.54,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Фритюрник с горещ въздух Ninja AF160, 1750 W, черен",
+   "promo": 89.47,
+   "discount": 0.5,
    "currency": "EUR"
   }
  ],

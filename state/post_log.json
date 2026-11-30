@@ -253,5 +253,19 @@
 "kind": "flight",
 "text": "София ⇄ Барселона",
 "price": 48
+},
+{
+"t": "2026-11-30T17:23+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 65.9,
+"short": null
+},
+{
+"t": "2026-11-30T17:23+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 89.47,
+"short": null
 }
 ]
