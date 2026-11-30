@@ -279,5 +279,12 @@
 "kind": "flight",
 "text": "София ⇄ Брюксел",
 "price": 47
+},
+{
+"t": "2026-11-30T19:18+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 349.0,
+"short": null
 }
 ]
