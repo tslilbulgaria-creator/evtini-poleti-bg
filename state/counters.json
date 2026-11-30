@@ -12,8 +12,12 @@
   {
    "price": 60,
    "route_text": "София ⇄ Маракеш"
+  },
+  {
+   "price": 72,
+   "route_text": "София ⇄ Лондон"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 1
 }
