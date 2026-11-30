@@ -1,6 +1,6 @@
 {
  "day": "2026-11-30",
- "count": 3,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,20 @@
    "name": "Кафемашина Ninja Luxe Essential ES501EU, 2 в 1, 1650W",
    "promo": 360.82,
    "discount": 0.442,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Барбекю 3 в 1 DCG BQ-2499, 1800W, Газ, Електрически, На въглища, Черен",
+   "promo": 29.9,
+   "discount": 0.61,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Moncler pour Homme парфюм за мъже 100 мл - EDP",
+   "promo": 47.9,
+   "discount": 0.545,
    "currency": "EUR"
   }
  ],
