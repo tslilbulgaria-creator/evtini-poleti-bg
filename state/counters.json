@@ -40,8 +40,12 @@
   {
    "price": 47,
    "route_text": "Варна ⇄ Рим"
+  },
+  {
+   "price": 76,
+   "route_text": "Пловдив ⇄ Милано"
   }
  ],
- "posts": 10,
+ "posts": 11,
  "verifies": 2
 }
