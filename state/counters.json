@@ -1,51 +1,6 @@
 {
- "day": "2026-11-30",
- "deals": [
-  {
-   "price": 39,
-   "route_text": "София ⇄ Милано"
-  },
-  {
-   "price": 38,
-   "route_text": "София ⇄ Рим"
-  },
-  {
-   "price": 60,
-   "route_text": "София ⇄ Маракеш"
-  },
-  {
-   "price": 72,
-   "route_text": "София ⇄ Лондон"
-  },
-  {
-   "price": 48,
-   "route_text": "София ⇄ Барселона"
-  },
-  {
-   "price": 24,
-   "route_text": "София ⇄ Кишинев"
-  },
-  {
-   "price": 47,
-   "route_text": "София ⇄ Брюксел"
-  },
-  {
-   "price": 54,
-   "route_text": "София ⇄ Париж"
-  },
-  {
-   "price": 61,
-   "route_text": "София ⇄ Прага"
-  },
-  {
-   "price": 47,
-   "route_text": "Варна ⇄ Рим"
-  },
-  {
-   "price": 76,
-   "route_text": "Пловдив ⇄ Милано"
-  }
- ],
- "posts": 11,
- "verifies": 2
+ "day": "2026-12-01",
+ "deals": [],
+ "posts": 0,
+ "verifies": 0
 }
