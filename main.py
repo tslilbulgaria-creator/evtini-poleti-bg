@@ -225,8 +225,39 @@ def route_key(t):
     return base + "-RT" if t.get("trip") == "rt" else base
 
 
-def always_deal_limit(trip):
-    return C.ALWAYS_DEAL_RT_EUR if trip == "rt" else C.ALWAYS_DEAL_EUR
+def is_regional(origin):
+    return origin in getattr(C, "REGIONAL_ORIGINS", [])
+
+
+def always_deal_limit(trip, origin=""):
+    if trip == "rt":
+        return C.REGIONAL_ALWAYS_DEAL_RT_EUR if is_regional(origin) else C.ALWAYS_DEAL_RT_EUR
+    return C.ALWAYS_DEAL_EUR
+
+
+def origin_counts_today(posted, now):
+    """How many posts went out today from each departure airport."""
+    counts = {}
+    for k, v in posted.items():
+        try:
+            if datetime.fromisoformat(v["at"]).date() == now.date():
+                o = k.split("-")[0]
+                counts[o] = counts.get(o, 0) + 1
+        except Exception:
+            pass
+    return counts
+
+
+def balance_origins(deals, posted, now):
+    """Put regional (Plovdiv/Varna/Burgas) deals first when Sofia already has its share of today's posts,
+    and otherwise prefer the departure airport that has had the fewest posts today."""
+    counts = origin_counts_today(posted, now)
+    total = sum(counts.values())
+    sofia_heavy = total > 0 and counts.get("SOF", 0) / total >= C.SOFIA_MAX_SHARE
+    return sorted(deals, key=lambda d: (
+        0 if (is_regional(d["origin"]) and sofia_heavy) else 1,
+        counts.get(d["origin"], 0),
+    ))
 
 
 def update_history(history, tickets, today):
@@ -265,11 +296,14 @@ def find_deals(tickets, history, today):
             best = min(future, key=lambda r: float(r["price"]))
             price = float(best["price"])
 
-        typical = statistics.median(samples) if len(samples) >= C.MIN_SAMPLES else None
+        regional = is_regional(best["origin"])
+        min_samples = C.REGIONAL_MIN_SAMPLES if regional else C.MIN_SAMPLES
+        min_drop = C.REGIONAL_MIN_DROP if regional else C.MIN_DROP
+        typical = statistics.median(samples) if len(samples) >= min_samples else None
         reason = None
-        if price <= always_deal_limit(best.get("trip")):
+        if price <= always_deal_limit(best.get("trip"), best["origin"]):
             reason = "cheap"
-        if typical and price <= typical * (1 - C.MIN_DROP) and typical - price >= C.MIN_SAVING_EUR:
+        if typical and price <= typical * (1 - min_drop) and typical - price >= C.MIN_SAVING_EUR:
             reason = "drop"
         if not reason:
             continue
@@ -284,7 +318,7 @@ def find_deals(tickets, history, today):
             "origin_airport": best.get("origin_airport") or best["origin"],
             "dest_airport": best.get("destination_airport") or best["destination"],
             "transfers": best.get("transfers", 0), "link": best.get("link", ""),
-            "score": drop + (0.5 if reason == "cheap" else 0),
+            "score": drop + (0.5 if reason == "cheap" else 0) + (C.REGIONAL_BONUS if regional else 0),
         })
     deals.sort(key=lambda d: d["score"], reverse=True)
     return deals
@@ -314,7 +348,8 @@ def filler_deals(tickets, history, posted, now, today):
         if price > C.FILLER_MAX_PRICE:
             continue
         past = list(history.get(k, {}).values())
-        typical = statistics.median(past) if len(past) >= C.MIN_SAMPLES else None
+        min_samples = C.REGIONAL_MIN_SAMPLES if is_regional(best["origin"]) else C.MIN_SAMPLES
+        typical = statistics.median(past) if len(past) >= min_samples else None
         if typical and price > typical:
             continue
         rel = price / typical if typical else 1.0
@@ -382,7 +417,7 @@ def live_still_deal(deal, live):
         return False
     if live <= deal["price"] * C.VERIFY_TOLERANCE:
         return True
-    if live <= always_deal_limit(deal.get("trip")) * 1.25:
+    if live <= always_deal_limit(deal.get("trip"), deal.get("origin", "")) * 1.25:
         return True
     return bool(deal.get("typical")) and live <= deal["typical"] * (1 - C.MIN_DROP * 0.75)
 
@@ -577,6 +612,7 @@ def run():
     log(f"{len(tickets)} prices scanned, {len(deals)} candidate deals, "
         f"{sum(1 for d in deals if already_posted(d, posted, now))} already posted")
 
+    deals = balance_origins(deals, posted, now)  # more Plovdiv / Varna / Burgas, less Sofia-only
     in_window = C.POST_HOUR_START <= now.hour < C.POST_HOUR_END
     names = load_english_names() if deals else {}
     posted_now = verified_now = 0
@@ -628,7 +664,7 @@ def run():
     if posted_now == 0 and in_window and quiet and counters["posts"] < C.MAX_POSTS_PER_DAY:
         names = names or load_english_names()
         recent_dest = {d["route_text"].split()[-1] for d in counters["deals"][-3:]}
-        for deal in filler_deals(tickets, history, posted, now, today):
+        for deal in balance_origins(filler_deals(tickets, history, posted, now, today), posted, now):
             if city_name(deal["destination"], names) in recent_dest:
                 continue
             try:

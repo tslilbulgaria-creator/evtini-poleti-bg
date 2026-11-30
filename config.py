@@ -11,9 +11,12 @@ ROUTES = {
     "SOF": ["LON", "MIL", "ROM", "BCN", "MAD", "PAR", "BER", "VIE", "BUD", "PRG", "AMS", "BRU", "ATH", "IST",
             "TLV", "DXB", "MLA", "NAP", "VCE", "BLQ", "CPH", "STO", "DUB", "EIN", "LIS", "VLC", "AGP", "PMI",
             "MUC", "FRA", "DUS", "HAM", "NCE", "WAW", "KRK", "BRI", "PSA", "CTA", "TRN", "OTP"],
-    "VAR": ["LON", "BER", "VIE", "MIL", "TLV", "WAW", "BUD", "DUS", "FRA"],
-    "BOJ": ["LON", "BER", "VIE", "MIL", "TLV", "WAW", "BUD", "DUS"],
-    "PDV": ["LON", "EIN", "BRU", "MIL", "DUS"],
+    "VAR": ["LON", "BER", "VIE", "MIL", "TLV", "WAW", "BUD", "DUS", "FRA", "DTM", "MUC", "BRU", "PAR",
+            "ROM", "BCN", "PRG", "IST", "CGN", "HAM", "STR", "KRK"],
+    "BOJ": ["LON", "BER", "VIE", "MIL", "TLV", "WAW", "BUD", "DUS", "DTM", "MUC", "FRA", "BRU", "PRG",
+            "ROM", "IST", "CGN", "HAM", "STR", "KRK"],
+    "PDV": ["LON", "EIN", "BRU", "MIL", "DUS", "DTM", "ROM", "BCN", "PAR", "BER", "VIE", "TLV", "BUD",
+            "WAW", "MAD", "FRA", "MUC"],
 }
 
 # Currency shown in posts
@@ -36,6 +39,15 @@ MAX_TRIP_DAYS = 4      # short breaks: 2-4 days
 ONE_WAY_ENABLED = False  # round trips only
 # Need at least this many price points to judge "typical"
 MIN_SAMPLES = 4
+
+# --- Regional airports (Plovdiv, Varna, Burgas) ---
+# Fewer flights there, so the rules are softer and their deals get priority over Sofia.
+REGIONAL_ORIGINS = ["PDV", "VAR", "BOJ"]
+REGIONAL_MIN_DROP = 0.25        # 25% below typical is enough
+REGIONAL_ALWAYS_DEAL_RT_EUR = 59
+REGIONAL_MIN_SAMPLES = 3
+REGIONAL_BONUS = 0.35           # added to a regional deal's score
+SOFIA_MAX_SHARE = 0.5           # once half of today's posts are from Sofia, regional deals go first
 # Ignore departures sooner than this (too late to book)
 MIN_DAYS_AHEAD = 3
 
