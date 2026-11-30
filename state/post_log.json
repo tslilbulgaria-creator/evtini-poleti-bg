@@ -267,5 +267,11 @@
 "text": "airtrade.bg",
 "price": 89.47,
 "short": null
+},
+{
+"t": "2026-11-30T17:39+02:00",
+"kind": "flight",
+"text": "София ⇄ Кишинев",
+"price": 24
 }
 ]
