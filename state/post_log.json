@@ -470,5 +470,19 @@
 "kind": "flight",
 "text": "София ⇄ Дъблин",
 "price": 110
+},
+{
+"t": "2026-12-01T21:01+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 325.02,
+"short": null
+},
+{
+"t": "2026-12-01T21:01+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 29.99,
+"short": null
 }
 ]

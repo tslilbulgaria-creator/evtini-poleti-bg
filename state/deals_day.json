@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "count": 8,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,20 @@
    "name": "Дамски боти от естествена кожа с пух Bosido Classic Grey",
    "promo": 30.64,
    "discount": 0.589,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Планетарен миксер Kenwood Chef Baker XL KVL85.004SI, 1200 W, 2 купи 5/7 л, Електронно управление, Пулс, EasyWeigh™, Сребрист",
+   "promo": 325.02,
+   "discount": 0.536,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Газов котлон BARTSCHER 1K221-T",
+   "promo": 29.99,
+   "discount": 0.578,
    "currency": "EUR"
   }
  ],
