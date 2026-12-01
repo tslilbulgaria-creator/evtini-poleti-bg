@@ -412,5 +412,19 @@
 "kind": "flight",
 "text": "София ⇄ Валенсия",
 "price": 63
+},
+{
+"t": "2026-12-01T16:22+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 29.99,
+"short": null
+},
+{
+"t": "2026-12-01T16:22+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 49.7,
+"short": null
 }
 ]

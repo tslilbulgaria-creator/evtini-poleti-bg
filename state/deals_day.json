@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "count": 4,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,20 @@
    "name": "Сешоар за стилизиране, Dreame AMF18A, Airstyle Pro, кафяв",
    "promo": 229.98,
    "discount": 0.424,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Уред за варене на ориз Beper 90.550, 400W, 1 л, До 625г ориз, Поддържане на топлината, Инокс",
+   "promo": 29.99,
+   "discount": 0.733,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Moncler pour Femme комплект 3 части 100 мл - EDP",
+   "promo": 49.7,
+   "discount": 0.528,
    "currency": "EUR"
   }
  ],
