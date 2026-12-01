@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Полилей единичен Vitrage , Е27, Amber",
    "promo": 19.9,
    "discount": 0.643,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти челси от естествена кожа с пух Bosido Classic Black",
+   "promo": 30.64,
+   "discount": 0.592,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Сешоар за стилизиране, Dreame AMF18A, Airstyle Pro, кафяв",
+   "promo": 229.98,
+   "discount": 0.424,
    "currency": "EUR"
   }
  ],
