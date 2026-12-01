@@ -12,8 +12,12 @@
   {
    "price": 125,
    "route_text": "Бургас ⇄ София"
+  },
+  {
+   "price": 83,
+   "route_text": "Варна ⇄ Лондон"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 0
 }

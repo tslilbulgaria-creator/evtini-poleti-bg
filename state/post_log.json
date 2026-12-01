@@ -356,5 +356,11 @@
 "text": "technomani.bg",
 "price": 19.9,
 "short": null
+},
+{
+"t": "2026-12-01T10:46+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Лондон",
+"price": 83
 }
 ]
