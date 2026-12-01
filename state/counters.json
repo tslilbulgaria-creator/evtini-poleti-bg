@@ -56,8 +56,12 @@
   {
    "price": 80,
    "route_text": "София ⇄ Айндховен"
+  },
+  {
+   "price": 110,
+   "route_text": "София ⇄ Дъблин"
   }
  ],
- "posts": 14,
- "verifies": 0
+ "posts": 15,
+ "verifies": 1
 }
