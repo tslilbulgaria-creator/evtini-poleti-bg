@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -43,7 +43,21 @@
    "promo": 49.7,
    "discount": 0.528,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Вентилатор с водна мъгла MAR WF-2632 MAX, 230W, 40L резервоар, 1500–4000 ml/h, 3 скорости, Черен",
+   "promo": 119.9,
+   "discount": 0.478,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа с пух Bosido Classic Grey",
+   "promo": 30.64,
+   "discount": 0.589,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
