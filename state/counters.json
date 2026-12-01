@@ -64,8 +64,12 @@
   {
    "price": 81,
    "route_text": "София ⇄ Малага"
+  },
+  {
+   "price": 96,
+   "route_text": "София ⇄ Хамбург"
   }
  ],
- "posts": 16,
- "verifies": 5
+ "posts": 17,
+ "verifies": 6
 }
