@@ -1,91 +1,21 @@
 {
- "day": "2026-11-30",
- "count": 12,
+ "day": "2026-12-01",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Електрическа кутия за обяд Beper 90.920G, 40W, 1 л, До 60C, 2 подвижни oтделения, Светлинен индикатор, Бял/Жълт",
-   "promo": 12.98,
-   "discount": 0.819,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки боти от естествена кожа ST.FLY 9011 Mauve/Black",
-   "promo": 35.74,
-   "discount": 0.709,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Кафемашина Ninja Luxe Essential ES501EU, 2 в 1, 1650W",
-   "promo": 360.82,
-   "discount": 0.442,
+   "name": "Безкабелен робот за почистване на басейни Wybot S2, 91W, За до 300 м2, SMART, 3 режима, Self-parking, Auto-reverse, IPX8, Сив",
+   "promo": 549.0,
+   "discount": 0.512,
    "currency": "EUR"
   },
   {
    "adv": "technomani.bg",
-   "name": "Барбекю 3 в 1 DCG BQ-2499, 1800W, Газ, Електрически, На въглища, Черен",
-   "promo": 29.9,
-   "discount": 0.61,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Moncler pour Homme парфюм за мъже 100 мл - EDP",
-   "promo": 47.9,
-   "discount": 0.545,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Топ матрак Dormeo Нейчър Алое Вера II D110081456, 5см, 140х200см, 3D пяна Orthocell, CleanEffect, AirX System, Нехлъзгащ се, Бял/зелен",
-   "promo": 99.9,
-   "discount": 0.638,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки боти от естествена кожа ST.FLY 9011 Mauve",
-   "promo": 35.74,
-   "discount": 0.709,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Безкабелна прахосмукачка Adler AD-7086, 140W, 0.6L, 3 степени, LED дисплей, HEPA H12, LED DUST SCANNER, Черно/Златно",
-   "promo": 65.9,
-   "discount": 0.54,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Фритюрник с горещ въздух Ninja AF160, 1750 W, черен",
-   "promo": 89.47,
-   "discount": 0.5,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Eureka J15 Ultra, 19000 Pa, 3 л, Автономия 150 мин, Lidar + RGB камера, FlexiRazor, Гласов контрол, Бял",
-   "promo": 349.0,
-   "discount": 0.545,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки боти от естествена кожа ST.FLY 9011 Melange Brown",
-   "promo": 35.74,
-   "discount": 0.696,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Abercrombie&amp;Fitch Naturally Fierce парфюм за жени 50 мл - EDP",
-   "promo": 15.9,
-   "discount": 0.638,
+   "name": "Полилей единичен Vitrage , Е27, Amber",
+   "promo": 19.9,
+   "discount": 0.643,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }

@@ -342,5 +342,19 @@
 "kind": "flight",
 "text": "Бургас ⇄ София",
 "price": 125
+},
+{
+"t": "2026-12-01T10:43+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 549.0,
+"short": null
+},
+{
+"t": "2026-12-01T10:43+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 19.9,
+"short": null
 }
 ]
