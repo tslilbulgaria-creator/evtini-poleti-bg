@@ -514,5 +514,19 @@
 "kind": "flight",
 "text": "София ⇄ Рим",
 "price": 41
+},
+{
+"t": "2026-12-02T10:44+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 189.9,
+"short": null
+},
+{
+"t": "2026-12-02T10:44+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 135.9,
+"short": null
 }
 ]

@@ -1,77 +1,21 @@
 {
- "day": "2026-12-01",
- "count": 10,
+ "day": "2026-12-02",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Безкабелен робот за почистване на басейни Wybot S2, 91W, За до 300 м2, SMART, 3 режима, Self-parking, Auto-reverse, IPX8, Сив",
-   "promo": 549.0,
-   "discount": 0.512,
+   "name": "Прахосмукачка робот Shark Matrix Plus RV2620WDEU, 650 W, 0.3 л, 360 LiDAR, Автономия до 110 мин, Matrix Clean, Черен",
+   "promo": 189.9,
+   "discount": 0.568,
    "currency": "EUR"
   },
   {
    "adv": "technomani.bg",
-   "name": "Полилей единичен Vitrage , Е27, Amber",
-   "promo": 19.9,
-   "discount": 0.643,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти челси от естествена кожа с пух Bosido Classic Black",
-   "promo": 30.64,
-   "discount": 0.592,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Сешоар за стилизиране, Dreame AMF18A, Airstyle Pro, кафяв",
-   "promo": 229.98,
-   "discount": 0.424,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Уред за варене на ориз Beper 90.550, 400W, 1 л, До 625г ориз, Поддържане на топлината, Инокс",
-   "promo": 29.99,
-   "discount": 0.733,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Moncler pour Femme комплект 3 части 100 мл - EDP",
-   "promo": 49.7,
-   "discount": 0.528,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Вентилатор с водна мъгла MAR WF-2632 MAX, 230W, 40L резервоар, 1500–4000 ml/h, 3 скорости, Черен",
-   "promo": 119.9,
-   "discount": 0.478,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа с пух Bosido Classic Grey",
-   "promo": 30.64,
-   "discount": 0.589,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Планетарен миксер Kenwood Chef Baker XL KVL85.004SI, 1200 W, 2 купи 5/7 л, Електронно управление, Пулс, EasyWeigh™, Сребрист",
-   "promo": 325.02,
-   "discount": 0.536,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Газов котлон BARTSCHER 1K221-T",
-   "promo": 29.99,
-   "discount": 0.578,
+   "name": "Електрическа фурна за пица Elit Pizzarella, 2200W, 7 програми, Термостат, Таймер, Черен/Инокс",
+   "promo": 135.9,
+   "discount": 0.468,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
