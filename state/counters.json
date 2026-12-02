@@ -48,8 +48,12 @@
   {
    "price": 50,
    "route_text": "София ⇄ Барселона"
+  },
+  {
+   "price": 24,
+   "route_text": "София ⇄ Кишинев"
   }
  ],
- "posts": 12,
+ "posts": 13,
  "verifies": 3
 }
