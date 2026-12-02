@@ -40,8 +40,12 @@
   {
    "price": 105,
    "route_text": "София ⇄ Копенхаген"
+  },
+  {
+   "price": 114,
+   "route_text": "София ⇄ Атина"
   }
  ],
- "posts": 10,
+ "posts": 11,
  "verifies": 3
 }
