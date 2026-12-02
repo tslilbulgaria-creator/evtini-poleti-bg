@@ -528,5 +528,11 @@
 "text": "technomani.bg",
 "price": 135.9,
 "short": null
+},
+{
+"t": "2026-12-02T10:45+02:00",
+"kind": "flight",
+"text": "София ⇄ Берлин",
+"price": 49
 }
 ]
