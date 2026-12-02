@@ -1,6 +1,6 @@
 {
  "day": "2026-12-02",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Електрическа фурна за пица Elit Pizzarella, 2200W, 7 програми, Термостат, Таймер, Черен/Инокс",
    "promo": 135.9,
    "discount": 0.468,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа с пух Bosido Classic Brown",
+   "promo": 30.64,
+   "discount": 0.589,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Потопяема помпа за мръсна вода Karcher SP 5 Dirt",
+   "promo": 46.9,
+   "discount": 0.531,
    "currency": "EUR"
   }
  ],
