@@ -64,8 +64,12 @@
   {
    "price": 126,
    "route_text": "София ⇄ Memmingen"
+  },
+  {
+   "price": 137,
+   "route_text": "София ⇄ Тел Авив"
   }
  ],
- "posts": 16,
+ "posts": 17,
  "verifies": 3
 }
