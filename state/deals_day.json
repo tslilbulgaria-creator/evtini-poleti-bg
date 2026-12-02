@@ -1,6 +1,6 @@
 {
  "day": "2026-12-02",
- "count": 4,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,20 @@
    "name": "Потопяема помпа за мръсна вода Karcher SP 5 Dirt",
    "promo": 46.9,
    "discount": 0.531,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Нагревател за вода Oliver Voltz OV57100I, За стена, 3300W, 30-60C, Гъвкав силиконов маркуч, IPX4, Черен",
+   "promo": 28.0,
+   "discount": 0.726,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Abercrombie&amp;Fitch Fierce парфюм за мъже 100 мл - EDC",
+   "promo": 45.9,
+   "discount": 0.527,
    "currency": "EUR"
   }
  ],

@@ -590,5 +590,19 @@
 "kind": "flight",
 "text": "София ⇄ Атина",
 "price": 114
+},
+{
+"t": "2026-12-02T16:30+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 28.0,
+"short": null
+},
+{
+"t": "2026-12-02T16:30+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 45.9,
+"short": null
 }
 ]
