@@ -1,6 +1,6 @@
 {
  "day": "2026-12-02",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -43,7 +43,21 @@
    "promo": 45.9,
    "discount": 0.527,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Капак Tescoma Unicover, 32 см",
+   "promo": 5.9,
+   "discount": 0.754,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа Weide 234",
+   "promo": 30.64,
+   "discount": 0.556,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
