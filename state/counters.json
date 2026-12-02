@@ -60,8 +60,12 @@
   {
    "price": 120,
    "route_text": "София ⇄ Лисабон"
+  },
+  {
+   "price": 126,
+   "route_text": "София ⇄ Memmingen"
   }
  ],
- "posts": 15,
+ "posts": 16,
  "verifies": 3
 }
