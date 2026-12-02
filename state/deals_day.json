@@ -1,6 +1,6 @@
 {
  "day": "2026-12-02",
- "count": 8,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,20 @@
    "name": "Дамски боти от естествена кожа Weide 234",
    "promo": 30.64,
    "discount": 0.556,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Планетарен миксер Goldmann GM-1115DP, 3500W, 16 л, 6 скорости + импулси, Таймер, Иноксова купа, LED, Инокс",
+   "promo": 199.9,
+   "discount": 0.556,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Сешоар за коса Dreame Miracle AHD9, 1600W, златист",
+   "promo": 196.6,
+   "discount": 0.417,
    "currency": "EUR"
   }
  ],

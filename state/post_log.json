@@ -648,5 +648,19 @@
 "kind": "flight",
 "text": "София ⇄ Memmingen",
 "price": 126
+},
+{
+"t": "2026-12-02T21:17+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 199.9,
+"short": null
+},
+{
+"t": "2026-12-02T21:17+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 196.6,
+"short": null
 }
 ]
