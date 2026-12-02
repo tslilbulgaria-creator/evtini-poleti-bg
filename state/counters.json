@@ -56,8 +56,12 @@
   {
    "price": 47,
    "route_text": "София ⇄ Брюксел"
+  },
+  {
+   "price": 120,
+   "route_text": "София ⇄ Лисабон"
   }
  ],
- "posts": 14,
+ "posts": 15,
  "verifies": 3
 }
