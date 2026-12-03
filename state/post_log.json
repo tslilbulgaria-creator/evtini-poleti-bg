@@ -692,5 +692,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Memmingen",
 "price": 102
+},
+{
+"t": "2026-12-03T10:50+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 679.9,
+"short": null
+},
+{
+"t": "2026-12-03T10:50+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 299.9,
+"short": null
 }
 ]

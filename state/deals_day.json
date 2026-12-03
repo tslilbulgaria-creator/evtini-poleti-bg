@@ -1,77 +1,21 @@
 {
- "day": "2026-12-02",
- "count": 10,
+ "day": "2026-12-03",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Shark Matrix Plus RV2620WDEU, 650 W, 0.3 л, 360 LiDAR, Автономия до 110 мин, Matrix Clean, Черен",
-   "promo": 189.9,
-   "discount": 0.568,
+   "name": "Прахосмукачка робот Dreame X50 Ultra RLX85CE‑6‑WH, 20000 Pa, AI разпознаване на препятствия, 360° навигация, Гласово управление, UV стерилизация, Бял",
+   "promo": 679.9,
+   "discount": 0.477,
    "currency": "EUR"
   },
   {
    "adv": "technomani.bg",
-   "name": "Електрическа фурна за пица Elit Pizzarella, 2200W, 7 програми, Термостат, Таймер, Черен/Инокс",
-   "promo": 135.9,
-   "discount": 0.468,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа с пух Bosido Classic Brown",
-   "promo": 30.64,
-   "discount": 0.589,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Потопяема помпа за мръсна вода Karcher SP 5 Dirt",
-   "promo": 46.9,
-   "discount": 0.531,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Нагревател за вода Oliver Voltz OV57100I, За стена, 3300W, 30-60C, Гъвкав силиконов маркуч, IPX4, Черен",
-   "promo": 28.0,
-   "discount": 0.726,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Abercrombie&amp;Fitch Fierce парфюм за мъже 100 мл - EDC",
-   "promo": 45.9,
-   "discount": 0.527,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Капак Tescoma Unicover, 32 см",
-   "promo": 5.9,
-   "discount": 0.754,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа Weide 234",
-   "promo": 30.64,
-   "discount": 0.556,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Планетарен миксер Goldmann GM-1115DP, 3500W, 16 л, 6 скорости + импулси, Таймер, Иноксова купа, LED, Инокс",
-   "promo": 199.9,
-   "discount": 0.556,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Сешоар за коса Dreame Miracle AHD9, 1600W, златист",
-   "promo": 196.6,
-   "discount": 0.417,
+   "name": "Пералня Muhler DDWM812WA, 8kg, Клас А, LED дисплей, 15 програми, 1200rpm, Anti-scald, Инверторен мотор, Бял",
+   "promo": 299.9,
+   "discount": 0.413,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
