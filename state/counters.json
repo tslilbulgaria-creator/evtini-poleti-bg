@@ -48,8 +48,12 @@
   {
    "price": 131,
    "route_text": "София ⇄ Рига"
+  },
+  {
+   "price": 134,
+   "route_text": "Варна ⇄ Дортмунд"
   }
  ],
- "posts": 12,
+ "posts": 13,
  "verifies": 8
 }
