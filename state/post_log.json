@@ -794,5 +794,19 @@
 "kind": "flight",
 "text": "София ⇄ Шарм ел Шейх",
 "price": 79
+},
+{
+"t": "2026-12-03T19:17+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 69.9,
+"short": null
+},
+{
+"t": "2026-12-03T19:17+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 115.06,
+"short": null
 }
 ]

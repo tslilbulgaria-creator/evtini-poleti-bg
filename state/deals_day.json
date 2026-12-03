@@ -1,6 +1,6 @@
 {
  "day": "2026-12-03",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -43,7 +43,21 @@
    "promo": 25.51,
    "discount": 0.544,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Газова печка Termomax TR42G, 4200W, 3 степени, Керамични пити ODS сензор, До 40 кв.м, Черен",
+   "promo": 69.9,
+   "discount": 0.543,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Сешоар за коса Ninja Shark SpeedStyle HD333EU, 1700W, 3 степени, бял",
+   "promo": 115.06,
+   "discount": 0.439,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
