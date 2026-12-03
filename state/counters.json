@@ -28,8 +28,12 @@
   {
    "price": 34,
    "route_text": "София ⇄ Рим"
+  },
+  {
+   "price": 233,
+   "route_text": "Варна ⇄ Ереван"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 8
 }
