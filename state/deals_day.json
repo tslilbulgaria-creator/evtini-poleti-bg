@@ -1,6 +1,6 @@
 {
  "day": "2026-12-03",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Пералня Muhler DDWM812WA, 8kg, Клас А, LED дисплей, 15 програми, 1200rpm, Anti-scald, Инверторен мотор, Бял",
    "promo": 299.9,
    "discount": 0.413,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QA/ Ø150HT - Битов вентилатор с автоматични жалузи, таймер и датчик за влага",
+   "promo": 30.6,
+   "discount": 0.557,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Clinique HAPPY HEART парфюм за жени EDP 100 мл",
+   "promo": 29.9,
+   "discount": 0.55,
    "currency": "EUR"
   }
  ],

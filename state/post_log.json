@@ -724,5 +724,19 @@
 "kind": "flight",
 "text": "София ⇄ Рим",
 "price": 34
+},
+{
+"t": "2026-12-03T13:37+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 30.6,
+"short": null
+},
+{
+"t": "2026-12-03T13:37+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 29.9,
+"short": null
 }
 ]
