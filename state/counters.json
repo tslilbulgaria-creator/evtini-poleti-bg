@@ -44,8 +44,12 @@
   {
    "price": 84,
    "route_text": "Варна ⇄ Франкфурт"
+  },
+  {
+   "price": 131,
+   "route_text": "София ⇄ Рига"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 8
 }
