@@ -762,5 +762,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Франкфурт",
 "price": 84
+},
+{
+"t": "2026-12-03T16:33+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 63.98,
+"short": null
+},
+{
+"t": "2026-12-03T16:33+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 25.51,
+"short": null
 }
 ]
