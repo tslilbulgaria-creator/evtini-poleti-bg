@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 3,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,20 @@
    "name": "Електрически скутер Xiaomi Electric Scooter 5 Max – BHR9615GL",
    "promo": 411.84,
    "discount": 0.412,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Dolce&amp;Gabbana Q by Dolce&amp;Gabbana парфюм за жени EDP 100 мл",
+   "promo": 55.9,
+   "discount": 0.494,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "РАЗПРОДАЖБА - Дамски боти от естествена кожа Weide Nabuk Black",
+   "promo": 43.72,
+   "discount": 0.495,
    "currency": "EUR"
   }
  ],
