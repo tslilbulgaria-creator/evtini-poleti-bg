@@ -56,8 +56,12 @@
   {
    "price": 76,
    "route_text": "София ⇄ Дортмунд"
+  },
+  {
+   "price": 85,
+   "route_text": "София ⇄ Хамбург"
   }
  ],
- "posts": 14,
+ "posts": 15,
  "verifies": 8
 }
