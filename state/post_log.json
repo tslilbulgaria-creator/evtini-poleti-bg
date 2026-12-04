@@ -838,5 +838,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Basel",
 "price": 56
+},
+{
+"t": "2026-12-04T09:42+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 14.9,
+"short": null
+},
+{
+"t": "2026-12-04T09:42+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 16.9,
+"short": null
 }
 ]

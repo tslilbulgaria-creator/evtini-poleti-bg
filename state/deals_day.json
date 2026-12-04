@@ -1,63 +1,21 @@
 {
- "day": "2026-12-03",
- "count": 8,
+ "day": "2026-12-04",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Dreame X50 Ultra RLX85CE‑6‑WH, 20000 Pa, AI разпознаване на препятствия, 360° навигация, Гласово управление, UV стерилизация, Бял",
-   "promo": 679.9,
-   "discount": 0.477,
+   "name": "Ултразвуков уред за почистване на лице Beautifly B-Scrub Young, 75 мин, Електростимулация, Ексфолиране, Намаля черни точки и акне, Йони, Бял",
+   "promo": 14.9,
+   "discount": 0.757,
    "currency": "EUR"
   },
   {
    "adv": "technomani.bg",
-   "name": "Пералня Muhler DDWM812WA, 8kg, Клас А, LED дисплей, 15 програми, 1200rpm, Anti-scald, Инверторен мотор, Бял",
-   "promo": 299.9,
-   "discount": 0.413,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QA/ Ø150HT - Битов вентилатор с автоматични жалузи, таймер и датчик за влага",
-   "promo": 30.6,
-   "discount": 0.557,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Clinique HAPPY HEART парфюм за жени EDP 100 мл",
-   "promo": 29.9,
-   "discount": 0.55,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Конвектор с Wi-Fi Oliver Voltz OV51974C, 2000W, Дистанционно, Таймер, LED, Бял",
-   "promo": 63.98,
-   "discount": 0.642,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки мокасини от естествена кожа Volcan",
-   "promo": 25.51,
-   "discount": 0.544,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Газова печка Termomax TR42G, 4200W, 3 степени, Керамични пити ODS сензор, До 40 кв.м, Черен",
-   "promo": 69.9,
-   "discount": 0.543,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Сешоар за коса Ninja Shark SpeedStyle HD333EU, 1700W, 3 степени, бял",
-   "promo": 115.06,
-   "discount": 0.439,
+   "name": "Електронен кантар Medisana Target Scale 3, Bluetooth, Съвместима с Android и iOS, Kg, Lb, 0,1-180 Kg, 360 x 360, Черен",
+   "promo": 16.9,
+   "discount": 0.669,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
