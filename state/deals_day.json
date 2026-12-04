@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "РАЗПРОДАЖБА - Дамски боти от естествена кожа Weide Nabuk",
    "promo": 43.72,
    "discount": 0.495,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Вакуумен блендер Beper BP.620, 1000W, 1L, BPA Free, Шумоизолираща капачка, Soft Touch, 2скорости+импулси, Черен",
+   "promo": 94.99,
+   "discount": 0.587,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Табуретка Homa 244, Москва",
+   "promo": 3.9,
+   "discount": 0.788,
    "currency": "EUR"
   }
  ],
