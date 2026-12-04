@@ -871,5 +871,11 @@
 "text": "airtrade.bg",
 "price": 411.84,
 "short": null
+},
+{
+"t": "2026-12-04T11:48+02:00",
+"kind": "flight",
+"text": "София ⇄ Маракеш",
+"price": 56
 }
 ]
