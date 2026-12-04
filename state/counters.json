@@ -60,8 +60,12 @@
   {
    "price": 85,
    "route_text": "София ⇄ Хамбург"
+  },
+  {
+   "price": 101,
+   "route_text": "София ⇄ Копенхаген"
   }
  ],
- "posts": 15,
+ "posts": 16,
  "verifies": 8
 }
