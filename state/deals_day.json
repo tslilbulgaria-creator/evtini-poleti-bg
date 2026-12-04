@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 5,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,13 @@
    "name": "РАЗПРОДАЖБА - Дамски боти от естествена кожа Weide Nabuk Black",
    "promo": 43.72,
    "discount": 0.495,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Прахосмукачка робот Dreame Matrix 10 Ultra RLX95CE-BK, 30000 Pa, 220 мин, 3.5/4 л, Разпознаване на настилки, Измиване с гореща вода, Самопочистване, Черен",
+   "promo": 949.9,
+   "discount": 0.441,
    "currency": "EUR"
   }
  ],
