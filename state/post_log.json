@@ -928,5 +928,19 @@
 "kind": "flight",
 "text": "София ⇄ Берлин",
 "price": 45
+},
+{
+"t": "2026-12-04T16:31+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 39.9,
+"short": null
+},
+{
+"t": "2026-12-04T16:32+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 24.82,
+"short": null
 }
 ]

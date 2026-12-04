@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -42,6 +42,20 @@
    "name": "Прахосмукачка робот Dreame Matrix 10 Ultra RLX95CE-BK, 30000 Pa, 220 мин, 3.5/4 л, Разпознаване на настилки, Измиване с гореща вода, Самопочистване, Черен",
    "promo": 949.9,
    "discount": 0.441,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Нутри блендер Rohnson R-599, 1200W, 2 буркана, 3 функции, Титаниево покритие, Черен/Инокс",
+   "promo": 39.9,
+   "discount": 0.556,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QA/ Ø150T - Битов вентилатор с автоматични жалузи и таймер",
+   "promo": 24.82,
+   "discount": 0.571,
    "currency": "EUR"
   }
  ],
