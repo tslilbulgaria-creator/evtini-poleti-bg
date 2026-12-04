@@ -972,5 +972,19 @@
 "kind": "flight",
 "text": "София ⇄ Хамбург",
 "price": 85
+},
+{
+"t": "2026-12-04T20:12+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 43.92,
+"short": null
+},
+{
+"t": "2026-12-04T20:12+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 43.72,
+"short": null
 }
 ]

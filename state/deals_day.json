@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 8,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -57,7 +57,21 @@
    "promo": 24.82,
    "discount": 0.571,
    "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Issey Miyake L&#039;Eau d&#039;Issey pour Homme Vetiver парфюм за мъже 100 мл - EDT",
+   "promo": 43.92,
+   "discount": 0.512,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "РАЗПРОДАЖБА - Дамски боти от естествена кожа Weide Nabuk",
+   "promo": 43.72,
+   "discount": 0.495,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
