@@ -12,8 +12,12 @@
   {
    "price": 127,
    "route_text": "Варна ⇄ Берлин"
+  },
+  {
+   "price": 63,
+   "route_text": "София ⇄ Париж"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 0
 }
