@@ -942,5 +942,11 @@
 "text": "airtrade.bg",
 "price": 24.82,
 "short": null
+},
+{
+"t": "2026-12-04T16:33+02:00",
+"kind": "flight",
+"text": "София ⇄ Валенсия",
+"price": 65
 }
 ]
