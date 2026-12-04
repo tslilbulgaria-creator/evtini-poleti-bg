@@ -52,8 +52,12 @@
   {
    "price": 120,
    "route_text": "Варна ⇄ Брюксел"
+  },
+  {
+   "price": 76,
+   "route_text": "София ⇄ Дортмунд"
   }
  ],
- "posts": 13,
+ "posts": 14,
  "verifies": 8
 }
