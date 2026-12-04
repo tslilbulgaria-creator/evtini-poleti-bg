@@ -916,5 +916,11 @@
 "text": "alleop.bg",
 "price": 949.9,
 "short": null
+},
+{
+"t": "2026-12-04T14:49+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Братислава",
+"price": 35
 }
 ]
