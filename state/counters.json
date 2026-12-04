@@ -64,8 +64,12 @@
   {
    "price": 101,
    "route_text": "София ⇄ Копенхаген"
+  },
+  {
+   "price": 48,
+   "route_text": "Варна ⇄ Рим"
   }
  ],
- "posts": 16,
+ "posts": 17,
  "verifies": 8
 }
