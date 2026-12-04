@@ -864,5 +864,12 @@
 "kind": "flight",
 "text": "София ⇄ Париж",
 "price": 63
+},
+{
+"t": "2026-12-04T11:29+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 411.84,
+"short": null
 }
 ]

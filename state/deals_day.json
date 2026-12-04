@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Електронен кантар Medisana Target Scale 3, Bluetooth, Съвместима с Android и iOS, Kg, Lb, 0,1-180 Kg, 360 x 360, Черен",
    "promo": 16.9,
    "discount": 0.669,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Електрически скутер Xiaomi Electric Scooter 5 Max – BHR9615GL",
+   "promo": 411.84,
+   "discount": 0.412,
    "currency": "EUR"
   }
  ],
