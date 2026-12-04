@@ -8,8 +8,12 @@
   {
    "price": 56,
    "route_text": "Варна ⇄ Basel"
+  },
+  {
+   "price": 127,
+   "route_text": "Варна ⇄ Берлин"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 0
 }

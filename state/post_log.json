@@ -852,5 +852,11 @@
 "text": "technomani.bg",
 "price": 16.9,
 "short": null
+},
+{
+"t": "2026-12-04T10:05+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Берлин",
+"price": 127
 }
 ]
