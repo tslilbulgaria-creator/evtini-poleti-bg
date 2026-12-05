@@ -1050,5 +1050,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Memmingen",
 "price": 91
+},
+{
+"t": "2026-12-05T11:07+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 48.74,
+"short": null
 }
 ]
