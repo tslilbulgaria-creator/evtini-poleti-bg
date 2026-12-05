@@ -1024,5 +1024,19 @@
 "kind": "flight",
 "text": "София ⇄ Катовице",
 "price": 99
+},
+{
+"t": "2026-12-05T09:29+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 47.5,
+"short": null
+},
+{
+"t": "2026-12-05T09:29+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 19.9,
+"short": null
 }
 ]

@@ -1,91 +1,21 @@
 {
- "day": "2026-12-04",
- "count": 12,
+ "day": "2026-12-05",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Ултразвуков уред за почистване на лице Beautifly B-Scrub Young, 75 мин, Електростимулация, Ексфолиране, Намаля черни точки и акне, Йони, Бял",
-   "promo": 14.9,
-   "discount": 0.757,
+   "name": "Електрически тиган Oliver Voltz OV51010A, 1650W, 5.5 литра, 5 нива, Термостат, Черен/Сребрист",
+   "promo": 47.5,
+   "discount": 0.643,
    "currency": "EUR"
   },
   {
    "adv": "technomani.bg",
-   "name": "Електронен кантар Medisana Target Scale 3, Bluetooth, Съвместима с Android и iOS, Kg, Lb, 0,1-180 Kg, 360 x 360, Черен",
-   "promo": 16.9,
-   "discount": 0.669,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Електрически скутер Xiaomi Electric Scooter 5 Max – BHR9615GL",
-   "promo": 411.84,
-   "discount": 0.412,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Dolce&amp;Gabbana Q by Dolce&amp;Gabbana парфюм за жени EDP 100 мл",
-   "promo": 55.9,
-   "discount": 0.494,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "РАЗПРОДАЖБА - Дамски боти от естествена кожа Weide Nabuk Black",
-   "promo": 43.72,
-   "discount": 0.495,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Dreame Matrix 10 Ultra RLX95CE-BK, 30000 Pa, 220 мин, 3.5/4 л, Разпознаване на настилки, Измиване с гореща вода, Самопочистване, Черен",
-   "promo": 949.9,
-   "discount": 0.441,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Нутри блендер Rohnson R-599, 1200W, 2 буркана, 3 функции, Титаниево покритие, Черен/Инокс",
-   "promo": 39.9,
-   "discount": 0.556,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QA/ Ø150T - Битов вентилатор с автоматични жалузи и таймер",
-   "promo": 24.82,
-   "discount": 0.571,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Issey Miyake L&#039;Eau d&#039;Issey pour Homme Vetiver парфюм за мъже 100 мл - EDT",
-   "promo": 43.92,
-   "discount": 0.512,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "РАЗПРОДАЖБА - Дамски боти от естествена кожа Weide Nabuk",
-   "promo": 43.72,
-   "discount": 0.495,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Вакуумен блендер Beper BP.620, 1000W, 1L, BPA Free, Шумоизолираща капачка, Soft Touch, 2скорости+импулси, Черен",
-   "promo": 94.99,
-   "discount": 0.587,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Табуретка Homa 244, Москва",
-   "promo": 3.9,
-   "discount": 0.788,
+   "name": "Комплект ножове HausRoland HR619-7, 7 части, Неръждаема стомана, Поставка, Ножица, Инокс",
+   "promo": 19.9,
+   "discount": 0.611,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
