@@ -1,6 +1,11 @@
 {
  "day": "2026-12-05",
- "deals": [],
- "posts": 0,
+ "deals": [
+  {
+   "price": 71,
+   "route_text": "Пловдив ⇄ Милано"
+  }
+ ],
+ "posts": 1,
  "verifies": 0
 }
