@@ -64,8 +64,12 @@
   {
    "price": 77,
    "route_text": "София ⇄ Мадрид"
+  },
+  {
+   "price": 81,
+   "route_text": "София ⇄ Малага"
   }
  ],
- "posts": 16,
+ "posts": 17,
  "verifies": 2
 }
