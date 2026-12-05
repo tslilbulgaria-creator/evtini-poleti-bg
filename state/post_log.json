@@ -1147,5 +1147,11 @@
 "text": "alleop.bg",
 "price": 699.9,
 "short": null
+},
+{
+"t": "2026-12-05T18:33+02:00",
+"kind": "flight",
+"text": "София ⇄ Осло",
+"price": 137
 }
 ]
