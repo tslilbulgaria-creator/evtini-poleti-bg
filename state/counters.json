@@ -40,8 +40,12 @@
   {
    "price": 111,
    "route_text": "София ⇄ Дъблин"
+  },
+  {
+   "price": 128,
+   "route_text": "София ⇄ Варна"
   }
  ],
- "posts": 10,
+ "posts": 11,
  "verifies": 2
 }
