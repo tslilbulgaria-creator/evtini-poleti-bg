@@ -56,8 +56,12 @@
   {
    "price": 72,
    "route_text": "София ⇄ Шарм ел Шейх"
+  },
+  {
+   "price": 149,
+   "route_text": "София ⇄ Мюнхен"
   }
  ],
- "posts": 14,
+ "posts": 15,
  "verifies": 2
 }
