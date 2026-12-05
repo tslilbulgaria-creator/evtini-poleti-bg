@@ -12,8 +12,12 @@
   {
    "price": 104,
    "route_text": "София ⇄ Дюселдорф"
+  },
+  {
+   "price": 91,
+   "route_text": "Варна ⇄ Memmingen"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 0
 }
