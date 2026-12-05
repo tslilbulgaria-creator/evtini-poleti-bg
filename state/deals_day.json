@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,13 @@
    "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Green",
    "promo": 31.74,
    "discount": 0.57,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Прахосмукачка робот Philips Series 9000 XU9100/10, 6500 mAh, 8000 Pa, WiFi, LiDAR, PowerCyclone, EPA 11, Сухо/мокро почистване, Бронз/златист",
+   "promo": 699.9,
+   "discount": 0.444,
    "currency": "EUR"
   }
  ],
