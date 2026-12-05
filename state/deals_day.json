@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Silver",
    "promo": 31.74,
    "discount": 0.57,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Професионален уред за почистване на четки за грим Vivva Brushnista, 2в1, Компактен дизайн, USB, Бял",
+   "promo": 11.9,
+   "discount": 0.767,
    "currency": "EUR"
   }
  ],
