@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 5,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,13 @@
    "name": "Професионален уред за почистване на четки за грим Vivva Brushnista, 2в1, Компактен дизайн, USB, Бял",
    "promo": 11.9,
    "discount": 0.767,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Вертикална прахосмукачка Rohnson R-1228, 800W, 1л. контейнер, Кабел 7м.",
+   "promo": 46.9,
+   "discount": 0.531,
    "currency": "EUR"
   }
  ],
