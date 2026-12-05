@@ -1160,5 +1160,11 @@
 "text": "technomani.bg",
 "price": 2.9,
 "short": null
+},
+{
+"t": "2026-12-05T19:24+02:00",
+"kind": "flight",
+"text": "София ⇄ Шарм ел Шейх",
+"price": 72
 }
 ]

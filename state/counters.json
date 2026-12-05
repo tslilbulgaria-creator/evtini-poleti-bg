@@ -52,8 +52,12 @@
   {
    "price": 137,
    "route_text": "София ⇄ Осло"
+  },
+  {
+   "price": 72,
+   "route_text": "София ⇄ Шарм ел Шейх"
   }
  ],
- "posts": 13,
+ "posts": 14,
  "verifies": 2
 }
