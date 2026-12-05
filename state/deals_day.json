@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "Комплект еротични връзки за ръце",
    "promo": 2.9,
    "discount": 0.811,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Сензор за отваряне на врати и прозорци X-Sense SDS0A",
+   "promo": 10.57,
+   "discount": 0.65,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Abercrombie&amp;Fitch Naturally Fierce парфюм за жени 100 мл - EDP",
+   "promo": 23.47,
+   "discount": 0.567,
    "currency": "EUR"
   }
  ],
