@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -64,7 +64,14 @@
    "promo": 699.9,
    "discount": 0.444,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Комплект еротични връзки за ръце",
+   "promo": 2.9,
+   "discount": 0.811,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }

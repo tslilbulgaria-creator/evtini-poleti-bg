@@ -1153,5 +1153,12 @@
 "kind": "flight",
 "text": "София ⇄ Осло",
 "price": 137
+},
+{
+"t": "2026-12-05T19:03+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 2.9,
+"short": null
 }
 ]
