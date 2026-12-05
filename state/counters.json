@@ -36,8 +36,12 @@
   {
    "price": 52,
    "route_text": "София ⇄ Барселона"
+  },
+  {
+   "price": 111,
+   "route_text": "София ⇄ Дъблин"
   }
  ],
- "posts": 9,
+ "posts": 10,
  "verifies": 2
 }

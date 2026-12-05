@@ -1115,5 +1115,11 @@
 "text": "airtrade.bg",
 "price": 20.44,
 "short": null
+},
+{
+"t": "2026-12-05T16:00+02:00",
+"kind": "flight",
+"text": "София ⇄ Дъблин",
+"price": 111
 }
 ]
