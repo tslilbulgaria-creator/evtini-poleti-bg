@@ -1127,5 +1127,12 @@
 "kind": "flight",
 "text": "София ⇄ Варна",
 "price": 128
+},
+{
+"t": "2026-12-05T16:58+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 31.74,
+"short": null
 }
 ]

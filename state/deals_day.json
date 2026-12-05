@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Масажор за лице ANLAN 01-ADRY32-02A, 450 mAh, бял",
    "promo": 20.44,
    "discount": 0.583,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Green",
+   "promo": 31.74,
+   "discount": 0.57,
    "currency": "EUR"
   }
  ],
