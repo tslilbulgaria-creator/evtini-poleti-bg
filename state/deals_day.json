@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Безжични слушалки JBL Tune 670NC, Bluetooth, черни",
    "promo": 48.74,
    "discount": 0.508,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Silver",
+   "promo": 31.74,
+   "discount": 0.57,
    "currency": "EUR"
   }
  ],
