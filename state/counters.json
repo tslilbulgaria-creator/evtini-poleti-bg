@@ -44,8 +44,12 @@
   {
    "price": 59,
    "route_text": "София ⇄ Виена"
+  },
+  {
+   "price": 64,
+   "route_text": "София ⇄ Валенсия"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 3
 }
