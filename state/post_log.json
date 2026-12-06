@@ -1352,5 +1352,11 @@
 "text": "alleop.bg",
 "price": 59.99,
 "short": null
+},
+{
+"t": "2026-12-06T19:08+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Брюксел",
+"price": 120
 }
 ]
