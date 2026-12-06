@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Робот за почистване на басейни Xiaomi Lydsto P1, 150W, SMART, За до 180 м2, 3 л, 3 четки, Таймер, Бял",
    "promo": 749.0,
    "discount": 0.437,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QA/ Ø150 - Битов вентилатор с автоматични жалузи",
+   "promo": 20.38,
+   "discount": 0.573,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide",
+   "promo": 35.74,
+   "discount": 0.516,
    "currency": "EUR"
   }
  ],
