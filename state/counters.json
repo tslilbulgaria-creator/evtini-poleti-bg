@@ -1,6 +1,15 @@
 {
  "day": "2026-12-06",
- "deals": [],
- "posts": 0,
- "verifies": 0
+ "deals": [
+  {
+   "price": 240,
+   "route_text": "Варна ⇄ Кьолн"
+  },
+  {
+   "price": 65,
+   "route_text": "Варна ⇄ Дортмунд"
+  }
+ ],
+ "posts": 2,
+ "verifies": 2
 }
