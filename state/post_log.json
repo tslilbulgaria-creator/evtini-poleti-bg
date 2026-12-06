@@ -1242,5 +1242,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Basel",
 "price": 54
+},
+{
+"t": "2026-12-06T11:06+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 35.9,
+"short": null
 }
 ]
