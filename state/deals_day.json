@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Стенно бюро Kalune Design 854KLN1506, 50х70 см, Меламиново покритие/метал, Кафяв/черен",
    "promo": 15.9,
    "discount": 0.601,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Робот за почистване на басейни Xiaomi Lydsto P1, 150W, SMART, За до 180 м2, 3 л, 3 четки, Таймер, Бял",
+   "promo": 749.0,
+   "discount": 0.437,
    "currency": "EUR"
   }
  ],

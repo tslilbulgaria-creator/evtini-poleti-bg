@@ -1268,5 +1268,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Берлин",
 "price": 105
+},
+{
+"t": "2026-12-06T13:04+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 749.0,
+"short": null
 }
 ]
