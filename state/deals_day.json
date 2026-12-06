@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,20 @@
    "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide",
    "promo": 35.74,
    "discount": 0.516,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Clinique HAPPY парфюм за мъже EDC 100 мл",
+   "promo": 30.9,
+   "discount": 0.535,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Вертикална безкабелна прахосмукачка стик MAR VC-501, 10 000 Pa, DC, LED осветление, Турбо четка, Сив/син",
+   "promo": 51.9,
+   "discount": 0.48,
    "currency": "EUR"
   }
  ],

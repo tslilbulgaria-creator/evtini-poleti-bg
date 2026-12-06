@@ -1319,5 +1319,19 @@
 "kind": "flight",
 "text": "София ⇄ Валенсия",
 "price": 64
+},
+{
+"t": "2026-12-06T17:00+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 30.9,
+"short": null
+},
+{
+"t": "2026-12-06T17:00+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 51.9,
+"short": null
 }
 ]
