@@ -1333,5 +1333,11 @@
 "text": "technomani.bg",
 "price": 51.9,
 "short": null
+},
+{
+"t": "2026-12-06T17:46+02:00",
+"kind": "flight",
+"text": "София ⇄ Палермо",
+"price": 52
 }
 ]
