@@ -1255,5 +1255,12 @@
 "kind": "flight",
 "text": "София ⇄ Ница",
 "price": 75
+},
+{
+"t": "2026-12-06T12:06+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 15.9,
+"short": null
 }
 ]

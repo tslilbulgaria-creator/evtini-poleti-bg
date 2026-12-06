@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Marc Jacobs HONEY парфюм за жени 100 мл - EDP",
    "promo": 35.9,
    "discount": 0.525,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Стенно бюро Kalune Design 854KLN1506, 50х70 см, Меламиново покритие/метал, Кафяв/черен",
+   "promo": 15.9,
+   "discount": 0.601,
    "currency": "EUR"
   }
  ],
