@@ -52,8 +52,12 @@
   {
    "price": 52,
    "route_text": "София ⇄ Палермо"
+  },
+  {
+   "price": 44,
+   "route_text": "София ⇄ Кишинев"
   }
  ],
- "posts": 13,
- "verifies": 3
+ "posts": 14,
+ "verifies": 4
 }
