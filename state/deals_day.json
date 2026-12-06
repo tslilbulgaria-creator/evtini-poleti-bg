@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "Фритюрник с горещ въздух Air Fryer Beper P101FRI051, 1400 W, 5l, 8 програми, 80-200C, Таймер, Черен",
    "promo": 59.99,
    "discount": 0.609,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Стаен Термостат Heatmiser Edge-HC",
+   "promo": 38.99,
+   "discount": 0.511,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide",
+   "promo": 35.74,
+   "discount": 0.516,
    "currency": "EUR"
   }
  ],

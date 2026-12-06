@@ -1370,5 +1370,19 @@
 "kind": "flight",
 "text": "София ⇄ Хамбург",
 "price": 71
+},
+{
+"t": "2026-12-06T21:10+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 38.99,
+"short": null
+},
+{
+"t": "2026-12-06T21:10+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 35.74,
+"short": null
 }
 ]
