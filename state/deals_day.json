@@ -1,91 +1,21 @@
 {
- "day": "2026-12-05",
- "count": 12,
+ "day": "2026-12-06",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Електрически тиган Oliver Voltz OV51010A, 1650W, 5.5 литра, 5 нива, Термостат, Черен/Сребрист",
-   "promo": 47.5,
-   "discount": 0.643,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Комплект ножове HausRoland HR619-7, 7 части, Неръждаема стомана, Поставка, Ножица, Инокс",
-   "promo": 19.9,
-   "discount": 0.611,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Безжични слушалки JBL Tune 670NC, Bluetooth, черни",
-   "promo": 48.74,
-   "discount": 0.508,
+   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSECA, 300W, 4.8 л, Direct drive, 10 скорости, Червен",
+   "promo": 419.9,
+   "discount": 0.47,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Silver",
+   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Beige",
    "promo": 31.74,
    "discount": 0.57,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Професионален уред за почистване на четки за грим Vivva Brushnista, 2в1, Компактен дизайн, USB, Бял",
-   "promo": 11.9,
-   "discount": 0.767,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Вертикална прахосмукачка Rohnson R-1228, 800W, 1л. контейнер, Кабел 7м.",
-   "promo": 46.9,
-   "discount": 0.531,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Масажор за лице ANLAN 01-ADRY32-02A, 450 mAh, бял",
-   "promo": 20.44,
-   "discount": 0.583,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Green",
-   "promo": 31.74,
-   "discount": 0.57,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Philips Series 9000 XU9100/10, 6500 mAh, 8000 Pa, WiFi, LiDAR, PowerCyclone, EPA 11, Сухо/мокро почистване, Бронз/златист",
-   "promo": 699.9,
-   "discount": 0.444,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Комплект еротични връзки за ръце",
-   "promo": 2.9,
-   "discount": 0.811,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Сензор за отваряне на врати и прозорци X-Sense SDS0A",
-   "promo": 10.57,
-   "discount": 0.65,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Abercrombie&amp;Fitch Naturally Fierce парфюм за жени 100 мл - EDP",
-   "promo": 23.47,
-   "discount": 0.567,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
