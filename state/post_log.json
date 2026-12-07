@@ -1435,5 +1435,11 @@
 "text": "obui.bg",
 "price": 42.85,
 "short": null
+},
+{
+"t": "2026-12-07T11:45+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Memmingen",
+"price": 91
 }
 ]
