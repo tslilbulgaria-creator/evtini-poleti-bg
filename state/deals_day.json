@@ -1,91 +1,21 @@
 {
- "day": "2026-12-06",
- "count": 12,
+ "day": "2026-12-07",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSECA, 300W, 4.8 л, Direct drive, 10 скорости, Червен",
-   "promo": 419.9,
-   "discount": 0.47,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide 6153 Beige",
-   "promo": 31.74,
-   "discount": 0.57,
+   "name": "Отоплител и овлажнител 2в1 HomeVero HV-SFH1500, 1500 W, 3D Пламък, Дистанционно, Таймер, Осцилация, 15-45 C, Черен",
+   "promo": 49.99,
+   "discount": 0.624,
    "currency": "EUR"
   },
   {
    "adv": "perfume-bg.eu",
-   "name": "Marc Jacobs HONEY парфюм за жени 100 мл - EDP",
-   "promo": 35.9,
-   "discount": 0.525,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Стенно бюро Kalune Design 854KLN1506, 50х70 см, Меламиново покритие/метал, Кафяв/черен",
-   "promo": 15.9,
-   "discount": 0.601,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Робот за почистване на басейни Xiaomi Lydsto P1, 150W, SMART, За до 180 м2, 3 л, 3 четки, Таймер, Бял",
-   "promo": 749.0,
-   "discount": 0.437,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QA/ Ø150 - Битов вентилатор с автоматични жалузи",
-   "promo": 20.38,
-   "discount": 0.573,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide",
-   "promo": 35.74,
-   "discount": 0.516,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Clinique HAPPY парфюм за мъже EDC 100 мл",
+   "name": "Clinique HAPPY парфюм за жени EDP 100 мл",
    "promo": 30.9,
    "discount": 0.535,
    "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Вертикална безкабелна прахосмукачка стик MAR VC-501, 10 000 Pa, DC, LED осветление, Турбо четка, Сив/син",
-   "promo": 51.9,
-   "discount": 0.48,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Фритюрник с горещ въздух Air Fryer Beper P101FRI051, 1400 W, 5l, 8 програми, 80-200C, Таймер, Черен",
-   "promo": 59.99,
-   "discount": 0.609,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Стаен Термостат Heatmiser Edge-HC",
-   "promo": 38.99,
-   "discount": 0.511,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски водоустойчиви ортопедични апрески с естествена кожа Weide",
-   "promo": 35.74,
-   "discount": 0.516,
-   "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
