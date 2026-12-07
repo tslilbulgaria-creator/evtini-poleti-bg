@@ -1,6 +1,6 @@
 {
  "day": "2026-12-07",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,20 @@
    "name": "Donna Karan DKNY парфюм за жени EDP 100 мл",
    "promo": 35.9,
    "discount": 0.519,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Влагоабсорбатор Oliver Voltz OV51763A, До 45 м2, 150 м3/ч, 1.8 л, 12 л/ден, LED дисплей, Таймер, Йонизатор, Бял",
+   "promo": 106.9,
+   "discount": 0.421,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от еко кожа Comer YCC-63",
+   "promo": 20.4,
+   "discount": 0.556,
    "currency": "EUR"
   }
  ],
