@@ -44,8 +44,12 @@
   {
    "price": 122,
    "route_text": "София ⇄ Варна"
+  },
+  {
+   "price": 138,
+   "route_text": "Варна ⇄ Гданск"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 2
 }
