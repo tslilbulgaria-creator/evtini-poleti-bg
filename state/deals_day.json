@@ -1,6 +1,6 @@
 {
  "day": "2026-12-07",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "QS/ Ø150T - Вентилатор за баня с клапа и таймер",
    "promo": 18.52,
    "discount": 0.567,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Арома дифузер Grundig ED-12133, 140 мл, USB, LED светлина, 8 цвята, Бял",
+   "promo": 13.0,
+   "discount": 0.746,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Donna Karan DKNY парфюм за жени EDP 100 мл",
+   "promo": 35.9,
+   "discount": 0.519,
    "currency": "EUR"
   }
  ],
