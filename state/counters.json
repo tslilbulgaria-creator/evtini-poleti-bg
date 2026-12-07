@@ -4,8 +4,12 @@
   {
    "price": 74,
    "route_text": "София ⇄ Болоня"
+  },
+  {
+   "price": 61,
+   "route_text": "Пловдив ⇄ Милано"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 1
 }
