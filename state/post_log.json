@@ -1461,5 +1461,11 @@
 "text": "airtrade.bg",
 "price": 18.52,
 "short": null
+},
+{
+"t": "2026-12-07T13:27+02:00",
+"kind": "flight",
+"text": "София ⇄ Катовице",
+"price": 91
 }
 ]

@@ -24,8 +24,12 @@
   {
    "price": 121,
    "route_text": "Бургас ⇄ София"
+  },
+  {
+   "price": 91,
+   "route_text": "София ⇄ Катовице"
   }
  ],
- "posts": 6,
+ "posts": 7,
  "verifies": 1
 }
