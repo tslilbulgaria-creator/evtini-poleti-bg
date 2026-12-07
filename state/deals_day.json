@@ -1,6 +1,6 @@
 {
  "day": "2026-12-07",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -64,7 +64,14 @@
    "promo": 20.4,
    "discount": 0.556,
    "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Прахосмукачка робот Dreame L10s Plus RLL42SD, 7000 Pa, 5200 mAh, 60W, До 145 м2, Станция за зареждане и автоматично изпразване, Автономия 155 мин, Бял",
+   "promo": 349.9,
+   "discount": 0.474,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
