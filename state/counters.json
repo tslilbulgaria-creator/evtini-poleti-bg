@@ -8,8 +8,12 @@
   {
    "price": 61,
    "route_text": "Пловдив ⇄ Милано"
+  },
+  {
+   "price": 149,
+   "route_text": "Варна ⇄ Париж"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 1
 }
