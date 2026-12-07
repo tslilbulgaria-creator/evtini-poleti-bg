@@ -1,6 +1,6 @@
 {
  "day": "2026-12-07",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Clinique HAPPY парфюм за жени EDP 100 мл",
    "promo": 30.9,
    "discount": 0.535,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа със зимна вата Bosido Nappa Beige РАЗПРОДАЖБА",
+   "promo": 42.85,
+   "discount": 0.495,
    "currency": "EUR"
   }
  ],

@@ -1428,5 +1428,12 @@
 "kind": "flight",
 "text": "София ⇄ Копенхаген",
 "price": 91
+},
+{
+"t": "2026-12-07T11:41+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 42.85,
+"short": null
 }
 ]
