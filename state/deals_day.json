@@ -1,6 +1,6 @@
 {
  "day": "2026-12-07",
- "count": 3,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,20 @@
    "name": "Дамски боти от естествена кожа със зимна вата Bosido Nappa Beige РАЗПРОДАЖБА",
    "promo": 42.85,
    "discount": 0.495,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Сушилник за съдове Muhler MR-4831CR 48x31x10cm, лилав",
+   "promo": 9.9,
+   "discount": 0.635,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QS/ Ø150T - Вентилатор за баня с клапа и таймер",
+   "promo": 18.52,
+   "discount": 0.567,
    "currency": "EUR"
   }
  ],
