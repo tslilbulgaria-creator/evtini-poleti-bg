@@ -28,8 +28,12 @@
   {
    "price": 91,
    "route_text": "София ⇄ Катовице"
+  },
+  {
+   "price": 43,
+   "route_text": "София ⇄ Неапол"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 1
 }
