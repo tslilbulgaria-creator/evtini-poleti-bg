@@ -1596,5 +1596,11 @@
 "text": "perfume-bg.eu",
 "price": 18.9,
 "short": null
+},
+{
+"t": "2026-12-08T09:54+02:00",
+"kind": "flight",
+"text": "София ⇄ Прага",
+"price": 58
 }
 ]
