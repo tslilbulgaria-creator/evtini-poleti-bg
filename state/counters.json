@@ -16,8 +16,12 @@
   {
    "price": 75,
    "route_text": "София ⇄ Истанбул"
+  },
+  {
+   "price": 144,
+   "route_text": "София ⇄ Франкфурт"
   }
  ],
- "posts": 4,
+ "posts": 5,
  "verifies": 1
 }
