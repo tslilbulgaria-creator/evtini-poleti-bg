@@ -1660,5 +1660,11 @@
 "text": "alleop.bg",
 "price": 539.0,
 "short": null
+},
+{
+"t": "2026-12-08T14:48+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Будапеща",
+"price": 102
 }
 ]
