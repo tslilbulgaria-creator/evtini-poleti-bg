@@ -36,8 +36,12 @@
   {
    "price": 102,
    "route_text": "Варна ⇄ Будапеща"
+  },
+  {
+   "price": 42,
+   "route_text": "Варна ⇄ Братислава"
   }
  ],
- "posts": 9,
- "verifies": 2
+ "posts": 10,
+ "verifies": 3
 }
