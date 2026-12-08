@@ -1570,5 +1570,11 @@
 "text": "airtrade.bg",
 "price": 15.31,
 "short": null
+},
+{
+"t": "2026-12-08T08:05+02:00",
+"kind": "flight",
+"text": "София ⇄ Щутгарт",
+"price": 72
 }
 ]
