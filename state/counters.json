@@ -52,8 +52,12 @@
   {
    "price": 49,
    "route_text": "София ⇄ Палермо"
+  },
+  {
+   "price": 61,
+   "route_text": "Варна ⇄ Брюксел"
   }
  ],
- "posts": 13,
- "verifies": 4
+ "posts": 14,
+ "verifies": 5
 }

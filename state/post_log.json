@@ -1711,5 +1711,11 @@
 "text": "technomani.bg",
 "price": 20.9,
 "short": null
+},
+{
+"t": "2026-12-08T18:51+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Брюксел",
+"price": 61
 }
 ]
