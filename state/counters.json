@@ -28,8 +28,12 @@
   {
    "price": 118,
    "route_text": "Варна ⇄ Берлин"
+  },
+  {
+   "price": 54,
+   "route_text": "София ⇄ Маракеш"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 2
 }
