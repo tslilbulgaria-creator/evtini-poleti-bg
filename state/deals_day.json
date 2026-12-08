@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 11,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -77,6 +77,13 @@
    "name": "Комплект инструменти Makita E-11689, 256 части",
    "promo": 74.72,
    "discount": 0.434,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Dsquared Red Wood парфюм за жени 50 мл - EDT",
+   "promo": 16.9,
+   "discount": 0.576,
    "currency": "EUR"
   }
  ],
