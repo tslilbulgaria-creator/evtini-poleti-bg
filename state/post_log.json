@@ -1692,5 +1692,11 @@
 "text": "obui.bg",
 "price": 20.4,
 "short": null
+},
+{
+"t": "2026-12-08T17:03+02:00",
+"kind": "flight",
+"text": "София ⇄ Виена",
+"price": 56
 }
 ]
