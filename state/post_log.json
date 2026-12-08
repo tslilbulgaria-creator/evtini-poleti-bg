@@ -1678,5 +1678,19 @@
 "kind": "flight",
 "text": "София ⇄ Лондон",
 "price": 57
+},
+{
+"t": "2026-12-08T16:31+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 27.9,
+"short": null
+},
+{
+"t": "2026-12-08T16:31+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 20.4,
+"short": null
 }
 ]

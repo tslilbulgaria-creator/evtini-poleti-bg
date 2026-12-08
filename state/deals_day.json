@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -42,6 +42,20 @@
    "name": "Прахосмукачка робот Dreame RLZ92CE Mova Z50 Ultra, Li-Ion 6400 mAh, WiFi, Тройна AI ситема за разпознаване на замърсяване, 19000 Pa, Самопочистване, HydroSync, Черен",
    "promo": 539.0,
    "discount": 0.445,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Philipp Plein No Limits Super Fresh парфюм за мъже 90 мл - EDT",
+   "promo": 27.9,
+   "discount": 0.529,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от еко кожа Comer YCC-53",
+   "promo": 20.4,
+   "discount": 0.556,
    "currency": "EUR"
   }
  ],
