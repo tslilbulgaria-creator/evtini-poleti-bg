@@ -1723,5 +1723,19 @@
 "kind": "flight",
 "text": "София ⇄ Краков",
 "price": 91
+},
+{
+"t": "2026-12-08T20:04+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 49.9,
+"short": null
+},
+{
+"t": "2026-12-08T20:04+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 74.72,
+"short": null
 }
 ]

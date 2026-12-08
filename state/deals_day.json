@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 9,
+ "count": 11,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,20 @@
    "name": "Кафемашина за турско кафе ELIT TCM-22, 600W, 300мл, 4 чаши, Кафеварка, Черен/златист",
    "promo": 20.9,
    "discount": 0.545,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Антицелулитен масажен уред Medivon ME-800, 28W, 8 глави, Безшумна употреба, Затопляща функция, Златист",
+   "promo": 49.9,
+   "discount": 0.61,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Комплект инструменти Makita E-11689, 256 части",
+   "promo": 74.72,
+   "discount": 0.434,
    "currency": "EUR"
   }
  ],
