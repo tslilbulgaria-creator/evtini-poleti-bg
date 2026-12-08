@@ -1608,5 +1608,12 @@
 "kind": "flight",
 "text": "София ⇄ Истанбул",
 "price": 75
+},
+{
+"t": "2026-12-08T11:27+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 20.4,
+"short": null
 }
 ]

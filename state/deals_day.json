@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Philipp Plein Plein Fatale парфюм за жени 30 мл - EDP",
    "promo": 18.9,
    "discount": 0.57,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от еко кожа Comer YCC-83",
+   "promo": 20.4,
+   "discount": 0.556,
    "currency": "EUR"
   }
  ],
