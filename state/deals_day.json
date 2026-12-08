@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -57,7 +57,14 @@
    "promo": 20.4,
    "discount": 0.556,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Кафемашина за турско кафе ELIT TCM-22, 600W, 300мл, 4 чаши, Кафеварка, Черен/златист",
+   "promo": 20.9,
+   "discount": 0.545,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
