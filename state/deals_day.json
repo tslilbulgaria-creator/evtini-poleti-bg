@@ -1,91 +1,21 @@
 {
- "day": "2026-12-07",
- "count": 12,
+ "day": "2026-12-08",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Отоплител и овлажнител 2в1 HomeVero HV-SFH1500, 1500 W, 3D Пламък, Дистанционно, Таймер, Осцилация, 15-45 C, Черен",
-   "promo": 49.99,
-   "discount": 0.624,
+   "name": "Вертикална прахосмукачка 2в1 Eureka NEC490, 350W, LED дисплей и светлина на четката, Single Cyclone, 60 мин, Станция за самоизпразване и зареждане, Черен",
+   "promo": 129.0,
+   "discount": 0.541,
    "currency": "EUR"
   },
   {
    "adv": "perfume-bg.eu",
-   "name": "Clinique HAPPY парфюм за жени EDP 100 мл",
-   "promo": 30.9,
-   "discount": 0.535,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа със зимна вата Bosido Nappa Beige РАЗПРОДАЖБА",
-   "promo": 42.85,
-   "discount": 0.495,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Сушилник за съдове Muhler MR-4831CR 48x31x10cm, лилав",
-   "promo": 9.9,
-   "discount": 0.635,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QS/ Ø150T - Вентилатор за баня с клапа и таймер",
-   "promo": 18.52,
-   "discount": 0.567,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Арома дифузер Grundig ED-12133, 140 мл, USB, LED светлина, 8 цвята, Бял",
-   "promo": 13.0,
-   "discount": 0.746,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Donna Karan DKNY парфюм за жени EDP 100 мл",
-   "promo": 35.9,
-   "discount": 0.519,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Влагоабсорбатор Oliver Voltz OV51763A, До 45 м2, 150 м3/ч, 1.8 л, 12 л/ден, LED дисплей, Таймер, Йонизатор, Бял",
-   "promo": 106.9,
-   "discount": 0.421,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от еко кожа Comer YCC-63",
-   "promo": 20.4,
-   "discount": 0.556,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Dreame L10s Plus RLL42SD, 7000 Pa, 5200 mAh, 60W, До 145 м2, Станция за зареждане и автоматично изпразване, Автономия 155 мин, Бял",
-   "promo": 349.9,
-   "discount": 0.474,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Guess SEDUCTIVE парфюм за жени 75 мл - EDT",
+   "name": "Philipp Plein Plein Fatale парфюм за жени 30 мл - EDP",
    "promo": 18.9,
-   "discount": 0.579,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QS/ Ø120T - Вентилатор за баня с клапа и таймер",
-   "promo": 15.31,
-   "discount": 0.58,
+   "discount": 0.57,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }

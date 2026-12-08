@@ -1582,5 +1582,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Дортмунд",
 "price": 62
+},
+{
+"t": "2026-12-08T09:38+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 129.0,
+"short": null
+},
+{
+"t": "2026-12-08T09:38+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 18.9,
+"short": null
 }
 ]
