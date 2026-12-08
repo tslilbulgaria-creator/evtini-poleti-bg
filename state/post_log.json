@@ -1633,5 +1633,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Берлин",
 "price": 118
+},
+{
+"t": "2026-12-08T13:13+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 14.9,
+"short": null
+},
+{
+"t": "2026-12-08T13:13+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 21.13,
+"short": null
 }
 ]

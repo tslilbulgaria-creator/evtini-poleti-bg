@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 3,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,20 @@
    "name": "Дамски боти от еко кожа Comer YCC-83",
    "promo": 20.4,
    "discount": 0.556,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Електрическа кутия за храна (обяд) Camry CR-4483, До 50°C, 220V и 12V зарядно, 1.1 L, 50W",
+   "promo": 14.9,
+   "discount": 0.584,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QD/ Ø150T - Вентилатор за баня с клапа и таймер",
+   "promo": 21.13,
+   "discount": 0.545,
    "currency": "EUR"
   }
  ],
