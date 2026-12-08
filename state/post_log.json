@@ -1737,5 +1737,11 @@
 "text": "airtrade.bg",
 "price": 74.72,
 "short": null
+},
+{
+"t": "2026-12-08T20:39+02:00",
+"kind": "flight",
+"text": "София ⇄ Мюнхен",
+"price": 149
 }
 ]
