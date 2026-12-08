@@ -1750,5 +1750,11 @@
 "text": "perfume-bg.eu",
 "price": 16.9,
 "short": null
+},
+{
+"t": "2026-12-08T21:32+02:00",
+"kind": "flight",
+"text": "София ⇄ Хамбург",
+"price": 80
 }
 ]
