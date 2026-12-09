@@ -56,8 +56,12 @@
   {
    "price": 111,
    "route_text": "София ⇄ Осло"
+  },
+  {
+   "price": 187,
+   "route_text": "Варна ⇄ Кьолн"
   }
  ],
- "posts": 14,
- "verifies": 7
+ "posts": 15,
+ "verifies": 8
 }
