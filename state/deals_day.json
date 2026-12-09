@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "QD/ Ø150 - Вентилатор за баня с клапа",
    "promo": 15.7,
    "discount": 0.57,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Прахосмукачка робот Dreame X60 Ultra Complete RLX87DE-WH, 180 мин, 0.2 л, AI камери, VersaLift, Автоматизирана станция, Гласови команди, Бял",
+   "promo": 1019.9,
+   "discount": 0.498,
    "currency": "EUR"
   }
  ],
