@@ -1768,5 +1768,19 @@
 "kind": "flight",
 "text": "Пловдив ⇄ Милано",
 "price": 69
+},
+{
+"t": "2026-12-09T10:06+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 89.99,
+"short": null
+},
+{
+"t": "2026-12-09T10:07+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 20.4,
+"short": null
 }
 ]

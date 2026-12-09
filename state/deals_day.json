@@ -1,91 +1,21 @@
 {
- "day": "2026-12-08",
- "count": 12,
+ "day": "2026-12-09",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Вертикална прахосмукачка 2в1 Eureka NEC490, 350W, LED дисплей и светлина на четката, Single Cyclone, 60 мин, Станция за самоизпразване и зареждане, Черен",
-   "promo": 129.0,
-   "discount": 0.541,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Philipp Plein Plein Fatale парфюм за жени 30 мл - EDP",
-   "promo": 18.9,
-   "discount": 0.57,
+   "name": "Пречиствател на въздух Alpina, 12W, До 10 кв. м, 60 м3/ч, HEPA 13, Йонизация, Таймер, Бял",
+   "promo": 89.99,
+   "discount": 0.56,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски боти от еко кожа Comer YCC-83",
+   "name": "Дамски боти от еко кожа Comer YCC-26",
    "promo": 20.4,
    "discount": 0.556,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Електрическа кутия за храна (обяд) Camry CR-4483, До 50°C, 220V и 12V зарядно, 1.1 L, 50W",
-   "promo": 14.9,
-   "discount": 0.584,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QD/ Ø150T - Вентилатор за баня с клапа и таймер",
-   "promo": 21.13,
-   "discount": 0.545,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Dreame RLZ92CE Mova Z50 Ultra, Li-Ion 6400 mAh, WiFi, Тройна AI ситема за разпознаване на замърсяване, 19000 Pa, Самопочистване, HydroSync, Черен",
-   "promo": 539.0,
-   "discount": 0.445,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Philipp Plein No Limits Super Fresh парфюм за мъже 90 мл - EDT",
-   "promo": 27.9,
-   "discount": 0.529,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от еко кожа Comer YCC-53",
-   "promo": 20.4,
-   "discount": 0.556,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Кафемашина за турско кафе ELIT TCM-22, 600W, 300мл, 4 чаши, Кафеварка, Черен/златист",
-   "promo": 20.9,
-   "discount": 0.545,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Антицелулитен масажен уред Medivon ME-800, 28W, 8 глави, Безшумна употреба, Затопляща функция, Златист",
-   "promo": 49.9,
-   "discount": 0.61,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Комплект инструменти Makita E-11689, 256 части",
-   "promo": 74.72,
-   "discount": 0.434,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Dsquared Red Wood парфюм за жени 50 мл - EDT",
-   "promo": 16.9,
-   "discount": 0.576,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
