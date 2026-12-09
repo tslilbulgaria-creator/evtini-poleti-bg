@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Дамски боти от еко кожа Comer YCC-26",
    "promo": 20.4,
    "discount": 0.556,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Al Haramain Opulent Sapphire унисекс парфюм 100 мл - EDP",
+   "promo": 31.9,
+   "discount": 0.512,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QD/ Ø150 - Вентилатор за баня с клапа",
+   "promo": 15.7,
+   "discount": 0.57,
    "currency": "EUR"
   }
  ],
