@@ -1910,5 +1910,19 @@
 "kind": "flight",
 "text": "София ⇄ Осло",
 "price": 111
+},
+{
+"t": "2026-12-09T21:22+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 29.8,
+"short": null
+},
+{
+"t": "2026-12-09T21:22+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 23.9,
+"short": null
 }
 ]

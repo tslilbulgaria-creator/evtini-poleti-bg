@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "Прахосмукачка робот Dreame X60 Ultra Complete RLX87DE-BL, 180 мин, 0.2 л, AI камери, VersaLift, Автоматизирана станция, Гласови команди, Черен",
    "promo": 1049.9,
    "discount": 0.483,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти Comer Italy HBL 175",
+   "promo": 29.8,
+   "discount": 0.505,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Вентилатор 3 в 1 DCG VE-1695, 18“, 65W, 45см, 3 скорости, Регулируема височина",
+   "promo": 23.9,
+   "discount": 0.521,
    "currency": "EUR"
   }
  ],
