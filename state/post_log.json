@@ -1839,5 +1839,19 @@
 "kind": "flight",
 "text": "София ⇄ Неапол",
 "price": 42
+},
+{
+"t": "2026-12-09T15:57+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 34.8,
+"short": null
+},
+{
+"t": "2026-12-09T15:57+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 79.9,
+"short": null
 }
 ]

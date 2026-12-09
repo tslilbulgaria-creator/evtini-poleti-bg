@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Прахосмукачка робот Dreame X60 Ultra Complete RLX87DE-WH, 180 мин, 0.2 л, AI камери, VersaLift, Автоматизирана станция, Гласови команди, Бял",
    "promo": 1019.9,
    "discount": 0.498,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски ботуши Fudali до 43 номер",
+   "promo": 34.8,
+   "discount": 0.497,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Ледогенератор Elit IM-25DWH, 112W, 24ч/12кг, Кръгла и куршумообразна форма, Бял",
+   "promo": 79.9,
+   "discount": 0.421,
    "currency": "EUR"
   }
  ],
