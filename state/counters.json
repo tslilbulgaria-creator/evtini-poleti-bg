@@ -36,8 +36,12 @@
   {
    "price": 53,
    "route_text": "София ⇄ Барселона"
+  },
+  {
+   "price": 122,
+   "route_text": "София ⇄ Варна"
   }
  ],
- "posts": 9,
+ "posts": 10,
  "verifies": 6
 }
