@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -64,7 +64,14 @@
    "promo": 79.99,
    "discount": 0.423,
    "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Прахосмукачка робот Dreame X60 Ultra Complete RLX87DE-BL, 180 мин, 0.2 л, AI камери, VersaLift, Автоматизирана станция, Гласови команди, Черен",
+   "promo": 1049.9,
+   "discount": 0.483,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
