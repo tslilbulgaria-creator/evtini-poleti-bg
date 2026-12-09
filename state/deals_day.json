@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,20 @@
    "name": "Ледогенератор Elit IM-25DWH, 112W, 24ч/12кг, Кръгла и куршумообразна форма, Бял",
    "promo": 79.9,
    "discount": 0.421,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Al Haramain Opulent Saffron унисекс парфюм 100 мл - EDP",
+   "promo": 31.9,
+   "discount": 0.512,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Безжичен цифров регулатор на температура със ZigBee комуникация, SQ610RF",
+   "promo": 79.99,
+   "discount": 0.423,
    "currency": "EUR"
   }
  ],

@@ -1865,5 +1865,19 @@
 "kind": "flight",
 "text": "София ⇄ Варна",
 "price": 122
+},
+{
+"t": "2026-12-09T17:56+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 31.9,
+"short": null
+},
+{
+"t": "2026-12-09T17:56+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 79.99,
+"short": null
 }
 ]
