@@ -1879,5 +1879,11 @@
 "text": "airtrade.bg",
 "price": 79.99,
 "short": null
+},
+{
+"t": "2026-12-09T18:22+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Гданск",
+"price": 130
 }
 ]
