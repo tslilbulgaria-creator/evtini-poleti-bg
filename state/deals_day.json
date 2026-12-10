@@ -1,91 +1,21 @@
 {
- "day": "2026-12-09",
- "count": 12,
+ "day": "2026-12-10",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Пречиствател на въздух Alpina, 12W, До 10 кв. м, 60 м3/ч, HEPA 13, Йонизация, Таймер, Бял",
-   "promo": 89.99,
-   "discount": 0.56,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от еко кожа Comer YCC-26",
-   "promo": 20.4,
-   "discount": 0.556,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Al Haramain Opulent Sapphire унисекс парфюм 100 мл - EDP",
-   "promo": 31.9,
-   "discount": 0.512,
+   "name": "Блендер мини Techwood TBL-201, 300W, 0.5 л, Стоманени ножове, Бял",
+   "promo": 13.0,
+   "discount": 0.745,
    "currency": "EUR"
   },
   {
    "adv": "airtrade.bg",
-   "name": "QD/ Ø150 - Вентилатор за баня с клапа",
-   "promo": 15.7,
-   "discount": 0.57,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Dreame X60 Ultra Complete RLX87DE-WH, 180 мин, 0.2 л, AI камери, VersaLift, Автоматизирана станция, Гласови команди, Бял",
-   "promo": 1019.9,
-   "discount": 0.498,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски ботуши Fudali до 43 номер",
-   "promo": 34.8,
-   "discount": 0.497,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Ледогенератор Elit IM-25DWH, 112W, 24ч/12кг, Кръгла и куршумообразна форма, Бял",
-   "promo": 79.9,
-   "discount": 0.421,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Al Haramain Opulent Saffron унисекс парфюм 100 мл - EDP",
-   "promo": 31.9,
-   "discount": 0.512,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Безжичен цифров регулатор на температура със ZigBee комуникация, SQ610RF",
-   "promo": 79.99,
-   "discount": 0.423,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Dreame X60 Ultra Complete RLX87DE-BL, 180 мин, 0.2 л, AI камери, VersaLift, Автоматизирана станция, Гласови команди, Черен",
-   "promo": 1049.9,
-   "discount": 0.483,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти Comer Italy HBL 175",
-   "promo": 29.8,
-   "discount": 0.505,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Вентилатор 3 в 1 DCG VE-1695, 18“, 65W, 45см, 3 скорости, Регулируема височина",
-   "promo": 23.9,
-   "discount": 0.521,
+   "name": "Кафемашина Ninja Luxe Essential ES501EU, 2 в 1, 1650W (Мостра)",
+   "promo": 345.0,
+   "discount": 0.467,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }

@@ -1954,5 +1954,19 @@
 "kind": "flight",
 "text": "Варна ⇄ София",
 "price": 140
+},
+{
+"t": "2026-12-10T10:17+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 13.0,
+"short": null
+},
+{
+"t": "2026-12-10T10:17+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 345.0,
+"short": null
 }
 ]
