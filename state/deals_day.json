@@ -1,6 +1,6 @@
 {
  "day": "2026-12-10",
- "count": 4,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,20 @@
    "name": "Дамски боти от естествена кожа с пух Bosido Leather Sneakers",
    "promo": 35.74,
    "discount": 0.482,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Прахосмукачка робот Roborock Q Revo 5AE QRSP02-00, 60W, 12000 Pa, 180 мин, 260 м2, 270 мл, PreciSense LiDAR, Reactive Tech, AI алгоритъм, Станция, Бял",
+   "promo": 379.9,
+   "discount": 0.457,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Незалепваща подложка за печене NoStik 1DDD373, 31x41см, Многократна употреба, До 260 C, Черен",
+   "promo": 7.9,
+   "discount": 0.631,
    "currency": "EUR"
   }
  ],

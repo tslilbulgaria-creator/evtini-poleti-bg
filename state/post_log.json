@@ -1994,5 +1994,19 @@
 "text": "obui.bg",
 "price": 35.74,
 "short": null
+},
+{
+"t": "2026-12-10T14:46+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 379.9,
+"short": null
+},
+{
+"t": "2026-12-10T14:46+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 7.9,
+"short": null
 }
 ]
