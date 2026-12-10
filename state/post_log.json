@@ -2085,5 +2085,11 @@
 "text": "technomani.bg",
 "price": 89.89,
 "short": null
+},
+{
+"t": "2026-12-10T20:55+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Талин",
+"price": 225
 }
 ]

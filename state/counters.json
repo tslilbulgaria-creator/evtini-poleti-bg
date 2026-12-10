@@ -48,8 +48,12 @@
   {
    "price": 50,
    "route_text": "София ⇄ Палермо"
+  },
+  {
+   "price": 225,
+   "route_text": "Варна ⇄ Талин"
   }
  ],
- "posts": 12,
+ "posts": 13,
  "verifies": 8
 }
