@@ -52,8 +52,12 @@
   {
    "price": 225,
    "route_text": "Варна ⇄ Талин"
+  },
+  {
+   "price": 54,
+   "route_text": "София ⇄ Лондон"
   }
  ],
- "posts": 13,
+ "posts": 14,
  "verifies": 8
 }
