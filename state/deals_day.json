@@ -1,6 +1,6 @@
 {
  "day": "2026-12-10",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Кафемашина Ninja Luxe Essential ES501EU, 2 в 1, 1650W (Мостра)",
    "promo": 345.0,
    "discount": 0.467,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Boucheron La Collection Patchouli d&#039;Angkor унисекс парфюм 125 мл - EDP",
+   "promo": 85.9,
+   "discount": 0.432,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа с пух Bosido Leather Sneakers",
+   "promo": 35.74,
+   "discount": 0.482,
    "currency": "EUR"
   }
  ],
