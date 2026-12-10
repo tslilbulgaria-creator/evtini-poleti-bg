@@ -2026,5 +2026,19 @@
 "kind": "flight",
 "text": "София ⇄ Кишинев",
 "price": 26
+},
+{
+"t": "2026-12-10T17:02+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 37.9,
+"short": null
+},
+{
+"t": "2026-12-10T17:02+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 18.28,
+"short": null
 }
 ]

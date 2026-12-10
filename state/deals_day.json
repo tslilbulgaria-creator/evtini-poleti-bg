@@ -1,6 +1,6 @@
 {
  "day": "2026-12-10",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -42,6 +42,20 @@
    "name": "Незалепваща подложка за печене NoStik 1DDD373, 31x41см, Многократна употреба, До 260 C, Черен",
    "promo": 7.9,
    "discount": 0.631,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Moncler pour Femme парфюм за жени 60 мл - EDP",
+   "promo": 37.9,
+   "discount": 0.492,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Канален вентилатор за вграждане във въздуховоди QIN 150T+монтажни крачета",
+   "promo": 18.28,
+   "discount": 0.545,
    "currency": "EUR"
   }
  ],
