@@ -2052,5 +2052,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Рим",
 "price": 44
+},
+{
+"t": "2026-12-10T18:50+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 389.9,
+"short": null
 }
 ]
