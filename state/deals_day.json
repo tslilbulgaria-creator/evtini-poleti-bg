@@ -1,6 +1,6 @@
 {
  "day": "2026-12-10",
- "count": 9,
+ "count": 11,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,20 @@
    "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM125EPT, 300W, 4.8 л, Direct drive, 10 скорости, Зелен",
    "promo": 389.9,
    "discount": 0.455,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки ортопедични сандали от естествена кожа Volcan Khaki",
+   "promo": 25.51,
+   "discount": 0.509,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Преносима еспресо машина Adler AD-4400, 90W, 20bar, 80ml резервоар, Температура до 92°C, Калъф за съхранение, Черен",
+   "promo": 89.89,
+   "discount": 0.4,
    "currency": "EUR"
   }
  ],
