@@ -1,6 +1,6 @@
 {
  "day": "2026-12-11",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Carolina Herrera 212 Heroes парфюм за мъже 90 мл - EDT",
    "promo": 51.9,
    "discount": 0.465,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Филтър за вертикална прахосмукачка Honiture X7",
+   "promo": 6.07,
+   "discount": 0.663,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки ортопедични сандали от естествена кожа Volcan Green",
+   "promo": 25.51,
+   "discount": 0.509,
    "currency": "EUR"
   }
  ],
