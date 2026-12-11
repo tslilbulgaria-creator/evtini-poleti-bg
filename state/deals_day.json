@@ -1,6 +1,6 @@
 {
  "day": "2026-12-11",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,20 @@
    "name": "Lanvin Eclat d&#039;Arpege Sheer парфюм за жени 30 мл - EDT",
    "promo": 13.9,
    "discount": 0.587,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QS/ Ø150 -Вентилатор за баня с клапа",
+   "promo": 14.09,
+   "discount": 0.568,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски олекотени маратонки Sunny'es",
+   "promo": 10.51,
+   "discount": 0.59,
    "currency": "EUR"
   }
  ],
