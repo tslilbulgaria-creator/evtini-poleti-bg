@@ -1,84 +1,21 @@
 {
- "day": "2026-12-10",
- "count": 11,
+ "day": "2026-12-11",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Блендер мини Techwood TBL-201, 300W, 0.5 л, Стоманени ножове, Бял",
-   "promo": 13.0,
-   "discount": 0.745,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Кафемашина Ninja Luxe Essential ES501EU, 2 в 1, 1650W (Мостра)",
-   "promo": 345.0,
-   "discount": 0.467,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Boucheron La Collection Patchouli d&#039;Angkor унисекс парфюм 125 мл - EDP",
-   "promo": 85.9,
-   "discount": 0.432,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа с пух Bosido Leather Sneakers",
-   "promo": 35.74,
-   "discount": 0.482,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Roborock Q Revo 5AE QRSP02-00, 60W, 12000 Pa, 180 мин, 260 м2, 270 мл, PreciSense LiDAR, Reactive Tech, AI алгоритъм, Станция, Бял",
-   "promo": 379.9,
-   "discount": 0.457,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Незалепваща подложка за печене NoStik 1DDD373, 31x41см, Многократна употреба, До 260 C, Черен",
-   "promo": 7.9,
-   "discount": 0.631,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Moncler pour Femme парфюм за жени 60 мл - EDP",
-   "promo": 37.9,
-   "discount": 0.492,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Канален вентилатор за вграждане във въздуховоди QIN 150T+монтажни крачета",
-   "promo": 18.28,
-   "discount": 0.545,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM125EPT, 300W, 4.8 л, Direct drive, 10 скорости, Зелен",
+   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM125EER, 300 W, 4.8 л, Direct drive, 10 скорости, Червен",
    "promo": 389.9,
    "discount": 0.455,
    "currency": "EUR"
   },
   {
-   "adv": "obui.bg",
-   "name": "Мъжки ортопедични сандали от естествена кожа Volcan Khaki",
-   "promo": 25.51,
-   "discount": 0.509,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Преносима еспресо машина Adler AD-4400, 90W, 20bar, 80ml резервоар, Температура до 92°C, Калъф за съхранение, Черен",
-   "promo": 89.89,
-   "discount": 0.4,
+   "adv": "perfume-bg.eu",
+   "name": "Carolina Herrera 212 Heroes парфюм за мъже 90 мл - EDT",
+   "promo": 51.9,
+   "discount": 0.465,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
