@@ -2167,5 +2167,12 @@
 "kind": "flight",
 "text": "София ⇄ Милано",
 "price": 39
+},
+{
+"t": "2026-12-11T13:47+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 79.9,
+"short": null
 }
 ]

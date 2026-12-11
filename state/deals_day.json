@@ -1,6 +1,6 @@
 {
  "day": "2026-12-11",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Мъжки ортопедични сандали от естествена кожа Volcan Green",
    "promo": 25.51,
    "discount": 0.509,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Шатра MUHLER G1104, 3x3 m. Сив",
+   "promo": 79.9,
+   "discount": 0.628,
    "currency": "EUR"
   }
  ],
