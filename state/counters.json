@@ -8,8 +8,12 @@
   {
    "price": 114,
    "route_text": "Варна ⇄ Валенсия"
+  },
+  {
+   "price": 97,
+   "route_text": "Варна ⇄ Будапеща"
   }
  ],
- "posts": 2,
- "verifies": 6
+ "posts": 3,
+ "verifies": 7
 }
