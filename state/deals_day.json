@@ -1,6 +1,6 @@
 {
  "day": "2026-12-11",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEFL, 300 W, 4.8 л, Direct drive, 10 скорости, Бежов",
    "promo": 439.9,
    "discount": 0.445,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Ajmal Aristocrat парфюм за мъже 75 мл - EDP",
+   "promo": 25.9,
+   "discount": 0.522,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Хладилна чанта Camry CR 8065, 21L, 12V/230V, Охлаждане и затопляне, Включени кабели, Сив",
+   "promo": 57.9,
+   "discount": 0.43,
    "currency": "EUR"
   }
  ],
