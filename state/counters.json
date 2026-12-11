@@ -56,8 +56,12 @@
   {
    "price": 109,
    "route_text": "София ⇄ Стокхолм"
+  },
+  {
+   "price": 76,
+   "route_text": "София ⇄ Болоня"
   }
  ],
- "posts": 14,
+ "posts": 15,
  "verifies": 8
 }
