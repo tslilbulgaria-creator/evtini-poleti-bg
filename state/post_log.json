@@ -2277,5 +2277,11 @@
 "text": "technomani.bg",
 "price": 57.9,
 "short": null
+},
+{
+"t": "2026-12-11T21:51+02:00",
+"kind": "flight",
+"text": "София ⇄ Франкфурт",
+"price": 98
 }
 ]
