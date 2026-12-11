@@ -36,8 +36,12 @@
   {
    "price": 145,
    "route_text": "Бургас ⇄ Рим"
+  },
+  {
+   "price": 34,
+   "route_text": "София ⇄ Будапеща"
   }
  ],
- "posts": 9,
+ "posts": 10,
  "verifies": 8
 }
