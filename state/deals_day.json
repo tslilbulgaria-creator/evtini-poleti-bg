@@ -1,6 +1,6 @@
 {
  "day": "2026-12-11",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Шатра MUHLER G1104, 3x3 m. Сив",
    "promo": 79.9,
    "discount": 0.628,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEDR, 300 W, 4.8 л, Direct drive, 10 скорости, Розов",
+   "promo": 439.9,
+   "discount": 0.445,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Lanvin Eclat d&#039;Arpege Sheer парфюм за жени 30 мл - EDT",
+   "promo": 13.9,
+   "discount": 0.587,
    "currency": "EUR"
   }
  ],
