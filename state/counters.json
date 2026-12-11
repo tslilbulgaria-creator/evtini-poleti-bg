@@ -52,8 +52,12 @@
   {
    "price": 130,
    "route_text": "Варна ⇄ Гданск"
+  },
+  {
+   "price": 109,
+   "route_text": "София ⇄ Стокхолм"
   }
  ],
- "posts": 13,
+ "posts": 14,
  "verifies": 8
 }
