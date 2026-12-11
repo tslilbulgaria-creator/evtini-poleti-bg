@@ -1,6 +1,6 @@
 {
  "day": "2026-12-11",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -64,7 +64,14 @@
    "promo": 10.51,
    "discount": 0.59,
    "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEFL, 300 W, 4.8 л, Direct drive, 10 скорости, Бежов",
+   "promo": 439.9,
+   "discount": 0.445,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
