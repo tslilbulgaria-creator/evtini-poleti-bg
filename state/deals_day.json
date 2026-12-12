@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "airtrade.bg",
@@ -49,6 +49,20 @@
    "name": "Газов котлон BARTSCHER 1K221-T",
    "promo": 25.0,
    "discount": 0.648,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Jimmy Choo Rose Passion парфюм за жени 100 мл - EDP",
+   "promo": 35.3,
+   "discount": 0.492,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
+   "promo": 56.9,
+   "discount": 0.43,
    "currency": "EUR"
   }
  ],
