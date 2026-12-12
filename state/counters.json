@@ -48,8 +48,12 @@
   {
    "price": 78,
    "route_text": "София ⇄ Дортмунд"
+  },
+  {
+   "price": 100,
+   "route_text": "София ⇄ Осло"
   }
  ],
- "posts": 12,
+ "posts": 13,
  "verifies": 1
 }
