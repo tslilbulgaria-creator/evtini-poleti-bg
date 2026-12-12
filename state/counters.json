@@ -4,8 +4,12 @@
   {
    "price": 65,
    "route_text": "София ⇄ Кьолн"
+  },
+  {
+   "price": 60,
+   "route_text": "Варна ⇄ Дортмунд"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 1
 }
