@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "airtrade.bg",
@@ -14,6 +14,13 @@
    "name": "Ултразвуков уред за почистване на лице Beautifly B-Scrub Mini Young, 2W, 60 мин, Електростимулация, Ексфолиране, Йони, Бял",
    "promo": 13.9,
    "discount": 0.721,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Al Haramain Portfolio Floral Sculpture унисекс парфюм 75 мл - EDP",
+   "promo": 47.9,
+   "discount": 0.467,
    "currency": "EUR"
   }
  ],
