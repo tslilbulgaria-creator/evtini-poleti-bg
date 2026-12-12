@@ -2386,5 +2386,11 @@
 "text": "airtrade.bg",
 "price": 25.0,
 "short": null
+},
+{
+"t": "2026-12-12T15:52+02:00",
+"kind": "flight",
+"text": "София ⇄ Манчестър",
+"price": 108
 }
 ]
