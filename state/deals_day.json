@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "airtrade.bg",
@@ -70,6 +70,20 @@
    "name": "Комплект ножове със стойка Klausberg KB 7769, 6 части, Ергономични дръжки, Неръждаема стомана, Бял мрамор",
    "promo": 14.69,
    "discount": 0.712,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Стаен Термостат Heatmiser Edge-HC",
+   "promo": 29.99,
+   "discount": 0.624,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки ортопедични сандали EMaks Summer Orthopedic Blue",
+   "promo": 22.51,
+   "discount": 0.51,
    "currency": "EUR"
   }
  ],

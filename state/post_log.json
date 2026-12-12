@@ -2431,5 +2431,19 @@
 "text": "alleop.bg",
 "price": 14.69,
 "short": null
+},
+{
+"t": "2026-12-12T21:29+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 29.99,
+"short": null
+},
+{
+"t": "2026-12-12T21:29+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 22.51,
+"short": null
 }
 ]
