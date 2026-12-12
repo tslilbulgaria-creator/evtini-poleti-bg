@@ -40,8 +40,12 @@
   {
    "price": 108,
    "route_text": "София ⇄ Манчестър"
+  },
+  {
+   "price": 49,
+   "route_text": "София ⇄ Виена"
   }
  ],
- "posts": 10,
+ "posts": 11,
  "verifies": 1
 }
