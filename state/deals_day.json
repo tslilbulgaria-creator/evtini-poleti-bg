@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "airtrade.bg",
@@ -64,7 +64,14 @@
    "promo": 56.9,
    "discount": 0.43,
    "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Комплект ножове със стойка Klausberg KB 7769, 6 части, Ергономични дръжки, Неръждаема стомана, Бял мрамор",
+   "promo": 14.69,
+   "discount": 0.712,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
