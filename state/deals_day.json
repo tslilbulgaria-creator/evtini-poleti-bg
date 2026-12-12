@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "airtrade.bg",
@@ -35,6 +35,20 @@
    "name": "Мъжки ортопедични сандали EMaks Summer Orthopedic Khaki",
    "promo": 22.51,
    "discount": 0.51,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Прахосмукачка робот Dreame Aqua 10 Ultra Track RLR81CE-WH, 25000 Pa, 200 мин, 3.5/4 л, Сухо/мокро, AI камери, VersaLift DToF, Автоматично почистване на моп при 100°C, Бял",
+   "promo": 699.9,
+   "discount": 0.417,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Газов котлон BARTSCHER 1K221-T",
+   "promo": 25.0,
+   "discount": 0.648,
    "currency": "EUR"
   }
  ],
