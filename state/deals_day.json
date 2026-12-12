@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "count": 3,
+ "count": 5,
  "posted": [
   {
    "adv": "airtrade.bg",
@@ -21,6 +21,20 @@
    "name": "Al Haramain Portfolio Floral Sculpture унисекс парфюм 75 мл - EDP",
    "promo": 47.9,
    "discount": 0.467,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Вентилатор 16'' Muhler FM-6136D 3in1, стоящ, индустриален",
+   "promo": 24.9,
+   "discount": 0.501,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки ортопедични сандали EMaks Summer Orthopedic Khaki",
+   "promo": 22.51,
+   "discount": 0.51,
    "currency": "EUR"
   }
  ],
