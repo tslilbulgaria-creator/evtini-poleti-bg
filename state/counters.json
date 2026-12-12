@@ -28,8 +28,12 @@
   {
    "price": 76,
    "route_text": "Варна ⇄ Лондон"
+  },
+  {
+   "price": 78,
+   "route_text": "София ⇄ Мадрид"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 1
 }
