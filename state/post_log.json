@@ -2301,5 +2301,19 @@
 "kind": "flight",
 "text": "Бургас ⇄ София",
 "price": 123
+},
+{
+"t": "2026-12-12T09:54+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 94.9,
+"short": null
+},
+{
+"t": "2026-12-12T09:54+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 13.9,
+"short": null
 }
 ]
