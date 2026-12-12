@@ -2412,5 +2412,11 @@
 "text": "technomani.bg",
 "price": 56.9,
 "short": null
+},
+{
+"t": "2026-12-12T17:35+02:00",
+"kind": "flight",
+"text": "София ⇄ Дортмунд",
+"price": 78
 }
 ]
