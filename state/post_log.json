@@ -2521,5 +2521,19 @@
 "kind": "flight",
 "text": "София ⇄ Милано",
 "price": 36
+},
+{
+"t": "2026-12-13T14:16+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 16.0,
+"short": null
+},
+{
+"t": "2026-12-13T14:16+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 22.51,
+"short": null
 }
 ]

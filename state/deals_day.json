@@ -1,6 +1,6 @@
 {
  "day": "2026-12-13",
- "count": 4,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,20 @@
    "name": "Teendow C5 Професионална прахосмукачка за пране на мека мебел, килими и автомобилен салон",
    "promo": 93.0,
    "discount": 0.4,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Тиган Ninja Zerostick CW50024DE, 24 см, Незалепваща технология, До 180C, Индукция, Черен",
+   "promo": 16.0,
+   "discount": 0.709,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки ортопедични сандали EMaks Summer Orthopedic",
+   "promo": 22.51,
+   "discount": 0.51,
    "currency": "EUR"
   }
  ],
