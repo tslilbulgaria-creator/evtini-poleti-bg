@@ -2463,5 +2463,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Брюксел",
 "price": 62
+},
+{
+"t": "2026-12-13T10:15+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 14.8,
+"short": null
+},
+{
+"t": "2026-12-13T10:15+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 40.9,
+"short": null
 }
 ]
