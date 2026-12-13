@@ -1,6 +1,6 @@
 {
  "day": "2026-12-13",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "Потопяема помпа за мръсна вода Karcher SP 5 Dirt",
    "promo": 40.9,
    "discount": 0.591,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Mugler Angel Fantasm парфюм за жени 100 мл - EDP",
+   "promo": 74.6,
+   "discount": 0.43,
+   "currency": "EUR"
+  },
+  {
+   "adv": "greenmobile.bg",
+   "name": "Teendow C5 Професионална прахосмукачка за пране на мека мебел, килими и автомобилен салон",
+   "promo": 93.0,
+   "discount": 0.4,
    "currency": "EUR"
   }
  ],
