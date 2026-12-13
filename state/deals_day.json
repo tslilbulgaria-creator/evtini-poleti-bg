@@ -1,6 +1,6 @@
 {
  "day": "2026-12-13",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -42,6 +42,20 @@
    "name": "Мъжки ортопедични сандали EMaks Summer Orthopedic",
    "promo": 22.51,
    "discount": 0.51,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QA/ Ø150HT - Битов вентилатор с автоматични жалузи, таймер и датчик за влага",
+   "promo": 27.68,
+   "discount": 0.6,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Donna Karan DKNY Be 100% Delicious парфюм за жени 100 мл - EDP",
+   "promo": 30.9,
+   "discount": 0.501,
    "currency": "EUR"
   }
  ],

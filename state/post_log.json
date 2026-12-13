@@ -2547,5 +2547,19 @@
 "kind": "flight",
 "text": "София ⇄ Будапеща",
 "price": 34
+},
+{
+"t": "2026-12-13T16:34+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 27.68,
+"short": null
+},
+{
+"t": "2026-12-13T16:34+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 30.9,
+"short": null
 }
 ]
