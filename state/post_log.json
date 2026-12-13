@@ -2477,5 +2477,11 @@
 "text": "airtrade.bg",
 "price": 40.9,
 "short": null
+},
+{
+"t": "2026-12-13T10:46+02:00",
+"kind": "flight",
+"text": "София ⇄ Лондон",
+"price": 47
 }
 ]
