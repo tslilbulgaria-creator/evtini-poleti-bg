@@ -2580,5 +2580,11 @@
 "text": "alleop.bg",
 "price": 14.99,
 "short": null
+},
+{
+"t": "2026-12-13T18:39+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Париж",
+"price": 122
 }
 ]
