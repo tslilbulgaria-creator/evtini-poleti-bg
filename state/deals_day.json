@@ -1,6 +1,6 @@
 {
  "day": "2026-12-13",
- "count": 9,
+ "count": 11,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,20 @@
    "name": "Миксер Beper BP.304, 150W, 5 скорости, Бутон за освобождаване на бъркалките, Бял",
    "promo": 14.99,
    "discount": 0.707,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски кецове от естествена кожа Bosido A293-1",
+   "promo": 22.51,
+   "discount": 0.51,
+   "currency": "EUR"
+  },
+  {
+   "adv": "rumi.bg",
+   "name": "Комплект за бременни и млади майки",
+   "promo": 70.8,
+   "discount": 0.413,
    "currency": "EUR"
   }
  ],

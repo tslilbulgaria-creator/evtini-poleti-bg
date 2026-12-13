@@ -2592,5 +2592,19 @@
 "kind": "flight",
 "text": "София ⇄ Прага",
 "price": 56
+},
+{
+"t": "2026-12-13T20:13+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 22.51,
+"short": null
+},
+{
+"t": "2026-12-13T20:13+02:00",
+"kind": "deal",
+"text": "rumi.bg",
+"price": 70.8,
+"short": null
 }
 ]
