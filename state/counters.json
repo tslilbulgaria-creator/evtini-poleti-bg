@@ -4,8 +4,12 @@
   {
    "price": 92,
    "route_text": "Варна ⇄ Хамбург"
+  },
+  {
+   "price": 44,
+   "route_text": "София ⇄ Палермо"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 1
 }
