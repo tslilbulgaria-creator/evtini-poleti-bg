@@ -1,6 +1,6 @@
 {
  "day": "2026-12-13",
- "count": 11,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -77,6 +77,13 @@
    "name": "Комплект за бременни и млади майки",
    "promo": 70.8,
    "discount": 0.413,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Безжичен цифров регулатор на температура със ZigBee комуникация, SQ610RF",
+   "promo": 70.0,
+   "discount": 0.495,
    "currency": "EUR"
   }
  ],
