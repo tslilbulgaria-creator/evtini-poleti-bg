@@ -2573,5 +2573,12 @@
 "kind": "flight",
 "text": "София ⇄ Барселона",
 "price": 52
+},
+{
+"t": "2026-12-13T18:20+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 14.99,
+"short": null
 }
 ]

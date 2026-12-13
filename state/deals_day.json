@@ -1,6 +1,6 @@
 {
  "day": "2026-12-13",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -57,7 +57,14 @@
    "promo": 30.9,
    "discount": 0.501,
    "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Миксер Beper BP.304, 150W, 5 скорости, Бутон за освобождаване на бъркалките, Бял",
+   "promo": 14.99,
+   "discount": 0.707,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
