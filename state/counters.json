@@ -4,8 +4,12 @@
   {
    "price": 219,
    "route_text": "Варна ⇄ Хелзинки"
+  },
+  {
+   "price": 26,
+   "route_text": "София ⇄ Кишинев"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 1
 }
