@@ -16,8 +16,12 @@
   {
    "price": 69,
    "route_text": "София ⇄ Кьолн"
+  },
+  {
+   "price": 40,
+   "route_text": "Варна ⇄ Братислава"
   }
  ],
- "posts": 4,
+ "posts": 5,
  "verifies": 1
 }
