@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "count": 9,
+ "count": 11,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,20 @@
    "name": "Чушкопек троен Rubino RU-03, 1600W, Черен",
    "promo": 28.99,
    "discount": 0.638,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Мултикукър Rosberg R51985E5, 780W, 5 литра, 10 програми, Ръчен режим, Таймер, Инокс/Черен",
+   "promo": 41.9,
+   "discount": 0.453,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски кецове от естествена кожа Bosido A295-7",
+   "promo": 22.96,
+   "discount": 0.501,
    "currency": "EUR"
   }
  ],

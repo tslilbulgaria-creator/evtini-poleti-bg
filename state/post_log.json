@@ -2748,5 +2748,19 @@
 "text": "alleop.bg",
 "price": 28.99,
 "short": null
+},
+{
+"t": "2026-12-14T20:37+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 41.9,
+"short": null
+},
+{
+"t": "2026-12-14T20:37+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 22.96,
+"short": null
 }
 ]
