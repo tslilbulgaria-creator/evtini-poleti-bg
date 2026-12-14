@@ -36,8 +36,12 @@
   {
    "price": 98,
    "route_text": "София ⇄ Франкфурт"
+  },
+  {
+   "price": 73,
+   "route_text": "София ⇄ Мадрид"
   }
  ],
- "posts": 9,
+ "posts": 10,
  "verifies": 1
 }
