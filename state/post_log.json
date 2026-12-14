@@ -2727,5 +2727,19 @@
 "kind": "flight",
 "text": "София ⇄ Мадрид",
 "price": 73
+},
+{
+"t": "2026-12-14T17:09+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 19.1,
+"short": null
+},
+{
+"t": "2026-12-14T17:10+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 33.9,
+"short": null
 }
 ]

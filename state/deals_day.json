@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "count": 6,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -42,6 +42,20 @@
    "name": "Дамски кецове от естествена кожа Bosido A295-2",
    "promo": 22.96,
    "discount": 0.501,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QD/ Ø150T - Вентилатор за баня с клапа и таймер",
+   "promo": 19.1,
+   "discount": 0.589,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Afnan Supremacy Purple парфюм за жени 100 мл - EDP",
+   "promo": 33.9,
+   "discount": 0.49,
    "currency": "EUR"
   }
  ],
