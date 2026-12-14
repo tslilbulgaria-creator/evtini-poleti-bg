@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -57,7 +57,14 @@
    "promo": 33.9,
    "discount": 0.49,
    "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Чушкопек троен Rubino RU-03, 1600W, Черен",
+   "promo": 28.99,
+   "discount": 0.638,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
