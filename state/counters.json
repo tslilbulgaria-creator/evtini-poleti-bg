@@ -28,8 +28,12 @@
   {
    "price": 60,
    "route_text": "Варна ⇄ Дортмунд"
+  },
+  {
+   "price": 53,
+   "route_text": "Варна ⇄ Basel"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 1
 }
