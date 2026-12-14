@@ -40,8 +40,16 @@
   {
    "price": 73,
    "route_text": "София ⇄ Мадрид"
+  },
+  {
+   "price": 126,
+   "route_text": "Бургас ⇄ Виена"
+  },
+  {
+   "price": 57,
+   "route_text": "Варна ⇄ Memmingen"
   }
  ],
- "posts": 10,
- "verifies": 1
+ "posts": 12,
+ "verifies": 3
 }
