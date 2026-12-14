@@ -2625,5 +2625,11 @@
 "text": "airtrade.bg",
 "price": 70.0,
 "short": null
+},
+{
+"t": "2026-12-14T08:04+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Хелзинки",
+"price": 219
 }
 ]
