@@ -12,8 +12,12 @@
   {
    "price": 123,
    "route_text": "Бургас ⇄ София"
+  },
+  {
+   "price": 69,
+   "route_text": "София ⇄ Кьолн"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 1
 }
