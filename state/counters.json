@@ -48,8 +48,12 @@
   {
    "price": 57,
    "route_text": "Варна ⇄ Memmingen"
+  },
+  {
+   "price": 60,
+   "route_text": "Варна ⇄ Франкфурт"
   }
  ],
- "posts": 12,
- "verifies": 3
+ "posts": 13,
+ "verifies": 5
 }

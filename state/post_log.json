@@ -2774,5 +2774,11 @@
 "kind": "flight",
 "text": "Варна ⇄ Memmingen",
 "price": 57
+},
+{
+"t": "2026-12-14T21:09+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Франкфурт",
+"price": 60
 }
 ]
