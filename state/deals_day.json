@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "count": 4,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,20 @@
    "name": "Мултикукър с 31 програми Rosberg R51985F5, 780W, 5L, Незалепващо покритие, Инокс",
    "promo": 45.9,
    "discount": 0.446,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Тиган BUYDEEM CP151, 25 см, Стъклен капак, Лят алуминий, Без PFOA, Незалепващо покритие, Зелен",
+   "promo": 34.9,
+   "discount": 0.621,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски кецове от естествена кожа Bosido A295-2",
+   "promo": 22.96,
+   "discount": 0.501,
    "currency": "EUR"
   }
  ],
