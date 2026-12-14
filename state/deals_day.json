@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "QA/ Ø150 - Битов вентилатор с автоматични жалузи",
    "promo": 19.22,
    "discount": 0.597,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Moncler pour Homme парфюм за мъже 60 мл - EDP",
+   "promo": 38.81,
+   "discount": 0.48,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Мултикукър с 31 програми Rosberg R51985F5, 780W, 5L, Незалепващо покритие, Инокс",
+   "promo": 45.9,
+   "discount": 0.446,
    "currency": "EUR"
   }
  ],

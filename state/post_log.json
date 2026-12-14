@@ -2675,5 +2675,19 @@
 "kind": "flight",
 "text": "София ⇄ Варшава",
 "price": 42
+},
+{
+"t": "2026-12-14T13:09+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 38.81,
+"short": null
+},
+{
+"t": "2026-12-14T13:09+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 45.9,
+"short": null
 }
 ]
