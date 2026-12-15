@@ -2927,5 +2927,12 @@
 "kind": "flight",
 "text": "София ⇄ Лондон",
 "price": 47
+},
+{
+"t": "2026-12-15T19:41+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 25.0,
+"short": null
 }
 ]

@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -64,7 +64,14 @@
    "promo": 11.9,
    "discount": 0.558,
    "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Пречиствател на въздух Alpina, 1.5W, До 6м2, 6 м3/ч, HEPA 13, Йонизатор, USB A, Бял",
+   "promo": 25.0,
+   "discount": 0.651,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
