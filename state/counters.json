@@ -20,8 +20,12 @@
   {
    "price": 26,
    "route_text": "София ⇄ Будапеща"
+  },
+  {
+   "price": 30,
+   "route_text": "Варна ⇄ Братислава"
   }
  ],
- "posts": 5,
+ "posts": 6,
  "verifies": 8
 }
