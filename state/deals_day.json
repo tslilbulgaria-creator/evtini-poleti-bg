@@ -1,84 +1,21 @@
 {
- "day": "2026-12-14",
- "count": 11,
+ "day": "2026-12-15",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Уред за неинвазивна мезотерапия Beautifly B-Glossy Blush, Стимулиране на клетъчния метаболизъм, Фото и йонна терапия, Намалява бръчки и следи от ...",
-   "promo": 40.0,
-   "discount": 0.609,
+   "name": "Масажен пистолет Beper P302MAS001, Li-Ion 2200 mAh, 4 масажиращи глави, 6 скорости, 1.5 часа Автономия, Черен/сив",
+   "promo": 34.99,
+   "discount": 0.62,
    "currency": "EUR"
   },
   {
    "adv": "airtrade.bg",
-   "name": "QA/ Ø150 - Битов вентилатор с автоматични жалузи",
-   "promo": 19.22,
-   "discount": 0.597,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Moncler pour Homme парфюм за мъже 60 мл - EDP",
-   "promo": 38.81,
-   "discount": 0.48,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Мултикукър с 31 програми Rosberg R51985F5, 780W, 5L, Незалепващо покритие, Инокс",
-   "promo": 45.9,
-   "discount": 0.446,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Тиган BUYDEEM CP151, 25 см, Стъклен капак, Лят алуминий, Без PFOA, Незалепващо покритие, Зелен",
-   "promo": 34.9,
-   "discount": 0.621,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски кецове от естествена кожа Bosido A295-2",
-   "promo": 22.96,
-   "discount": 0.501,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QD/ Ø150T - Вентилатор за баня с клапа и таймер",
-   "promo": 19.1,
+   "name": "QS/ Ø150T - Вентилатор за баня с клапа и таймер",
+   "promo": 17.59,
    "discount": 0.589,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Afnan Supremacy Purple парфюм за жени 100 мл - EDP",
-   "promo": 33.9,
-   "discount": 0.49,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Чушкопек троен Rubino RU-03, 1600W, Черен",
-   "promo": 28.99,
-   "discount": 0.638,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Мултикукър Rosberg R51985E5, 780W, 5 литра, 10 програми, Ръчен режим, Таймер, Инокс/Черен",
-   "promo": 41.9,
-   "discount": 0.453,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски кецове от естествена кожа Bosido A295-7",
-   "promo": 22.96,
-   "discount": 0.501,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
