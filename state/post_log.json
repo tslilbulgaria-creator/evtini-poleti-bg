@@ -2901,5 +2901,19 @@
 "kind": "flight",
 "text": "София ⇄ Краков",
 "price": 68
+},
+{
+"t": "2026-12-15T17:51+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 20.9,
+"short": null
+},
+{
+"t": "2026-12-15T17:51+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 11.9,
+"short": null
 }
 ]

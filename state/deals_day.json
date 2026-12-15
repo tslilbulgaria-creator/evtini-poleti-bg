@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,20 @@
    "name": "Дамски кубинки от естествена кожа C&amp;D Brown",
    "promo": 43.69,
    "discount": 0.444,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Laura Biagiotti Roma Uomo Green Swing парфюм за мъже 75 мл - EDT",
+   "promo": 20.9,
+   "discount": 0.647,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Оливерник Luigi Ferrero Vienna FR-1433V 5 части",
+   "promo": 11.9,
+   "discount": 0.558,
    "currency": "EUR"
   }
  ],
