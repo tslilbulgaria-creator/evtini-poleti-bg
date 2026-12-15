@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "Пречиствател на въздух Alpina, 1.5W, До 6м2, 6 м3/ч, HEPA 13, Йонизатор, USB A, Бял",
    "promo": 25.0,
    "discount": 0.651,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QD/ Ø150 - Вентилатор за баня с клапа",
+   "promo": 14.9,
+   "discount": 0.592,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски кубинки от естествена кожа с пух Bosido Sandway Black",
+   "promo": 43.69,
+   "discount": 0.444,
    "currency": "EUR"
   }
  ],
