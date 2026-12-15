@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Еспресо машина за мляно кафе и капсули 9в1 Camry CR 4414, 3000W, 19 bar, Черен/бял",
    "promo": 94.99,
    "discount": 0.535,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "QS/ Ø120T - Вентилатор за баня с клапа и таймер",
+   "promo": 14.54,
+   "discount": 0.601,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски кубинки от естествена кожа C&amp;D Brown",
+   "promo": 43.69,
+   "discount": 0.444,
    "currency": "EUR"
   }
  ],
