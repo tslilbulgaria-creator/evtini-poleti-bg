@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,20 @@
    "name": "QS/ Ø150T - Вентилатор за баня с клапа и таймер",
    "promo": 17.59,
    "discount": 0.589,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Dolce&amp;Gabbana Dolce Violet парфюм за жени 75 мл - EDT",
+   "promo": 48.9,
+   "discount": 0.456,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "UV стерилизатор със зарядно за телефон",
+   "promo": 5.11,
+   "discount": 0.667,
    "currency": "EUR"
   }
  ],

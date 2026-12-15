@@ -2830,5 +2830,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Братислава",
 "price": 30
+},
+{
+"t": "2026-12-15T12:15+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 48.9,
+"short": null
+},
+{
+"t": "2026-12-15T12:15+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 5.11,
+"short": null
 }
 ]
