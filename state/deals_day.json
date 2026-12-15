@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "UV стерилизатор със зарядно за телефон",
    "promo": 5.11,
    "discount": 0.667,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Еспресо машина за мляно кафе и капсули 9в1 Camry CR 4414, 3000W, 19 bar, Черен/бял",
+   "promo": 94.99,
+   "discount": 0.535,
    "currency": "EUR"
   }
  ],

@@ -2856,5 +2856,12 @@
 "kind": "flight",
 "text": "София ⇄ Малта",
 "price": 51
+},
+{
+"t": "2026-12-15T13:57+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 94.99,
+"short": null
 }
 ]
