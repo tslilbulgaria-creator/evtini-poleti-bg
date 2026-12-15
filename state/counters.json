@@ -8,8 +8,12 @@
   {
    "price": 97,
    "route_text": "Варна ⇄ Хамбург"
+  },
+  {
+   "price": 62,
+   "route_text": "Варна ⇄ Брюксел"
   }
  ],
- "posts": 2,
- "verifies": 4
+ "posts": 3,
+ "verifies": 5
 }
