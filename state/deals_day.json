@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Безкабелен робот за почистване на басейни Wybot Typhor 2 (Osprey 300 Pro), 50W, Li-Ion 6600 mAh, За до 120 м2, Автономия 120 минути, Self-parking, Auto-reverse, Бял",
    "promo": 169.0,
    "discount": 0.491,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Безжични слушалки с микрофон JBL Tune 670NC, Bluetooth, бели",
+   "promo": 52.79,
+   "discount": 0.467,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Соларна лампа Solar Tobago, 100 mAh, 7 часа на работа, Gardlov - Комплект - 10 бр.",
+   "promo": 7.9,
+   "discount": 0.603,
    "currency": "EUR"
   }
  ],

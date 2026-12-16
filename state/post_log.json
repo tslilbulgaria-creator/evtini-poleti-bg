@@ -3037,5 +3037,19 @@
 "text": "alleop.bg",
 "price": 169.0,
 "short": null
+},
+{
+"t": "2026-12-16T15:11+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 52.79,
+"short": null
+},
+{
+"t": "2026-12-16T15:11+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 7.9,
+"short": null
 }
 ]
