@@ -1,91 +1,21 @@
 {
- "day": "2026-12-15",
- "count": 12,
+ "day": "2026-12-16",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Масажен пистолет Beper P302MAS001, Li-Ion 2200 mAh, 4 масажиращи глави, 6 скорости, 1.5 часа Автономия, Черен/сив",
-   "promo": 34.99,
-   "discount": 0.62,
+   "name": "Машина за ледени десерти сорбе Zilan ZLN4819, 200W, 2 л, 5 автоматични програми, Контрол на консистенцията, Самопочистване, LED, Черен",
+   "promo": 149.99,
+   "discount": 0.5,
    "currency": "EUR"
   },
   {
    "adv": "airtrade.bg",
-   "name": "QS/ Ø150T - Вентилатор за баня с клапа и таймер",
-   "promo": 17.59,
-   "discount": 0.589,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Dolce&amp;Gabbana Dolce Violet парфюм за жени 75 мл - EDT",
-   "promo": 48.9,
-   "discount": 0.456,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "UV стерилизатор със зарядно за телефон",
-   "promo": 5.11,
-   "discount": 0.667,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Еспресо машина за мляно кафе и капсули 9в1 Camry CR 4414, 3000W, 19 bar, Черен/бял",
-   "promo": 94.99,
-   "discount": 0.535,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QS/ Ø120T - Вентилатор за баня с клапа и таймер",
-   "promo": 14.54,
-   "discount": 0.601,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски кубинки от естествена кожа C&amp;D Brown",
-   "promo": 43.69,
-   "discount": 0.444,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Laura Biagiotti Roma Uomo Green Swing парфюм за мъже 75 мл - EDT",
-   "promo": 20.9,
-   "discount": 0.647,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Оливерник Luigi Ferrero Vienna FR-1433V 5 части",
-   "promo": 11.9,
-   "discount": 0.558,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Пречиствател на въздух Alpina, 1.5W, До 6м2, 6 м3/ч, HEPA 13, Йонизатор, USB A, Бял",
-   "promo": 25.0,
-   "discount": 0.651,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "QD/ Ø150 - Вентилатор за баня с клапа",
-   "promo": 14.9,
-   "discount": 0.592,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски кубинки от естествена кожа с пух Bosido Sandway Black",
-   "promo": 43.69,
-   "discount": 0.444,
+   "name": "Канален вентилатор за вграждане във въздуховоди QIN 150T+монтажни крачета",
+   "promo": 17.36,
+   "discount": 0.568,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
