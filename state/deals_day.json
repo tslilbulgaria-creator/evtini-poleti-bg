@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Канален вентилатор за вграждане във въздуховоди QIN 150T+монтажни крачета",
    "promo": 17.36,
    "discount": 0.568,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Gucci RUSH парфюм за жени EDT 75 мл",
+   "promo": 45.9,
+   "discount": 0.459,
    "currency": "EUR"
   }
  ],
