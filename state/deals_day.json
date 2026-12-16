@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Дамски олекотени маратонки Sunny'es 2",
    "promo": 11.51,
    "discount": 0.568,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Безкабелен робот за почистване на басейни Wybot Typhor 2 (Osprey 300 Pro), 50W, Li-Ion 6600 mAh, За до 120 м2, Автономия 120 минути, Self-parking, Auto-reverse, Бял",
+   "promo": 169.0,
+   "discount": 0.491,
    "currency": "EUR"
   }
  ],
