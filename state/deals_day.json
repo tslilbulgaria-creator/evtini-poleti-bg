@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 11,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -77,6 +77,13 @@
    "name": "Водоустойчиви туристически дамски боти EMaks MAXGrip™ Royal до 44 номер",
    "promo": 34.72,
    "discount": 0.456,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Dolce&amp;Gabbana Dolce Shine парфюм за жени 50 мл - EDP",
+   "promo": 45.97,
+   "discount": 0.458,
    "currency": "EUR"
   }
  ],

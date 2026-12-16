@@ -3121,5 +3121,12 @@
 "kind": "flight",
 "text": "Бургас ⇄ Виена",
 "price": 120
+},
+{
+"t": "2026-12-16T21:50+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 45.97,
+"short": null
 }
 ]
