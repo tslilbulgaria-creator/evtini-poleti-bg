@@ -3108,5 +3108,12 @@
 "kind": "flight",
 "text": "София ⇄ Франкфурт",
 "price": 70
+},
+{
+"t": "2026-12-16T20:57+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 34.72,
+"short": null
 }
 ]
