@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Gucci RUSH парфюм за жени EDT 75 мл",
    "promo": 45.9,
    "discount": 0.459,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски олекотени маратонки Sunny'es 2",
+   "promo": 11.51,
+   "discount": 0.568,
    "currency": "EUR"
   }
  ],
