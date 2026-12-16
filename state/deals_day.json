@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,13 @@
    "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEBK, 300 W, 4.8 л, Direct drive, 10 скорости, Черен мат",
    "promo": 460.0,
    "discount": 0.42,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Жичен регулатор на температура - програмируем, VS30B",
+   "promo": 45.0,
+   "discount": 0.476,
    "currency": "EUR"
   }
  ],

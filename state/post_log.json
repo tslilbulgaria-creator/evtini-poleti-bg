@@ -3095,5 +3095,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Прага",
 "price": 112
+},
+{
+"t": "2026-12-16T19:47+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 45.0,
+"short": null
 }
 ]
