@@ -1,6 +1,15 @@
 {
  "day": "2026-12-16",
- "deals": [],
- "posts": 0,
- "verifies": 0
+ "deals": [
+  {
+   "price": 102,
+   "route_text": "Бургас ⇄ Будапеща"
+  },
+  {
+   "price": 55,
+   "route_text": "София ⇄ Memmingen"
+  }
+ ],
+ "posts": 2,
+ "verifies": 2
 }
