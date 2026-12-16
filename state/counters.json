@@ -1,59 +1,6 @@
 {
- "day": "2026-12-16",
- "deals": [
-  {
-   "price": 102,
-   "route_text": "Бургас ⇄ Будапеща"
-  },
-  {
-   "price": 55,
-   "route_text": "София ⇄ Memmingen"
-  },
-  {
-   "price": 117,
-   "route_text": "Варна ⇄ Варшава"
-  },
-  {
-   "price": 86,
-   "route_text": "Варна ⇄ Хамбург"
-  },
-  {
-   "price": 103,
-   "route_text": "София ⇄ Стокхолм"
-  },
-  {
-   "price": 69,
-   "route_text": "София ⇄ Кьолн"
-  },
-  {
-   "price": 52,
-   "route_text": "Варна ⇄ Дортмунд"
-  },
-  {
-   "price": 41,
-   "route_text": "София ⇄ Ларнака"
-  },
-  {
-   "price": 25,
-   "route_text": "Варна ⇄ Братислава"
-  },
-  {
-   "price": 31,
-   "route_text": "София ⇄ Рим"
-  },
-  {
-   "price": 112,
-   "route_text": "Варна ⇄ Прага"
-  },
-  {
-   "price": 70,
-   "route_text": "София ⇄ Франкфурт"
-  },
-  {
-   "price": 120,
-   "route_text": "Бургас ⇄ Виена"
-  }
- ],
- "posts": 13,
- "verifies": 8
+ "day": "2026-12-17",
+ "deals": [],
+ "posts": 0,
+ "verifies": 0
 }
