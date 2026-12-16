@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Соларна лампа Solar Tobago, 100 mAh, 7 часа на работа, Gardlov - Комплект - 10 бр.",
    "promo": 7.9,
    "discount": 0.603,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Donna Karan DKNY BE DELICIOUS FRESH BLOSSOM парфюм за жени EDP 100 мл",
+   "promo": 29.9,
+   "discount": 0.495,
    "currency": "EUR"
   }
  ],
