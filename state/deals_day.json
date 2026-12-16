@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,13 @@
    "name": "Donna Karan DKNY BE DELICIOUS FRESH BLOSSOM парфюм за жени EDP 100 мл",
    "promo": 29.9,
    "discount": 0.495,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEBK, 300 W, 4.8 л, Direct drive, 10 скорости, Черен мат",
+   "promo": 460.0,
+   "discount": 0.42,
    "currency": "EUR"
   }
  ],

@@ -3058,5 +3058,12 @@
 "text": "perfume-bg.eu",
 "price": 29.9,
 "short": null
+},
+{
+"t": "2026-12-16T17:00+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 460.0,
+"short": null
 }
 ]
