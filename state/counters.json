@@ -8,8 +8,12 @@
   {
    "price": 55,
    "route_text": "София ⇄ Memmingen"
+  },
+  {
+   "price": 117,
+   "route_text": "Варна ⇄ Варшава"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 2
 }
