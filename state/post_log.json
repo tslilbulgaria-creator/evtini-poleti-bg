@@ -3167,5 +3167,11 @@
 "text": "perfume-bg.eu",
 "price": 89.9,
 "short": null
+},
+{
+"t": "2026-12-17T10:48+02:00",
+"kind": "flight",
+"text": "София ⇄ Дортмунд",
+"price": 65
 }
 ]
