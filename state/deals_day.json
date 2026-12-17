@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Boucheron La Collection Oud De Carthage унисекс парфюм 125 мл - EDP",
    "promo": 89.9,
    "discount": 0.406,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Водоустойчиви туристически дамски боти EMaks MAXGrip™ Black до 44 номер",
+   "promo": 34.72,
+   "discount": 0.456,
    "currency": "EUR"
   }
  ],
