@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,13 @@
    "name": "Мултифункционална лежанка Xiaomi KingSmith FВВ1С , 2 степени на наклон, Цяло тяло, Сгъваема, 15 аксесоара, Бял/кафяв",
    "promo": 385.0,
    "discount": 0.42,
+   "currency": "EUR"
+  },
+  {
+   "adv": "greenmobile.bg",
+   "name": "Teendow C3 Прахосмукачка за пране на мека мебел, килими и автомобилен салон",
+   "promo": 69.0,
+   "discount": 0.4,
    "currency": "EUR"
   }
  ],
