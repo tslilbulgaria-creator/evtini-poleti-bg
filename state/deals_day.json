@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 11,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -77,6 +77,13 @@
    "name": "Канален вентилатор за вграждане във въздуховоди QIN 150+монтажни крачета",
    "promo": 13.6,
    "discount": 0.566,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Mugler Angel Elixir парфюм за жени 50 мл - EDP",
+   "promo": 59.9,
+   "discount": 0.431,
    "currency": "EUR"
   }
  ],

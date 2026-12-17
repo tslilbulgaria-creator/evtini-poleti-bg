@@ -3307,5 +3307,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Хамбург",
 "price": 75
+},
+{
+"t": "2026-12-17T21:49+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 59.9,
+"short": null
 }
 ]
