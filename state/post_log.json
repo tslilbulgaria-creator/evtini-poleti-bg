@@ -3128,5 +3128,11 @@
 "text": "perfume-bg.eu",
 "price": 45.97,
 "short": null
+},
+{
+"t": "2026-12-17T08:13+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Memmingen",
+"price": 54
 }
 ]
