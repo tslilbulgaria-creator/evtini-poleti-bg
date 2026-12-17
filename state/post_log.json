@@ -3160,5 +3160,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Франкфурт",
 "price": 60
+},
+{
+"t": "2026-12-17T10:15+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 89.9,
+"short": null
 }
 ]

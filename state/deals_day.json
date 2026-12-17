@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "QS/ Ø150 -Вентилатор за баня с клапа",
    "promo": 13.38,
    "discount": 0.59,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Boucheron La Collection Oud De Carthage унисекс парфюм 125 мл - EDP",
+   "promo": 89.9,
+   "discount": 0.406,
    "currency": "EUR"
   }
  ],
