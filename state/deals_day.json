@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Фритюрник с горещ въздух 5в1 Dreame PT60 Tasti™, 1500W, 2.5+4.5 л, 5 програми, 60-200°C, 3D циркулация на въздуха, Водна камера, Стъклени кошници с 360° изглед ...",
    "promo": 149.9,
    "discount": 0.483,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Печка конвекторна Muhler MPH-2332D, 2300W, Wi-Fi управление, 3 степени, LCD дисплей, Дистанционно, IP20 защита, Бял",
+   "promo": 64.0,
+   "discount": 0.475,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Уред за гладене с пара Philips 3000 Series STH3010/70, 1000W, зелен",
+   "promo": 35.4,
+   "discount": 0.487,
    "currency": "EUR"
   }
  ],

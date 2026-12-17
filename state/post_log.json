@@ -3217,5 +3217,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Лондон",
 "price": 77
+},
+{
+"t": "2026-12-17T15:06+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 64.0,
+"short": null
+},
+{
+"t": "2026-12-17T15:06+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 35.4,
+"short": null
 }
 ]
