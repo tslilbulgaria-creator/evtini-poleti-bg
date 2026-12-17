@@ -3244,5 +3244,11 @@
 "text": "perfume-bg.eu",
 "price": 39.9,
 "short": null
+},
+{
+"t": "2026-12-17T16:48+02:00",
+"kind": "flight",
+"text": "Бургас ⇄ Рим",
+"price": 140
 }
 ]
