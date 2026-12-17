@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Уред за гладене с пара Philips 3000 Series STH3010/70, 1000W, зелен",
    "promo": 35.4,
    "discount": 0.487,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Al Haramain Amber Musk унисекс парфюм 100 мл - EDP",
+   "promo": 39.9,
+   "discount": 0.465,
    "currency": "EUR"
   }
  ],

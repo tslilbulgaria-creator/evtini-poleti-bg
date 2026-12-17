@@ -3237,5 +3237,12 @@
 "kind": "flight",
 "text": "София ⇄ Милано",
 "price": 30
+},
+{
+"t": "2026-12-17T16:08+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 39.9,
+"short": null
 }
 ]
