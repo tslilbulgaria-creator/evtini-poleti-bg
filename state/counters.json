@@ -48,8 +48,12 @@
   {
    "price": 50,
    "route_text": "София ⇄ Малта"
+  },
+  {
+   "price": 106,
+   "route_text": "Варна ⇄ Валенсия"
   }
  ],
- "posts": 12,
- "verifies": 6
+ "posts": 13,
+ "verifies": 7
 }
