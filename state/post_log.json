@@ -3140,5 +3140,19 @@
 "kind": "flight",
 "text": "София ⇄ Виена",
 "price": 46
+},
+{
+"t": "2026-12-17T09:14+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 259.9,
+"short": null
+},
+{
+"t": "2026-12-17T09:14+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 13.38,
+"short": null
 }
 ]

@@ -1,91 +1,21 @@
 {
- "day": "2026-12-16",
- "count": 12,
+ "day": "2026-12-17",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Машина за ледени десерти сорбе Zilan ZLN4819, 200W, 2 л, 5 автоматични програми, Контрол на консистенцията, Самопочистване, LED, Черен",
-   "promo": 149.99,
-   "discount": 0.5,
+   "name": "Комплект прибори WMF Vision, 30 части, Неръждаема стомана 18/10, Cromargan protect, Защита от надраскване и износване, Сребрист",
+   "promo": 259.9,
+   "discount": 0.447,
    "currency": "EUR"
   },
   {
    "adv": "airtrade.bg",
-   "name": "Канален вентилатор за вграждане във въздуховоди QIN 150T+монтажни крачета",
-   "promo": 17.36,
-   "discount": 0.568,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Gucci RUSH парфюм за жени EDT 75 мл",
-   "promo": 45.9,
-   "discount": 0.459,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски олекотени маратонки Sunny'es 2",
-   "promo": 11.51,
-   "discount": 0.568,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Безкабелен робот за почистване на басейни Wybot Typhor 2 (Osprey 300 Pro), 50W, Li-Ion 6600 mAh, За до 120 м2, Автономия 120 минути, Self-parking, Auto-reverse, Бял",
-   "promo": 169.0,
-   "discount": 0.491,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Безжични слушалки с микрофон JBL Tune 670NC, Bluetooth, бели",
-   "promo": 52.79,
-   "discount": 0.467,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Соларна лампа Solar Tobago, 100 mAh, 7 часа на работа, Gardlov - Комплект - 10 бр.",
-   "promo": 7.9,
-   "discount": 0.603,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Donna Karan DKNY BE DELICIOUS FRESH BLOSSOM парфюм за жени EDP 100 мл",
-   "promo": 29.9,
-   "discount": 0.495,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEBK, 300 W, 4.8 л, Direct drive, 10 скорости, Черен мат",
-   "promo": 460.0,
-   "discount": 0.42,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Жичен регулатор на температура - програмируем, VS30B",
-   "promo": 45.0,
-   "discount": 0.476,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Водоустойчиви туристически дамски боти EMaks MAXGrip™ Royal до 44 номер",
-   "promo": 34.72,
-   "discount": 0.456,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Dolce&amp;Gabbana Dolce Shine парфюм за жени 50 мл - EDP",
-   "promo": 45.97,
-   "discount": 0.458,
+   "name": "QS/ Ø150 -Вентилатор за баня с клапа",
+   "promo": 13.38,
+   "discount": 0.59,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
