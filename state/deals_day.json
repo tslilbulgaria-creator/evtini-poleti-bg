@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,13 @@
    "name": "Al Haramain Amber Musk унисекс парфюм 100 мл - EDP",
    "promo": 39.9,
    "discount": 0.465,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Мултифункционална лежанка Xiaomi KingSmith FВВ1С , 2 степени на наклон, Цяло тяло, Сгъваема, 15 аксесоара, Бял/кафяв",
+   "promo": 385.0,
+   "discount": 0.42,
    "currency": "EUR"
   }
  ],
