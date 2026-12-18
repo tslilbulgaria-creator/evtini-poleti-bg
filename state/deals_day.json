@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Вентилатор 3в1 Elite EFF-0465, 50W, 40 см, 3 скорости, Метални перки, Сребрист",
    "promo": 23.9,
    "discount": 0.48,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Al Haramain Amber Oud Carbon Edition унисекс парфюм 60 мл - EDP",
+   "promo": 43.9,
+   "discount": 0.449,
    "currency": "EUR"
   }
  ],
