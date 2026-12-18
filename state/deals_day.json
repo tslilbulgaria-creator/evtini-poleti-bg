@@ -1,91 +1,21 @@
 {
- "day": "2026-12-17",
- "count": 12,
+ "day": "2026-12-18",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Комплект прибори WMF Vision, 30 части, Неръждаема стомана 18/10, Cromargan protect, Защита от надраскване и износване, Сребрист",
-   "promo": 259.9,
-   "discount": 0.447,
+   "name": "Комплект тенджери и тиган Ninja EverClad C95000DE, 5 части, Стомана, Фурна до 315°C, Индукция, Без PFAS, Инокс",
+   "promo": 219.9,
+   "discount": 0.45,
    "currency": "EUR"
   },
   {
    "adv": "airtrade.bg",
-   "name": "QS/ Ø150 -Вентилатор за баня с клапа",
-   "promo": 13.38,
-   "discount": 0.59,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Boucheron La Collection Oud De Carthage унисекс парфюм 125 мл - EDP",
-   "promo": 89.9,
-   "discount": 0.406,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Водоустойчиви туристически дамски боти EMaks MAXGrip™ Black до 44 номер",
-   "promo": 34.72,
-   "discount": 0.456,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Фритюрник с горещ въздух 5в1 Dreame PT60 Tasti™, 1500W, 2.5+4.5 л, 5 програми, 60-200°C, 3D циркулация на въздуха, Водна камера, Стъклени кошници с 360° изглед ...",
-   "promo": 149.9,
-   "discount": 0.483,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Печка конвекторна Muhler MPH-2332D, 2300W, Wi-Fi управление, 3 степени, LCD дисплей, Дистанционно, IP20 защита, Бял",
-   "promo": 64.0,
-   "discount": 0.475,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Уред за гладене с пара Philips 3000 Series STH3010/70, 1000W, зелен",
-   "promo": 35.4,
-   "discount": 0.487,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Al Haramain Amber Musk унисекс парфюм 100 мл - EDP",
-   "promo": 39.9,
-   "discount": 0.465,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Мултифункционална лежанка Xiaomi KingSmith FВВ1С , 2 степени на наклон, Цяло тяло, Сгъваема, 15 аксесоара, Бял/кафяв",
-   "promo": 385.0,
-   "discount": 0.42,
-   "currency": "EUR"
-  },
-  {
-   "adv": "greenmobile.bg",
-   "name": "Teendow C3 Прахосмукачка за пране на мека мебел, килими и автомобилен салон",
-   "promo": 69.0,
-   "discount": 0.4,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Канален вентилатор за вграждане във въздуховоди QIN 150+монтажни крачета",
-   "promo": 13.6,
-   "discount": 0.566,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Mugler Angel Elixir парфюм за жени 50 мл - EDP",
-   "promo": 59.9,
-   "discount": 0.431,
+   "name": "Парен пистолет Ariete Vapori Jet, син",
+   "promo": 37.57,
+   "discount": 0.518,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
