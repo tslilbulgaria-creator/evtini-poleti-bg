@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 11,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -77,6 +77,13 @@
    "name": "Дамски боти от естествена кожа със зимна вата Bosido Strap Taupe",
    "promo": 43.42,
    "discount": 0.433,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Al Haramain Amber Oud Bleu Edition унисекс парфюм 100 мл - EDP",
+   "promo": 43.9,
+   "discount": 0.449,
    "currency": "EUR"
   }
  ],
