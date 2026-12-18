@@ -3442,5 +3442,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Дортмунд",
 "price": 53
+},
+{
+"t": "2026-12-18T17:49+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 399.9,
+"short": null
 }
 ]
