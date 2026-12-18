@@ -16,8 +16,12 @@
   {
    "price": 104,
    "route_text": "Бургас ⇄ Будапеща"
+  },
+  {
+   "price": 101,
+   "route_text": "Варна ⇄ Берлин"
   }
  ],
- "posts": 4,
- "verifies": 3
+ "posts": 5,
+ "verifies": 4
 }

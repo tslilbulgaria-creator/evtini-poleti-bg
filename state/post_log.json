@@ -3359,5 +3359,11 @@
 "text": "perfume-bg.eu",
 "price": 60.9,
 "short": null
+},
+{
+"t": "2026-12-18T11:13+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Берлин",
+"price": 101
 }
 ]
