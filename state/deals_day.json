@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEJP, 300 W, 4.8 л, Direct drive, 10 скорости, Тъмнозелен",
    "promo": 489.9,
    "discount": 0.402,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Фритюрник с горещ въздух Ninja AF140EU, 1750W, 4.7 L, черен",
+   "promo": 88.97,
+   "discount": 0.403,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Вентилатор 3в1 Elite EFF-0465, 50W, 40 см, 3 скорости, Метални перки, Сребрист",
+   "promo": 23.9,
+   "discount": 0.48,
    "currency": "EUR"
   }
  ],

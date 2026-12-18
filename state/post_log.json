@@ -3403,5 +3403,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Париж",
 "price": 128
+},
+{
+"t": "2026-12-18T15:08+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 88.97,
+"short": null
+},
+{
+"t": "2026-12-18T15:08+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 23.9,
+"short": null
 }
 ]
