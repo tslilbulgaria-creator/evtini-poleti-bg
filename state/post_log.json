@@ -3352,5 +3352,12 @@
 "kind": "flight",
 "text": "Бургас ⇄ Будапеща",
 "price": 104
+},
+{
+"t": "2026-12-18T11:00+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 60.9,
+"short": null
 }
 ]

@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Парен пистолет Ariete Vapori Jet, син",
    "promo": 37.57,
    "discount": 0.518,
+   "currency": "EUR"
+  },
+  {
+   "adv": "perfume-bg.eu",
+   "name": "Paco Rabanne Olympea Flora парфюм за жени 80 мл - EDP",
+   "promo": 60.9,
+   "discount": 0.427,
    "currency": "EUR"
   }
  ],
