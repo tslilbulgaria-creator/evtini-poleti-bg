@@ -44,8 +44,12 @@
   {
    "price": 138,
    "route_text": "Варна ⇄ София"
+  },
+  {
+   "price": 53,
+   "route_text": "Варна ⇄ Дортмунд"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 6
 }
