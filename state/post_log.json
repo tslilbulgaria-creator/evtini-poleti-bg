@@ -3371,5 +3371,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Брюксел",
 "price": 54
+},
+{
+"t": "2026-12-18T12:55+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 43.42,
+"short": null
 }
 ]

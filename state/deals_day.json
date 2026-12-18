@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Paco Rabanne Olympea Flora парфюм за жени 80 мл - EDP",
    "promo": 60.9,
    "discount": 0.427,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа със зимна вата Bosido Winter Black",
+   "promo": 43.42,
+   "discount": 0.433,
    "currency": "EUR"
   }
  ],
