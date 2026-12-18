@@ -3449,5 +3449,11 @@
 "text": "alleop.bg",
 "price": 399.9,
 "short": null
+},
+{
+"t": "2026-12-18T18:07+02:00",
+"kind": "flight",
+"text": "София ⇄ Краков",
+"price": 68
 }
 ]
