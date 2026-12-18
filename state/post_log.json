@@ -3461,5 +3461,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Братислава",
 "price": 28
+},
+{
+"t": "2026-12-18T19:46+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 19.9,
+"short": null
 }
 ]

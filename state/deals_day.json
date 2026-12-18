@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,13 @@
    "name": "Прахосмукачка робот и моп Philips XU5100/20, 4800 mAh, 10000 Pa, WiFi, LDS навигация, EPA 10, Сухо/мокро почистване, Бежов",
    "promo": 399.9,
    "discount": 0.411,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Жичен дневен стаен термостат, EASY-230B",
+   "promo": 19.9,
+   "discount": 0.523,
    "currency": "EUR"
   }
  ],
