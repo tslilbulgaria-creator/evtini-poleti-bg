@@ -68,8 +68,12 @@
   {
    "price": 121,
    "route_text": "Бургас ⇄ Виена"
+  },
+  {
+   "price": 67,
+   "route_text": "Варна ⇄ Хамбург"
   }
  ],
- "posts": 17,
+ "posts": 18,
  "verifies": 8
 }
