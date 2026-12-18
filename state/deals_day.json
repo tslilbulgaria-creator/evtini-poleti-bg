@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 10,
+ "count": 11,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,13 @@
    "name": "Жичен дневен стаен термостат, EASY-230B",
    "promo": 19.9,
    "discount": 0.523,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа със зимна вата Bosido Strap Taupe",
+   "promo": 43.42,
+   "discount": 0.433,
    "currency": "EUR"
   }
  ],
