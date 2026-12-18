@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Дамски боти от естествена кожа със зимна вата Bosido Winter Black",
    "promo": 43.42,
    "discount": 0.433,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEJP, 300 W, 4.8 л, Direct drive, 10 скорости, Тъмнозелен",
+   "promo": 489.9,
+   "discount": 0.402,
    "currency": "EUR"
   }
  ],
