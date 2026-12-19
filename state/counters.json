@@ -16,8 +16,12 @@
   {
    "price": 45,
    "route_text": "София ⇄ Виена"
+  },
+  {
+   "price": 58,
+   "route_text": "Варна ⇄ Франкфурт"
   }
  ],
- "posts": 4,
+ "posts": 5,
  "verifies": 6
 }
