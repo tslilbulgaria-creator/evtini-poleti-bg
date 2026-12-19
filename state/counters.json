@@ -64,8 +64,16 @@
   {
    "price": 42,
    "route_text": "София ⇄ Ларнака"
+  },
+  {
+   "price": 176,
+   "route_text": "Бургас ⇄ Гданск"
+  },
+  {
+   "price": 160,
+   "route_text": "Варна ⇄ Тел Авив"
   }
  ],
- "posts": 16,
+ "posts": 18,
  "verifies": 8
 }
