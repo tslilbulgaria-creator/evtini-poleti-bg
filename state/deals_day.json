@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Канален вентилатор за вграждане във въздуховоди QIN 120T+монтажни крачета",
    "promo": 14.78,
    "discount": 0.547,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа със зимна вата Bosido Strap Black",
+   "promo": 43.42,
+   "discount": 0.433,
    "currency": "EUR"
   }
  ],

@@ -3569,5 +3569,12 @@
 "kind": "flight",
 "text": "София ⇄ Будапеща",
 "price": 26
+},
+{
+"t": "2026-12-19T12:44+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 43.42,
+"short": null
 }
 ]
