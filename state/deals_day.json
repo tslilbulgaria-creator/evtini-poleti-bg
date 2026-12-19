@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Дамски боти от естествена кожа със зимна вата Bosido Strap Black",
    "promo": 43.42,
    "discount": 0.433,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Вертикална прахосмукачка за сухо и мокро почистване 3в1 AENO ATC0001, 200W, Li-Ion 4000 mAh, 14 kPa, 1 л, Автономия до 45min, Самопочистване, SMART, Черен/сив",
+   "promo": 259.9,
+   "discount": 0.435,
    "currency": "EUR"
   }
  ],
