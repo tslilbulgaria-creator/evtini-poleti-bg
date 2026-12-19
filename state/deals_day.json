@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,13 @@
    "name": "Пречиствател на въздух Alpina, 12W, До 10 кв. м, 60 м3/ч, HEPA 13, Йонизация, Таймер, Бял",
    "promo": 70.0,
    "discount": 0.658,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Уред за хот-дог с приставка за 6 яйца Oliver Voltz OV51984A, 365W, Незалепващо покритие, Червен",
+   "promo": 23.9,
+   "discount": 0.486,
    "currency": "EUR"
   }
  ],

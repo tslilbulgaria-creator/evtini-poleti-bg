@@ -3659,5 +3659,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Валенсия",
 "price": 102
+},
+{
+"t": "2026-12-19T19:41+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 23.9,
+"short": null
 }
 ]
