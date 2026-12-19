@@ -3576,5 +3576,11 @@
 "text": "obui.bg",
 "price": 43.42,
 "short": null
+},
+{
+"t": "2026-12-19T13:29+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Рим",
+"price": 43
 }
 ]
