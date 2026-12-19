@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 11,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -77,6 +77,13 @@
    "name": "Овлажнител за въздух Xiaomi Humidifier 2 Lite, бял, до 25 м2, 4L – BHR6605EU",
    "promo": 30.0,
    "discount": 0.462,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски маратонки за широк крак и лесно обуване Surrano Slip-Ins White",
+   "promo": 20.46,
+   "discount": 0.499,
    "currency": "EUR"
   }
  ],

@@ -3703,5 +3703,12 @@
 "text": "airtrade.bg",
 "price": 30.0,
 "short": null
+},
+{
+"t": "2026-12-19T21:45+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 20.46,
+"short": null
 }
 ]
