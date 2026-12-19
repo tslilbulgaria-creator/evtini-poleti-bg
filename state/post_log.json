@@ -3518,5 +3518,19 @@
 "kind": "flight",
 "text": "Бургас ⇄ Дюселдорф",
 "price": 248
+},
+{
+"t": "2026-12-19T09:02+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 31.9,
+"short": null
+},
+{
+"t": "2026-12-19T09:02+02:00",
+"kind": "deal",
+"text": "perfume-bg.eu",
+"price": 30.9,
+"short": null
 }
 ]

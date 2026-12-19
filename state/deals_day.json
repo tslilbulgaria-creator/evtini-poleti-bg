@@ -1,91 +1,21 @@
 {
- "day": "2026-12-18",
- "count": 12,
+ "day": "2026-12-19",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Комплект тенджери и тиган Ninja EverClad C95000DE, 5 части, Стомана, Фурна до 315°C, Индукция, Без PFAS, Инокс",
-   "promo": 219.9,
-   "discount": 0.45,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Парен пистолет Ariete Vapori Jet, син",
-   "promo": 37.57,
-   "discount": 0.518,
+   "name": "Фритюрник Crown CDF-3031IX, 3 л, 2000W, Демонтираща се кошница, Регулируем термостат, Инокс",
+   "promo": 31.9,
+   "discount": 0.596,
    "currency": "EUR"
   },
   {
    "adv": "perfume-bg.eu",
-   "name": "Paco Rabanne Olympea Flora парфюм за жени 80 мл - EDP",
-   "promo": 60.9,
-   "discount": 0.427,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа със зимна вата Bosido Winter Black",
-   "promo": 43.42,
-   "discount": 0.433,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Планетарен миксер KitchenAid Artisan Elegance 5KSM175PSEJP, 300 W, 4.8 л, Direct drive, 10 скорости, Тъмнозелен",
-   "promo": 489.9,
-   "discount": 0.402,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Фритюрник с горещ въздух Ninja AF140EU, 1750W, 4.7 L, черен",
-   "promo": 88.97,
-   "discount": 0.403,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Вентилатор 3в1 Elite EFF-0465, 50W, 40 см, 3 скорости, Метални перки, Сребрист",
-   "promo": 23.9,
-   "discount": 0.48,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Al Haramain Amber Oud Carbon Edition унисекс парфюм 60 мл - EDP",
-   "promo": 43.9,
-   "discount": 0.449,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Прахосмукачка робот и моп Philips XU5100/20, 4800 mAh, 10000 Pa, WiFi, LDS навигация, EPA 10, Сухо/мокро почистване, Бежов",
-   "promo": 399.9,
-   "discount": 0.411,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Жичен дневен стаен термостат, EASY-230B",
-   "promo": 19.9,
-   "discount": 0.523,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа със зимна вата Bosido Strap Taupe",
-   "promo": 43.42,
-   "discount": 0.433,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Al Haramain Amber Oud Bleu Edition унисекс парфюм 100 мл - EDP",
-   "promo": 43.9,
-   "discount": 0.449,
+   "name": "Afnan Tribute Pink парфюм за жени 100 мл - EDP",
+   "promo": 30.9,
+   "discount": 0.479,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
