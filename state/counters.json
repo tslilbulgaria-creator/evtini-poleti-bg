@@ -8,8 +8,12 @@
   {
    "price": 248,
    "route_text": "Бургас ⇄ Дюселдорф"
+  },
+  {
+   "price": 54,
+   "route_text": "Варна ⇄ Memmingen"
   }
  ],
- "posts": 2,
- "verifies": 5
+ "posts": 3,
+ "verifies": 6
 }
