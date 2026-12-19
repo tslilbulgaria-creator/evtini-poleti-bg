@@ -52,8 +52,12 @@
   {
    "price": 118,
    "route_text": "Варна ⇄ Прага"
+  },
+  {
+   "price": 239,
+   "route_text": "София ⇄ Абу Даби"
   }
  ],
- "posts": 13,
+ "posts": 14,
  "verifies": 8
 }
