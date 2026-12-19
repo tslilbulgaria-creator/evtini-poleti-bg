@@ -3595,5 +3595,12 @@
 "kind": "flight",
 "text": "София ⇄ Палермо",
 "price": 46
+},
+{
+"t": "2026-12-19T14:58+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 49.9,
+"short": null
 }
 ]

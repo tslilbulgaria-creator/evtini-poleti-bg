@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 5,
+ "count": 6,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,13 @@
    "name": "Вертикална прахосмукачка за сухо и мокро почистване 3в1 AENO ATC0001, 200W, Li-Ion 4000 mAh, 14 kPa, 1 л, Автономия до 45min, Самопочистване, SMART, Черен/сив",
    "promo": 259.9,
    "discount": 0.435,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
+   "promo": 49.9,
+   "discount": 0.501,
    "currency": "EUR"
   }
  ],
