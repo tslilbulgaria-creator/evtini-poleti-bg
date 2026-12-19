@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Afnan Tribute Pink парфюм за жени 100 мл - EDP",
    "promo": 30.9,
    "discount": 0.479,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Канален вентилатор за вграждане във въздуховоди QIN 120T+монтажни крачета",
+   "promo": 14.78,
+   "discount": 0.547,
    "currency": "EUR"
   }
  ],
