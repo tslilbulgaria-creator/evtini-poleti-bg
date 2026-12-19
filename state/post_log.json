@@ -3557,5 +3557,11 @@
 "text": "airtrade.bg",
 "price": 14.78,
 "short": null
+},
+{
+"t": "2026-12-19T11:42+02:00",
+"kind": "flight",
+"text": "София ⇄ Венеция",
+"price": 77
 }
 ]
