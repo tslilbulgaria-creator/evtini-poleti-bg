@@ -3634,5 +3634,12 @@
 "kind": "flight",
 "text": "Бургас ⇄ Рим",
 "price": 132
+},
+{
+"t": "2026-12-19T17:44+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 70.0,
+"short": null
 }
 ]

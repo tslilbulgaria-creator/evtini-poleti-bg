@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,13 @@
    "name": "Мъжки маратонки за широк крак и лесно обуване Emaks Slip-Ins Khaki",
    "promo": 20.46,
    "discount": 0.499,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Пречиствател на въздух Alpina, 12W, До 10 кв. м, 60 м3/ч, HEPA 13, Йонизация, Таймер, Бял",
+   "promo": 70.0,
+   "discount": 0.658,
    "currency": "EUR"
   }
  ],
