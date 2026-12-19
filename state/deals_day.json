@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 6,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -42,6 +42,13 @@
    "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
    "promo": 49.9,
    "discount": 0.501,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Гейминг слушалки Logitech G335, черни",
+   "promo": 43.2,
+   "discount": 0.433,
    "currency": "EUR"
   }
  ],
