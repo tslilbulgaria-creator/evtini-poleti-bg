@@ -3696,5 +3696,12 @@
 "kind": "flight",
 "text": "София ⇄ Палма де Майорка",
 "price": 110
+},
+{
+"t": "2026-12-19T20:53+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 30.0,
+"short": null
 }
 ]

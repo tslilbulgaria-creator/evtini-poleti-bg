@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 10,
+ "count": 11,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,13 @@
    "name": "Уред за хот-дог с приставка за 6 яйца Oliver Voltz OV51984A, 365W, Незалепващо покритие, Червен",
    "promo": 23.9,
    "discount": 0.486,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Овлажнител за въздух Xiaomi Humidifier 2 Lite, бял, до 25 м2, 4L – BHR6605EU",
+   "promo": 30.0,
+   "discount": 0.462,
    "currency": "EUR"
   }
  ],
