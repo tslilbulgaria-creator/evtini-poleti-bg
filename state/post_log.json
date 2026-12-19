@@ -3615,5 +3615,11 @@
 "text": "airtrade.bg",
 "price": 43.2,
 "short": null
+},
+{
+"t": "2026-12-19T16:04+02:00",
+"kind": "flight",
+"text": "София ⇄ Милано",
+"price": 31
 }
 ]
