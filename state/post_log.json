@@ -3538,5 +3538,11 @@
 "kind": "flight",
 "text": "Варна ⇄ Memmingen",
 "price": 54
+},
+{
+"t": "2026-12-19T09:59+02:00",
+"kind": "flight",
+"text": "София ⇄ Виена",
+"price": 45
 }
 ]
