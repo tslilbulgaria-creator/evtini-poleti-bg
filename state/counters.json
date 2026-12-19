@@ -1,6 +1,15 @@
 {
  "day": "2026-12-19",
- "deals": [],
- "posts": 0,
- "verifies": 0
+ "deals": [
+  {
+   "price": 100,
+   "route_text": "Бургас ⇄ Краков"
+  },
+  {
+   "price": 248,
+   "route_text": "Бургас ⇄ Дюселдорф"
+  }
+ ],
+ "posts": 2,
+ "verifies": 3
 }
