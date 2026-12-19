@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Гейминг слушалки Logitech G335, черни",
    "promo": 43.2,
    "discount": 0.433,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки маратонки за широк крак и лесно обуване Emaks Slip-Ins Khaki",
+   "promo": 20.46,
+   "discount": 0.499,
    "currency": "EUR"
   }
  ],
