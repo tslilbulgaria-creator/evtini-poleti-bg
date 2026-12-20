@@ -3876,5 +3876,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Saint Petersburg",
 "price": 404
+},
+{
+"t": "2026-12-20T20:58+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 12.0,
+"short": null
 }
 ]
