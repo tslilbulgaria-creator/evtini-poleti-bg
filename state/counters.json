@@ -56,8 +56,12 @@
   {
    "price": 56,
    "route_text": "Варна ⇄ Дортмунд"
+  },
+  {
+   "price": 26,
+   "route_text": "Варна ⇄ Братислава"
   }
  ],
- "posts": 14,
+ "posts": 15,
  "verifies": 8
 }
