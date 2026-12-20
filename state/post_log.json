@@ -3787,5 +3787,11 @@
 "text": "alleop.bg",
 "price": 129.9,
 "short": null
+},
+{
+"t": "2026-12-20T13:57+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Берлин",
+"price": 82
 }
 ]
