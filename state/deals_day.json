@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 11,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -77,6 +77,13 @@
    "name": "Поплавък",
    "promo": 12.0,
    "discount": 0.531,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Eлектрическo ренде/чопър 4в1 Adler AD-4818, 200W, 4 приставки, 0.9L контейнер, Черен",
+   "promo": 39.9,
+   "discount": 0.429,
    "currency": "EUR"
   }
  ],
