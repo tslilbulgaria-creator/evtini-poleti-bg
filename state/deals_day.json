@@ -1,91 +1,21 @@
 {
- "day": "2026-12-19",
- "count": 12,
+ "day": "2026-12-20",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Фритюрник Crown CDF-3031IX, 3 л, 2000W, Демонтираща се кошница, Регулируем термостат, Инокс",
-   "promo": 31.9,
-   "discount": 0.596,
-   "currency": "EUR"
-  },
-  {
-   "adv": "perfume-bg.eu",
-   "name": "Afnan Tribute Pink парфюм за жени 100 мл - EDP",
-   "promo": 30.9,
-   "discount": 0.479,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Канален вентилатор за вграждане във въздуховоди QIN 120T+монтажни крачета",
-   "promo": 14.78,
-   "discount": 0.547,
+   "name": "Пречиствател на въздух Alpina, 1.5W, До 6м2, 6 м3/ч, HEPA 13, Йонизатор, USB A, Бял",
+   "promo": 19.0,
+   "discount": 0.735,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа със зимна вата Bosido Strap Black",
-   "promo": 43.42,
-   "discount": 0.433,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Вертикална прахосмукачка за сухо и мокро почистване 3в1 AENO ATC0001, 200W, Li-Ion 4000 mAh, 14 kPa, 1 л, Автономия до 45min, Самопочистване, SMART, Черен/сив",
-   "promo": 259.9,
-   "discount": 0.435,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
-   "promo": 49.9,
-   "discount": 0.501,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Гейминг слушалки Logitech G335, черни",
-   "promo": 43.2,
-   "discount": 0.433,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Мъжки маратонки за широк крак и лесно обуване Emaks Slip-Ins Khaki",
-   "promo": 20.46,
-   "discount": 0.499,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Пречиствател на въздух Alpina, 12W, До 10 кв. м, 60 м3/ч, HEPA 13, Йонизация, Таймер, Бял",
-   "promo": 70.0,
-   "discount": 0.658,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Уред за хот-дог с приставка за 6 яйца Oliver Voltz OV51984A, 365W, Незалепващо покритие, Червен",
-   "promo": 23.9,
-   "discount": 0.486,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Овлажнител за въздух Xiaomi Humidifier 2 Lite, бял, до 25 м2, 4L – BHR6605EU",
-   "promo": 30.0,
-   "discount": 0.462,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски маратонки за широк крак и лесно обуване Surrano Slip-Ins White",
+   "name": "Дамски маратонки за широк крак и лесно обуване Surrano Slip-Ins Black",
    "promo": 20.46,
    "discount": 0.499,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
