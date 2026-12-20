@@ -3730,5 +3730,11 @@
 "text": "obui.bg",
 "price": 20.46,
 "short": null
+},
+{
+"t": "2026-12-20T09:11+02:00",
+"kind": "flight",
+"text": "София ⇄ Memmingen",
+"price": 51
 }
 ]

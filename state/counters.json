@@ -4,8 +4,12 @@
   {
    "price": 220,
    "route_text": "Бургас ⇄ Дюселдорф"
+  },
+  {
+   "price": 51,
+   "route_text": "София ⇄ Memmingen"
   }
  ],
- "posts": 1,
- "verifies": 4
+ "posts": 2,
+ "verifies": 5
 }
