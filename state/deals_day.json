@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Безжични слушалки JBL Tune 520BT, Bluetooth, сини",
    "promo": 34.58,
    "discount": 0.432,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Планетарен миксер Goldmann GM-1115ED, 2800W, 10 л, 6 скорости + импулси, Таймер, Иноксова купа, LED, Инокс",
+   "promo": 129.9,
+   "discount": 0.48,
    "currency": "EUR"
   }
  ],
