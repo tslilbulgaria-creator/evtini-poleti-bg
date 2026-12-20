@@ -3774,5 +3774,11 @@
 "text": "airtrade.bg",
 "price": 34.58,
 "short": null
+},
+{
+"t": "2026-12-20T13:06+02:00",
+"kind": "flight",
+"text": "София ⇄ Неапол",
+"price": 29
 }
 ]
