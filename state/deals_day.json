@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Планетарен миксер Goldmann GM-1115ED, 2800W, 10 л, 6 скорости + импулси, Таймер, Иноксова купа, LED, Инокс",
    "promo": 129.9,
    "discount": 0.48,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски маратонки за широк крак и лесно обуване Surrano Slip-Ins Beige",
+   "promo": 20.46,
+   "discount": 0.499,
+   "currency": "EUR"
+  },
+  {
+   "adv": "vitania.bg",
+   "name": "МУСТЕЛА МАТЕРНИТИ Мултифункционален лосиoн  за стрии 200 мл.",
+   "promo": 10.8,
+   "discount": 0.5,
    "currency": "EUR"
   }
  ],

@@ -3799,5 +3799,19 @@
 "kind": "flight",
 "text": "София ⇄ Палермо",
 "price": 37
+},
+{
+"t": "2026-12-20T15:01+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 20.46,
+"short": null
+},
+{
+"t": "2026-12-20T15:01+02:00",
+"kind": "deal",
+"text": "vitania.bg",
+"price": 10.8,
+"short": null
 }
 ]
