@@ -64,8 +64,12 @@
   {
    "price": 404,
    "route_text": "Варна ⇄ Saint Petersburg"
+  },
+  {
+   "price": 80,
+   "route_text": "София ⇄ Франкфурт"
   }
  ],
- "posts": 16,
+ "posts": 17,
  "verifies": 8
 }

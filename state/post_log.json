@@ -3883,5 +3883,11 @@
 "text": "airtrade.bg",
 "price": 12.0,
 "short": null
+},
+{
+"t": "2026-12-20T21:14+02:00",
+"kind": "flight",
+"text": "София ⇄ Франкфурт",
+"price": 80
 }
 ]
