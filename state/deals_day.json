@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "МУСТЕЛА МАТЕРНИТИ Мултифункционален лосиoн  за стрии 200 мл.",
    "promo": 10.8,
    "discount": 0.5,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Вентилатор 18''Muhler FM-8118Dстоящ, индустриален",
+   "promo": 29.9,
+   "discount": 0.455,
    "currency": "EUR"
   }
  ],
