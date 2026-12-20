@@ -3748,5 +3748,12 @@
 "kind": "flight",
 "text": "София ⇄ Кишинев",
 "price": 28
+},
+{
+"t": "2026-12-20T10:54+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 59.9,
+"short": null
 }
 ]

@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Дамски маратонки за широк крак и лесно обуване Surrano Slip-Ins Black",
    "promo": 20.46,
    "discount": 0.499,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Еспресо машина Rohnson R-98026, 1400W, 20bar, 0.8L резервоар, Дюза за капучино, Тънък дизайн, Черен",
+   "promo": 59.9,
+   "discount": 0.4,
    "currency": "EUR"
   }
  ],
