@@ -3857,5 +3857,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Дортмунд",
 "price": 56
+},
+{
+"t": "2026-12-20T19:04+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 41.86,
+"short": null
 }
 ]
