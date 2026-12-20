@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Еспресо машина Rohnson R-98026, 1400W, 20bar, 0.8L резервоар, Дюза за капучино, Тънък дизайн, Черен",
    "promo": 59.9,
    "discount": 0.4,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Безжични слушалки JBL Tune 520BT, Bluetooth, сини",
+   "promo": 34.58,
+   "discount": 0.432,
    "currency": "EUR"
   }
  ],
