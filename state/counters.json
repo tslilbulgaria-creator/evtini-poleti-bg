@@ -60,8 +60,12 @@
   {
    "price": 26,
    "route_text": "Варна ⇄ Братислава"
+  },
+  {
+   "price": 404,
+   "route_text": "Варна ⇄ Saint Petersburg"
   }
  ],
- "posts": 15,
+ "posts": 16,
  "verifies": 8
 }
