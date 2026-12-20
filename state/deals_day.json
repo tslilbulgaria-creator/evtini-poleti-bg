@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,13 @@
    "name": "Вентилатор 18''Muhler FM-8118Dстоящ, индустриален",
    "promo": 29.9,
    "discount": 0.455,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Детски 3D часовник с проектор Lexibook Nintendo Animal Crossing RP500AC, Аларма, 4 ефекта, Зелен/кафяв",
+   "promo": 17.86,
+   "discount": 0.65,
    "currency": "EUR"
   }
  ],
