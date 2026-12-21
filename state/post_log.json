@@ -4076,5 +4076,11 @@
 "text": "technomani.bg",
 "price": 8.9,
 "short": null
+},
+{
+"t": "2026-12-21T21:10+02:00",
+"kind": "flight",
+"text": "София ⇄ Ларнака",
+"price": 41
 }
 ]

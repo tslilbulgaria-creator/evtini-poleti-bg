@@ -60,8 +60,12 @@
   {
    "price": 106,
    "route_text": "Варна ⇄ Валенсия"
+  },
+  {
+   "price": 41,
+   "route_text": "София ⇄ Ларнака"
   }
  ],
- "posts": 15,
+ "posts": 16,
  "verifies": 0
 }
