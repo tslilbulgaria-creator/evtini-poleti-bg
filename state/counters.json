@@ -1,6 +1,11 @@
 {
  "day": "2026-12-21",
- "deals": [],
- "posts": 0,
+ "deals": [
+  {
+   "price": 65,
+   "route_text": "Варна ⇄ Хамбург"
+  }
+ ],
+ "posts": 1,
  "verifies": 0
 }
