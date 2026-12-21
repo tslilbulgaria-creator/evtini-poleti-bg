@@ -4062,5 +4062,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Валенсия",
 "price": 106
+},
+{
+"t": "2026-12-21T21:00+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 26.51,
+"short": null
+},
+{
+"t": "2026-12-21T21:00+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 8.9,
+"short": null
 }
 ]
