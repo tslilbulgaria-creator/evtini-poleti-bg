@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 3,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,20 @@
    "name": "Станция за закуска 2 в 1 Adler AD-6421, 1320W, 1L тенджера, 2 степени, Грил, Крем",
    "promo": 39.9,
    "discount": 0.429,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Комплект кошници Wacaco Minipresso GR2",
+   "promo": 9.0,
+   "discount": 0.55,
+   "currency": "EUR"
+  },
+  {
+   "adv": "vitania.bg",
+   "name": "ЮРИАЖ БАРИЕДЕРМ Защитен и възстановяващ мехлем при фисури и напуквания 40 мл.",
+   "promo": 9.83,
+   "discount": 0.5,
    "currency": "EUR"
   }
  ],
