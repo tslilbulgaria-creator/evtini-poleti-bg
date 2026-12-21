@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "ЮРИАЖ БАРИЕДЕРМ Защитен и възстановяващ мехлем при фисури и напуквания 40 мл.",
    "promo": 9.83,
    "discount": 0.5,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Тример за брада Remington MB4700 TouchTech, 175 дължини, Auto Turbo, Автономия 50 мин, USB, Черен",
+   "promo": 24.9,
+   "discount": 0.616,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа със зимна вата Bosido 607-1",
+   "promo": 43.42,
+   "discount": 0.429,
    "currency": "EUR"
   }
  ],
