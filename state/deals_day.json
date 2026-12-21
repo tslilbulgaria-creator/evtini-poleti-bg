@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -63,6 +63,13 @@
    "name": "Калъф Wacaco Minipresso GR 2",
    "promo": 9.0,
    "discount": 0.55,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Еспресо машина Techwood TCA-1315AEX, 1350W, 15 bar, 1.5 л, 4 функции, Touch бутони, Вградена кафемелачка с 15 степени, Черен",
+   "promo": 230.03,
+   "discount": 0.438,
    "currency": "EUR"
   }
  ],

@@ -4049,5 +4049,12 @@
 "kind": "flight",
 "text": "София ⇄ Маракеш",
 "price": 55
+},
+{
+"t": "2026-12-21T19:53+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 230.03,
+"short": null
 }
 ]
