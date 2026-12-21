@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -14,6 +14,13 @@
    "name": "Дамски боти от естествена кожа с пух Bosido Sandway Beige",
    "promo": 40.85,
    "discount": 0.437,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Станция за закуска 2 в 1 Adler AD-6421, 1320W, 1L тенджера, 2 степени, Грил, Крем",
+   "promo": 39.9,
+   "discount": 0.429,
    "currency": "EUR"
   }
  ],
