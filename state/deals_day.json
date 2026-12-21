@@ -1,91 +1,21 @@
 {
- "day": "2026-12-20",
- "count": 12,
+ "day": "2026-12-21",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Пречиствател на въздух Alpina, 1.5W, До 6м2, 6 м3/ч, HEPA 13, Йонизатор, USB A, Бял",
-   "promo": 19.0,
-   "discount": 0.735,
+   "name": "Електрическа тротинетка SOFLOW SO2 AIR MAX, Сгъваема, 10 инча, 36V / 17.4Ah, 500W, 20 км/ч, Максимално тегло 120 кг, Тюркоаз",
+   "promo": 359.9,
+   "discount": 0.413,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски маратонки за широк крак и лесно обуване Surrano Slip-Ins Black",
-   "promo": 20.46,
-   "discount": 0.499,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Еспресо машина Rohnson R-98026, 1400W, 20bar, 0.8L резервоар, Дюза за капучино, Тънък дизайн, Черен",
-   "promo": 59.9,
-   "discount": 0.4,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Безжични слушалки JBL Tune 520BT, Bluetooth, сини",
-   "promo": 34.58,
-   "discount": 0.432,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Планетарен миксер Goldmann GM-1115ED, 2800W, 10 л, 6 скорости + импулси, Таймер, Иноксова купа, LED, Инокс",
-   "promo": 129.9,
-   "discount": 0.48,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски маратонки за широк крак и лесно обуване Surrano Slip-Ins Beige",
-   "promo": 20.46,
-   "discount": 0.499,
-   "currency": "EUR"
-  },
-  {
-   "adv": "vitania.bg",
-   "name": "МУСТЕЛА МАТЕРНИТИ Мултифункционален лосиoн  за стрии 200 мл.",
-   "promo": 10.8,
-   "discount": 0.5,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Вентилатор 18''Muhler FM-8118Dстоящ, индустриален",
-   "promo": 29.9,
-   "discount": 0.455,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Детски 3D часовник с проектор Lexibook Nintendo Animal Crossing RP500AC, Аларма, 4 ефекта, Зелен/кафяв",
-   "promo": 17.86,
-   "discount": 0.65,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа с пух Bosido Lace Black",
-   "promo": 41.86,
-   "discount": 0.435,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Поплавък",
-   "promo": 12.0,
-   "discount": 0.531,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Eлектрическo ренде/чопър 4в1 Adler AD-4818, 200W, 4 приставки, 0.9L контейнер, Черен",
-   "promo": 39.9,
-   "discount": 0.429,
+   "name": "Дамски боти от естествена кожа с пух Bosido Sandway Beige",
+   "promo": 40.85,
+   "discount": 0.437,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
