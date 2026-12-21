@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 7,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,20 @@
    "name": "Дамски боти от естествена кожа със зимна вата Bosido 607-1",
    "promo": 43.42,
    "discount": 0.429,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Шоколадов фонтан Camry CR-4457, 190W, 500 ml, 3 каскади, бял",
+   "promo": 27.9,
+   "discount": 0.454,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Калъф Wacaco Minipresso GR 2",
+   "promo": 9.0,
+   "discount": 0.55,
    "currency": "EUR"
   }
  ],
