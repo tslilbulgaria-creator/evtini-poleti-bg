@@ -8,8 +8,12 @@
   {
    "price": 98,
    "route_text": "Бургас ⇄ Краков"
+  },
+  {
+   "price": 51,
+   "route_text": "София ⇄ Лондон"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 0
 }
