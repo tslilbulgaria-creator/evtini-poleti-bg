@@ -4,8 +4,12 @@
   {
    "price": 65,
    "route_text": "Варна ⇄ Хамбург"
+  },
+  {
+   "price": 98,
+   "route_text": "Бургас ⇄ Краков"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 0
 }
