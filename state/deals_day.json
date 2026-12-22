@@ -1,6 +1,6 @@
 {
  "day": "2026-12-22",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Сензор за движение X-Sense SMS0A PIR",
    "promo": 15.47,
    "discount": 0.487,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Апарат за кръвно ELITE BPM-889A, Осцилометричен, LCD дисплей, Памет за 99 измервания, Калъф за съхранение, Черен/Бял",
+   "promo": 21.9,
+   "discount": 0.451,
    "currency": "EUR"
   }
  ],
