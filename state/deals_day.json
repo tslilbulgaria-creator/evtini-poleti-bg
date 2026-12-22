@@ -1,6 +1,6 @@
 {
  "day": "2026-12-22",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "LP/3 - Механичен пресостат",
    "promo": 10.0,
    "discount": 0.534,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Комплект ножове със стойка Swiss Haus SH-KSL9B, 9 ч, Нехлъзгащи се дръжки, Неръждаема стомана, Черен",
+   "promo": 16.79,
+   "discount": 0.65,
    "currency": "EUR"
   }
  ],

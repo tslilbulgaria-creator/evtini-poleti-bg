@@ -4158,5 +4158,12 @@
 "kind": "flight",
 "text": "София ⇄ Неапол",
 "price": 29
+},
+{
+"t": "2026-12-22T13:55+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 16.79,
+"short": null
 }
 ]
