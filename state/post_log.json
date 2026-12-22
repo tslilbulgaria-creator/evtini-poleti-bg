@@ -4235,5 +4235,11 @@
 "text": "alleop.bg",
 "price": 34.99,
 "short": null
+},
+{
+"t": "2026-12-22T18:34+02:00",
+"kind": "flight",
+"text": "София ⇄ Берлин",
+"price": 47
 }
 ]
