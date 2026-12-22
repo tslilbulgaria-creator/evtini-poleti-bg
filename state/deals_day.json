@@ -1,6 +1,6 @@
 {
  "day": "2026-12-22",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -64,7 +64,14 @@
    "promo": 34.99,
    "discount": 0.572,
    "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски ортопедични обувки с компресионни подметки Weide Brown",
+   "promo": 28.51,
+   "discount": 0.462,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
