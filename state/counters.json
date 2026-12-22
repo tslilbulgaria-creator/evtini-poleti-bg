@@ -8,8 +8,12 @@
   {
    "price": 136,
    "route_text": "Варна ⇄ Париж"
+  },
+  {
+   "price": 129,
+   "route_text": "Варна ⇄ Дъблин"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 0
 }
