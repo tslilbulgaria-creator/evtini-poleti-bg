@@ -68,8 +68,12 @@
   {
    "price": 39,
    "route_text": "София ⇄ Рим"
+  },
+  {
+   "price": 34,
+   "route_text": "София ⇄ Варшава"
   }
  ],
- "posts": 17,
+ "posts": 18,
  "verifies": 8
 }
