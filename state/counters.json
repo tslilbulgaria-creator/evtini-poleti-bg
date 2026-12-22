@@ -4,8 +4,12 @@
   {
    "price": 113,
    "route_text": "София ⇄ Палма де Майорка"
+  },
+  {
+   "price": 136,
+   "route_text": "Варна ⇄ Париж"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 0
 }
