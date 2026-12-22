@@ -1,6 +1,6 @@
 {
  "day": "2026-12-22",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Резервна ролка за твърди настилки за прахосмукачка Adler AD-7079",
    "promo": 6.9,
    "discount": 0.592,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "LP/3 - Механичен пресостат",
+   "promo": 10.0,
+   "discount": 0.534,
    "currency": "EUR"
   }
  ],
