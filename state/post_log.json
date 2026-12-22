@@ -4183,5 +4183,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Франкфурт",
 "price": 62
+},
+{
+"t": "2026-12-22T15:13+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 28.51,
+"short": null
+},
+{
+"t": "2026-12-22T15:13+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 15.47,
+"short": null
 }
 ]

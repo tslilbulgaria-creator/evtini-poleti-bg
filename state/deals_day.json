@@ -1,6 +1,6 @@
 {
  "day": "2026-12-22",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Комплект ножове със стойка Swiss Haus SH-KSL9B, 9 ч, Нехлъзгащи се дръжки, Неръждаема стомана, Черен",
    "promo": 16.79,
    "discount": 0.65,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски ортопедични обувки с компресионни подметки Weide Pink",
+   "promo": 28.51,
+   "discount": 0.462,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Сензор за движение X-Sense SMS0A PIR",
+   "promo": 15.47,
+   "discount": 0.487,
    "currency": "EUR"
   }
  ],
