@@ -4197,5 +4197,11 @@
 "text": "airtrade.bg",
 "price": 15.47,
 "short": null
+},
+{
+"t": "2026-12-22T15:33+02:00",
+"kind": "flight",
+"text": "София ⇄ Палермо",
+"price": 37
 }
 ]
