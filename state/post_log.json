@@ -4216,5 +4216,11 @@
 "text": "technomani.bg",
 "price": 21.9,
 "short": null
+},
+{
+"t": "2026-12-22T16:51+02:00",
+"kind": "flight",
+"text": "София ⇄ Венеция",
+"price": 84
 }
 ]
