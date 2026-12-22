@@ -4100,5 +4100,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Париж",
 "price": 136
+},
+{
+"t": "2026-12-22T09:24+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 429.0,
+"short": null
+},
+{
+"t": "2026-12-22T09:24+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 28.51,
+"short": null
 }
 ]

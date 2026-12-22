@@ -1,91 +1,21 @@
 {
- "day": "2026-12-21",
- "count": 12,
+ "day": "2026-12-22",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Електрическа тротинетка SOFLOW SO2 AIR MAX, Сгъваема, 10 инча, 36V / 17.4Ah, 500W, 20 км/ч, Максимално тегло 120 кг, Тюркоаз",
-   "promo": 359.9,
-   "discount": 0.413,
+   "name": "Безкабелен робот за почистване на басейни Wybot C1 Pro, 65W, SMART, За до 150 м2, 3 режима, Self-parking, Auto-reverse, IPX8, Сив",
+   "promo": 429.0,
+   "discount": 0.401,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа с пух Bosido Sandway Beige",
-   "promo": 40.85,
-   "discount": 0.437,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Станция за закуска 2 в 1 Adler AD-6421, 1320W, 1L тенджера, 2 степени, Грил, Крем",
-   "promo": 39.9,
-   "discount": 0.429,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Комплект кошници Wacaco Minipresso GR2",
-   "promo": 9.0,
-   "discount": 0.55,
-   "currency": "EUR"
-  },
-  {
-   "adv": "vitania.bg",
-   "name": "ЮРИАЖ БАРИЕДЕРМ Защитен и възстановяващ мехлем при фисури и напуквания 40 мл.",
-   "promo": 9.83,
-   "discount": 0.5,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Тример за брада Remington MB4700 TouchTech, 175 дължини, Auto Turbo, Автономия 50 мин, USB, Черен",
-   "promo": 24.9,
-   "discount": 0.616,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа със зимна вата Bosido 607-1",
-   "promo": 43.42,
-   "discount": 0.429,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Шоколадов фонтан Camry CR-4457, 190W, 500 ml, 3 каскади, бял",
-   "promo": 27.9,
-   "discount": 0.454,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Калъф Wacaco Minipresso GR 2",
-   "promo": 9.0,
-   "discount": 0.55,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Еспресо машина Techwood TCA-1315AEX, 1350W, 15 bar, 1.5 л, 4 функции, Touch бутони, Вградена кафемелачка с 15 степени, Черен",
-   "promo": 230.03,
-   "discount": 0.438,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски обувки от естествен велур Weide 6430-2",
-   "promo": 26.51,
-   "discount": 0.469,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Свирещ чайник HausRoland HR734-8, 3 литра, Неръждаема стомана, Индукция, Инокс/Черен",
-   "promo": 8.9,
-   "discount": 0.565,
+   "name": "Дамски ортопедични обувки с компресионни подметки Weide",
+   "promo": 28.51,
+   "discount": 0.462,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
