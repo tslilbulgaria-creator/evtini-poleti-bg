@@ -4165,5 +4165,11 @@
 "text": "alleop.bg",
 "price": 16.79,
 "short": null
+},
+{
+"t": "2026-12-22T14:16+02:00",
+"kind": "flight",
+"text": "София ⇄ Бари",
+"price": 59
 }
 ]
