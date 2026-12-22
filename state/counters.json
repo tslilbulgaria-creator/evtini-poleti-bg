@@ -72,8 +72,12 @@
   {
    "price": 34,
    "route_text": "София ⇄ Варшава"
+  },
+  {
+   "price": 111,
+   "route_text": "София ⇄ Порто"
   }
  ],
- "posts": 18,
+ "posts": 19,
  "verifies": 8
 }
