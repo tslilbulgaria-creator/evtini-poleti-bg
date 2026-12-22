@@ -1,6 +1,6 @@
 {
  "day": "2026-12-22",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "Дамски ортопедични обувки с компресионни подметки Weide Brown",
    "promo": 28.51,
    "discount": 0.462,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Електрическа кана Philips HD9318/00, 2200 W, 1.7 литра",
+   "promo": 22.96,
+   "discount": 0.426,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Декорация за стена Tanelorn 891TNL1170, 40x47 см, Метал, Черен",
+   "promo": 12.73,
+   "discount": 0.668,
    "currency": "EUR"
   }
  ],

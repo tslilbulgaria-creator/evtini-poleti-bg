@@ -4266,5 +4266,19 @@
 "kind": "flight",
 "text": "София ⇄ Варшава",
 "price": 34
+},
+{
+"t": "2026-12-22T21:06+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 22.96,
+"short": null
+},
+{
+"t": "2026-12-22T21:06+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 12.73,
+"short": null
 }
 ]
