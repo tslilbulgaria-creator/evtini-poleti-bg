@@ -1,6 +1,11 @@
 {
  "day": "2026-12-22",
- "deals": [],
- "posts": 0,
+ "deals": [
+  {
+   "price": 113,
+   "route_text": "София ⇄ Палма де Майорка"
+  }
+ ],
+ "posts": 1,
  "verifies": 0
 }
