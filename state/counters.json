@@ -64,8 +64,12 @@
   {
    "price": 67,
    "route_text": "София ⇄ Тирана"
+  },
+  {
+   "price": 39,
+   "route_text": "София ⇄ Рим"
   }
  ],
- "posts": 16,
+ "posts": 17,
  "verifies": 8
 }
