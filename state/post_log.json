@@ -4126,5 +4126,12 @@
 "kind": "flight",
 "text": "София ⇄ Memmingen",
 "price": 48
+},
+{
+"t": "2026-12-22T11:00+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 6.9,
+"short": null
 }
 ]
