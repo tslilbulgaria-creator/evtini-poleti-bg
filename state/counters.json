@@ -76,8 +76,12 @@
   {
    "price": 111,
    "route_text": "София ⇄ Порто"
+  },
+  {
+   "price": 52,
+   "route_text": "Варна ⇄ Basel"
   }
  ],
- "posts": 19,
+ "posts": 20,
  "verifies": 8
 }
