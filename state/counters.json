@@ -64,8 +64,12 @@
   {
    "price": 160,
    "route_text": "Варна ⇄ Тел Авив"
+  },
+  {
+   "price": 221,
+   "route_text": "Бургас ⇄ Прага"
   }
  ],
- "posts": 16,
+ "posts": 17,
  "verifies": 8
 }
