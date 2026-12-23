@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Метеорологична станция First Austria FA-2461-1, -20/+60 C, Прогноза за времето, Календар, Влагомер, Часовник, LCD екран, Син/бял",
    "promo": 22.9,
    "discount": 0.439,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Масажор за лице с Anti-Age терапия InnovaGoods",
+   "promo": 13.12,
+   "discount": 0.476,
    "currency": "EUR"
   }
  ],
