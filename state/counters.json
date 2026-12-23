@@ -36,8 +36,12 @@
   {
    "price": 42,
    "route_text": "София ⇄ Бари"
+  },
+  {
+   "price": 64,
+   "route_text": "Варна ⇄ Дортмунд"
   }
  ],
- "posts": 9,
- "verifies": 4
+ "posts": 10,
+ "verifies": 5
 }
