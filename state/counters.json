@@ -12,8 +12,12 @@
   {
    "price": 95,
    "route_text": "Бургас ⇄ Краков"
+  },
+  {
+   "price": 42,
+   "route_text": "София ⇄ Малта"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 2
 }
