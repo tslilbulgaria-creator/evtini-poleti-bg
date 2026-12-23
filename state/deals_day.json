@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 10,
+ "count": 12,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -70,6 +70,20 @@
    "name": "РАЗПРОДАЖБА Дамски ортопедични апрески OrtoStep 6117",
    "promo": 25.9,
    "discount": 0.464,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Бездимна скара Oliver Voltz OV51015J, 1250W, 36x23см, 2 зони, Незалепващо покритие, Черен/оранжев",
+   "promo": 29.9,
+   "discount": 0.42,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Двоен електрически котлон Esperanza EKH010W, 2x1000W, 15.5 см, 5 степени, Незалепващо покритие, Бял",
+   "promo": 7.64,
+   "discount": 0.694,
    "currency": "EUR"
   }
  ],

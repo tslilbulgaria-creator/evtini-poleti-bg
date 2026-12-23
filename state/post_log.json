@@ -4458,5 +4458,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Тел Авив",
 "price": 160
+},
+{
+"t": "2026-12-23T21:05+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 29.9,
+"short": null
+},
+{
+"t": "2026-12-23T21:05+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 7.64,
+"short": null
 }
 ]
