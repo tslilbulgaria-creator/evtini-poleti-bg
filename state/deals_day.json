@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -56,6 +56,13 @@
    "name": "Комплект за двойно еспресо Outin Nano Basket Plus",
    "promo": 30.0,
    "discount": 0.4,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Масажна възглавница/седалка Medivon Cosy Mesh, 12W, 4 зони, 5 режима, Затопляне, Таймер, Дистанционно, Черен/оранжев",
+   "promo": 48.9,
+   "discount": 0.511,
    "currency": "EUR"
   }
  ],
