@@ -4407,5 +4407,12 @@
 "kind": "flight",
 "text": "Бургас ⇄ Виена",
 "price": 124
+},
+{
+"t": "2026-12-23T16:18+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 30.0,
+"short": null
 }
 ]

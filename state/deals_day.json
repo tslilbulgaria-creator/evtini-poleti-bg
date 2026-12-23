@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Диспенсър за вода Muhler WD-11ED, 570W, Електронен, 10-95°C, Бял",
    "promo": 44.9,
    "discount": 0.411,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Комплект за двойно еспресо Outin Nano Basket Plus",
+   "promo": 30.0,
+   "discount": 0.4,
    "currency": "EUR"
   }
  ],
