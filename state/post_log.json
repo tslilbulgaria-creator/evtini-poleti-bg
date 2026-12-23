@@ -4362,5 +4362,12 @@
 "kind": "flight",
 "text": "София ⇄ Виена",
 "price": 47
+},
+{
+"t": "2026-12-23T13:54+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 2.99,
+"short": null
 }
 ]

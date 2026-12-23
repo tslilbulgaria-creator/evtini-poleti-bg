@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Масажор за лице с Anti-Age терапия InnovaGoods",
    "promo": 13.12,
    "discount": 0.476,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Форма за мъфини и кексчета Kasaviva R51223, 6 форми, Без PFОА, Мраморно покритие, Червен",
+   "promo": 2.99,
+   "discount": 0.804,
    "currency": "EUR"
   }
  ],
