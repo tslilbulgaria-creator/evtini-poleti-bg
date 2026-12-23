@@ -60,8 +60,12 @@
   {
    "price": 89,
    "route_text": "София ⇄ Палма де Майорка"
+  },
+  {
+   "price": 160,
+   "route_text": "Варна ⇄ Тел Авив"
   }
  ],
- "posts": 15,
+ "posts": 16,
  "verifies": 8
 }
