@@ -4439,5 +4439,12 @@
 "kind": "flight",
 "text": "София ⇄ Милано",
 "price": 31
+},
+{
+"t": "2026-12-23T19:00+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 25.9,
+"short": null
 }
 ]

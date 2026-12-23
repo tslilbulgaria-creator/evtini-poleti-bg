@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -64,7 +64,14 @@
    "promo": 48.9,
    "discount": 0.511,
    "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "РАЗПРОДАЖБА Дамски ортопедични апрески OrtoStep 6117",
+   "promo": 25.9,
+   "discount": 0.464,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
