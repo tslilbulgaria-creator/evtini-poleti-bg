@@ -56,8 +56,12 @@
   {
    "price": 31,
    "route_text": "София ⇄ Милано"
+  },
+  {
+   "price": 89,
+   "route_text": "София ⇄ Палма де Майорка"
   }
  ],
- "posts": 14,
+ "posts": 15,
  "verifies": 8
 }
