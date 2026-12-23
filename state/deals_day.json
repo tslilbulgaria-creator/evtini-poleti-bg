@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Форма за мъфини и кексчета Kasaviva R51223, 6 форми, Без PFОА, Мраморно покритие, Червен",
    "promo": 2.99,
    "discount": 0.804,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски водоустойчиви ортопедични апрески с елементи от естествена кожа Weide 6154-1",
+   "promo": 35.74,
+   "discount": 0.44,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Диспенсър за вода Muhler WD-11ED, 570W, Електронен, 10-95°C, Бял",
+   "promo": 44.9,
+   "discount": 0.411,
    "currency": "EUR"
   }
  ],
