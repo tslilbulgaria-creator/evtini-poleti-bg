@@ -32,8 +32,12 @@
   {
    "price": 65,
    "route_text": "София ⇄ Краков"
+  },
+  {
+   "price": 42,
+   "route_text": "София ⇄ Бари"
   }
  ],
- "posts": 8,
- "verifies": 2
+ "posts": 9,
+ "verifies": 3
 }
