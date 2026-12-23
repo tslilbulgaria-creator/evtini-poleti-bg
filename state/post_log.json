@@ -4356,5 +4356,11 @@
 "text": "airtrade.bg",
 "price": 13.12,
 "short": null
+},
+{
+"t": "2026-12-23T13:08+02:00",
+"kind": "flight",
+"text": "София ⇄ Виена",
+"price": 47
 }
 ]
