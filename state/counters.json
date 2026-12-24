@@ -36,8 +36,12 @@
   {
    "price": 120,
    "route_text": "Бургас ⇄ Барселона"
+  },
+  {
+   "price": 30,
+   "route_text": "София ⇄ Неапол"
   }
  ],
- "posts": 9,
- "verifies": 7
+ "posts": 10,
+ "verifies": 8
 }
