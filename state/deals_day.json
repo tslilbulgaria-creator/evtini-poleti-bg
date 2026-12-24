@@ -1,6 +1,6 @@
 {
  "day": "2026-12-24",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -28,6 +28,13 @@
    "name": "Електрическа четка за коса Revlon RVDR5222, 800W, черна",
    "promo": 25.06,
    "discount": 0.423,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Охладител за въздух и овлажнител Elite ACS-2595, 60W, За помещения до 20 м2, 5.5 л, 3 скорости, 760 м3/ч, Таймер, Бял",
+   "promo": 31.99,
+   "discount": 0.543,
    "currency": "EUR"
   }
  ],
