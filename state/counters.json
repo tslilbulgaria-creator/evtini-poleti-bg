@@ -16,8 +16,12 @@
   {
    "price": 34,
    "route_text": "София ⇄ Будапеща"
+  },
+  {
+   "price": 91,
+   "route_text": "Варна ⇄ Барселона"
   }
  ],
- "posts": 4,
+ "posts": 5,
  "verifies": 2
 }

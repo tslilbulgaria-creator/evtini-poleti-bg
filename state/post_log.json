@@ -4523,5 +4523,11 @@
 "text": "technomani.bg",
 "price": 29.9,
 "short": null
+},
+{
+"t": "2026-12-24T11:34+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Барселона",
+"price": 91
 }
 ]
