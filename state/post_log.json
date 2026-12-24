@@ -4567,5 +4567,19 @@
 "kind": "flight",
 "text": "Бургас ⇄ Барселона",
 "price": 120
+},
+{
+"t": "2026-12-24T15:13+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 14.96,
+"short": null
+},
+{
+"t": "2026-12-24T15:13+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 20.41,
+"short": null
 }
 ]

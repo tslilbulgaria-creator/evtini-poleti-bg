@@ -1,6 +1,6 @@
 {
  "day": "2026-12-24",
- "count": 5,
+ "count": 7,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -35,6 +35,20 @@
    "name": "Охладител за въздух и овлажнител Elite ACS-2595, 60W, За помещения до 20 м2, 5.5 л, 3 скорости, 760 м3/ч, Таймер, Бял",
    "promo": 31.99,
    "discount": 0.543,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски маратонки за широк крак и лесно обуване Bosido BK-505 White",
+   "promo": 14.96,
+   "discount": 0.515,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Чопър Rohnson R-5112, 2 степени, 500W, 1 L",
+   "promo": 20.41,
+   "discount": 0.431,
    "currency": "EUR"
   }
  ],
