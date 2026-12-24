@@ -1,6 +1,11 @@
 {
  "day": "2026-12-24",
- "deals": [],
- "posts": 0,
+ "deals": [
+  {
+   "price": 37,
+   "route_text": "София ⇄ Ларнака"
+  }
+ ],
+ "posts": 1,
  "verifies": 0
 }
