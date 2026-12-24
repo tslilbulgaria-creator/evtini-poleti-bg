@@ -4630,5 +4630,11 @@
 "kind": "flight",
 "text": "София ⇄ Палермо",
 "price": 37
+},
+{
+"t": "2026-12-24T20:34+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Saint Petersburg",
+"price": 404
 }
 ]
