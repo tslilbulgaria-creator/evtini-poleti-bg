@@ -1,91 +1,21 @@
 {
- "day": "2026-12-23",
- "count": 12,
+ "day": "2026-12-24",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Комплект тенджери WMF Quality One 3201112133, 9 части, Cromargan неръждаема стомана, Фурна до 250°C, TransTherm основа, Индукция, Сребрист",
-   "promo": 215.99,
-   "discount": 0.416,
+   "name": "Смесител за вода Rosberg R57100AZ7, Вертикален, Завъртане на 360 гр, Хром/черен",
+   "promo": 35.75,
+   "discount": 0.534,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски ортопедични обувки с компресионни подметки Weide",
-   "promo": 28.51,
-   "discount": 0.462,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Метеорологична станция First Austria FA-2461-1, -20/+60 C, Прогноза за времето, Календар, Влагомер, Часовник, LCD екран, Син/бял",
-   "promo": 22.9,
-   "discount": 0.439,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Масажор за лице с Anti-Age терапия InnovaGoods",
-   "promo": 13.12,
-   "discount": 0.476,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Форма за мъфини и кексчета Kasaviva R51223, 6 форми, Без PFОА, Мраморно покритие, Червен",
-   "promo": 2.99,
-   "discount": 0.804,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски водоустойчиви ортопедични апрески с елементи от естествена кожа Weide 6154-1",
-   "promo": 35.74,
-   "discount": 0.44,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Диспенсър за вода Muhler WD-11ED, 570W, Електронен, 10-95°C, Бял",
-   "promo": 44.9,
-   "discount": 0.411,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Комплект за двойно еспресо Outin Nano Basket Plus",
-   "promo": 30.0,
-   "discount": 0.4,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Масажна възглавница/седалка Medivon Cosy Mesh, 12W, 4 зони, 5 режима, Затопляне, Таймер, Дистанционно, Черен/оранжев",
-   "promo": 48.9,
-   "discount": 0.511,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "РАЗПРОДАЖБА Дамски ортопедични апрески OrtoStep 6117",
-   "promo": 25.9,
-   "discount": 0.464,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Бездимна скара Oliver Voltz OV51015J, 1250W, 36x23см, 2 зони, Незалепващо покритие, Черен/оранжев",
-   "promo": 29.9,
-   "discount": 0.42,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Двоен електрически котлон Esperanza EKH010W, 2x1000W, 15.5 см, 5 степени, Незалепващо покритие, Бял",
-   "promo": 7.64,
-   "discount": 0.694,
+   "name": "Дамски боти от естествена кожа с пух Bosido Heels Black",
+   "promo": 46.3,
+   "discount": 0.415,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
