@@ -32,8 +32,12 @@
   {
    "price": 88,
    "route_text": "Бургас ⇄ Будапеща"
+  },
+  {
+   "price": 120,
+   "route_text": "Бургас ⇄ Барселона"
   }
  ],
- "posts": 8,
- "verifies": 5
+ "posts": 9,
+ "verifies": 6
 }
