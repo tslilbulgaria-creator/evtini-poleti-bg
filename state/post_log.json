@@ -4529,5 +4529,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Барселона",
 "price": 91
+},
+{
+"t": "2026-12-24T12:00+02:00",
+"kind": "deal",
+"text": "airtrade.bg",
+"price": 25.06,
+"short": null
 }
 ]

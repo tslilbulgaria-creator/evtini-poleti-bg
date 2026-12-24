@@ -1,6 +1,6 @@
 {
  "day": "2026-12-24",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -21,6 +21,13 @@
    "name": "Прахосмукачка Muhler MVS-605 стик, 2в1, 600W, HEPA филтър, Черен",
    "promo": 29.9,
    "discount": 0.409,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Електрическа четка за коса Revlon RVDR5222, 800W, черна",
+   "promo": 25.06,
+   "discount": 0.423,
    "currency": "EUR"
   }
  ],
