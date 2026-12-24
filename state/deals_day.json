@@ -1,6 +1,6 @@
 {
  "day": "2026-12-24",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -49,6 +49,13 @@
    "name": "Чопър Rohnson R-5112, 2 степени, 500W, 1 L",
    "promo": 20.41,
    "discount": 0.431,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Сушилник за съдове Ruhhy, 44 х 31 х 14.5 см, Тава за отцеждане, Аксесоар за прибори, Черен",
+   "promo": 9.9,
+   "discount": 0.503,
    "currency": "EUR"
   }
  ],

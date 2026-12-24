@@ -4593,5 +4593,12 @@
 "kind": "flight",
 "text": "София ⇄ Бари",
 "price": 25
+},
+{
+"t": "2026-12-24T16:13+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 9.9,
+"short": null
 }
 ]
