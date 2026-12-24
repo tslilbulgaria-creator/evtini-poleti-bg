@@ -28,8 +28,12 @@
   {
    "price": 53,
    "route_text": "Варна ⇄ Брюксел"
+  },
+  {
+   "price": 88,
+   "route_text": "Бургас ⇄ Будапеща"
   }
  ],
- "posts": 7,
- "verifies": 3
+ "posts": 8,
+ "verifies": 4
 }
