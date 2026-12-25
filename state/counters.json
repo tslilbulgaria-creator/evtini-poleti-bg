@@ -12,8 +12,12 @@
   {
    "price": 48,
    "route_text": "Варна ⇄ Basel"
+  },
+  {
+   "price": 41,
+   "route_text": "София ⇄ Малта"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 1
 }
