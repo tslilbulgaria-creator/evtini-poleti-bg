@@ -64,8 +64,12 @@
   {
    "price": 33,
    "route_text": "Варна ⇄ Рим"
+  },
+  {
+   "price": 24,
+   "route_text": "Варна ⇄ Братислава"
   }
  ],
- "posts": 16,
+ "posts": 17,
  "verifies": 8
 }
