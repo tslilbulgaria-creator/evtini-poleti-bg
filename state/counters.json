@@ -56,8 +56,12 @@
   {
    "price": 31,
    "route_text": "София ⇄ Милано"
+  },
+  {
+   "price": 30,
+   "route_text": "София ⇄ Палермо"
   }
  ],
- "posts": 14,
- "verifies": 5
+ "posts": 15,
+ "verifies": 8
 }
