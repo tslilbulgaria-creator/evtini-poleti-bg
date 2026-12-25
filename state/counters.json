@@ -1,6 +1,11 @@
 {
  "day": "2026-12-25",
- "deals": [],
- "posts": 0,
- "verifies": 0
+ "deals": [
+  {
+   "price": 43,
+   "route_text": "София ⇄ Берлин"
+  }
+ ],
+ "posts": 1,
+ "verifies": 1
 }
