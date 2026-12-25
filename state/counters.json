@@ -52,8 +52,12 @@
   {
    "price": 132,
    "route_text": "Бургас ⇄ Рим"
+  },
+  {
+   "price": 31,
+   "route_text": "София ⇄ Милано"
   }
  ],
- "posts": 13,
- "verifies": 2
+ "posts": 14,
+ "verifies": 3
 }
