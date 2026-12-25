@@ -36,8 +36,12 @@
   {
    "price": 118,
    "route_text": "Варна ⇄ Прага"
+  },
+  {
+   "price": 63,
+   "route_text": "София ⇄ Краков"
   }
  ],
- "posts": 9,
+ "posts": 10,
  "verifies": 2
 }

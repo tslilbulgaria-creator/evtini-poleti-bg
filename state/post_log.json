@@ -4710,5 +4710,11 @@
 "text": "robopolis.bg",
 "price": 99.0,
 "short": null
+},
+{
+"t": "2026-12-25T15:58+02:00",
+"kind": "flight",
+"text": "София ⇄ Краков",
+"price": 63
 }
 ]
