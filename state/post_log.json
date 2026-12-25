@@ -4696,5 +4696,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Прага",
 "price": 118
+},
+{
+"t": "2026-12-25T15:51+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 32.99,
+"short": null
+},
+{
+"t": "2026-12-25T15:51+02:00",
+"kind": "deal",
+"text": "robopolis.bg",
+"price": 99.0,
+"short": null
 }
 ]

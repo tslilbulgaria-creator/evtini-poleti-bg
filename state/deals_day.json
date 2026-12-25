@@ -1,63 +1,21 @@
 {
- "day": "2026-12-24",
- "count": 8,
+ "day": "2026-12-25",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Смесител за вода Rosberg R57100AZ7, Вертикален, Завъртане на 360 гр, Хром/черен",
-   "promo": 35.75,
-   "discount": 0.534,
+   "name": "Кантар-анализатор Klausberg KB 7941, До 180 кг, BIA, Bluetooth, LCD, Закалено стъкло, Smart, Бял",
+   "promo": 32.99,
+   "discount": 0.785,
    "currency": "EUR"
   },
   {
-   "adv": "obui.bg",
-   "name": "Дамски боти от естествена кожа с пух Bosido Heels Black",
-   "promo": 46.3,
-   "discount": 0.415,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Прахосмукачка Muhler MVS-605 стик, 2в1, 600W, HEPA филтър, Черен",
-   "promo": 29.9,
-   "discount": 0.409,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Електрическа четка за коса Revlon RVDR5222, 800W, черна",
-   "promo": 25.06,
-   "discount": 0.423,
-   "currency": "EUR"
-  },
-  {
-   "adv": "alleop.bg",
-   "name": "Охладител за въздух и овлажнител Elite ACS-2595, 60W, За помещения до 20 м2, 5.5 л, 3 скорости, 760 м3/ч, Таймер, Бял",
-   "promo": 31.99,
-   "discount": 0.543,
-   "currency": "EUR"
-  },
-  {
-   "adv": "obui.bg",
-   "name": "Дамски маратонки за широк крак и лесно обуване Bosido BK-505 White",
-   "promo": 14.96,
-   "discount": 0.515,
-   "currency": "EUR"
-  },
-  {
-   "adv": "airtrade.bg",
-   "name": "Чопър Rohnson R-5112, 2 степени, 500W, 1 L",
-   "promo": 20.41,
-   "discount": 0.431,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Сушилник за съдове Ruhhy, 44 х 31 х 14.5 см, Тава за отцеждане, Аксесоар за прибори, Черен",
-   "promo": 9.9,
+   "adv": "robopolis.bg",
+   "name": "Mamibot PetVac 280 - робот прахосмукачка с моп, 1800 Pa",
+   "promo": 99.0,
    "discount": 0.503,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
