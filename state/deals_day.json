@@ -1,6 +1,6 @@
 {
  "day": "2026-12-25",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -15,7 +15,21 @@
    "promo": 99.0,
    "discount": 0.503,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
+   "promo": 46.9,
+   "discount": 0.531,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски маратонки за широк крак и лесно обуване Bosido BK-505 Beige",
+   "promo": 14.96,
+   "discount": 0.515,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }

@@ -4758,5 +4758,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Братислава",
 "price": 24
+},
+{
+"t": "2026-12-25T21:51+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 46.9,
+"short": null
+},
+{
+"t": "2026-12-25T21:51+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 14.96,
+"short": null
 }
 ]
