@@ -4,8 +4,12 @@
   {
    "price": 54,
    "route_text": "София ⇄ Катания"
+  },
+  {
+   "price": 82,
+   "route_text": "Варна ⇄ Берлин"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 3
 }
