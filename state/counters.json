@@ -60,8 +60,12 @@
   {
    "price": 113,
    "route_text": "Варна ⇄ Варшава"
+  },
+  {
+   "price": 33,
+   "route_text": "София ⇄ Неапол"
   }
  ],
- "posts": 15,
- "verifies": 5
+ "posts": 16,
+ "verifies": 6
 }
