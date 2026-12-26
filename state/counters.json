@@ -8,8 +8,12 @@
   {
    "price": 82,
    "route_text": "Варна ⇄ Берлин"
+  },
+  {
+   "price": 83,
+   "route_text": "Бургас ⇄ Краков"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 3
 }
