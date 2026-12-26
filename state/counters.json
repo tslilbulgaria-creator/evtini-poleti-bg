@@ -1,6 +1,11 @@
 {
  "day": "2026-12-26",
- "deals": [],
- "posts": 0,
- "verifies": 0
+ "deals": [
+  {
+   "price": 54,
+   "route_text": "София ⇄ Катания"
+  }
+ ],
+ "posts": 1,
+ "verifies": 3
 }
