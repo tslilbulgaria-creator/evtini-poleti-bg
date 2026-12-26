@@ -44,8 +44,12 @@
   {
    "price": 67,
    "route_text": "Варна ⇄ Франкфурт"
+  },
+  {
+   "price": 29,
+   "route_text": "София ⇄ Бари"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 3
 }
