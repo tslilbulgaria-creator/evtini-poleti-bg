@@ -1,35 +1,21 @@
 {
- "day": "2026-12-25",
- "count": 4,
+ "day": "2026-12-26",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Кантар-анализатор Klausberg KB 7941, До 180 кг, BIA, Bluetooth, LCD, Закалено стъкло, Smart, Бял",
-   "promo": 32.99,
-   "discount": 0.785,
-   "currency": "EUR"
-  },
-  {
-   "adv": "robopolis.bg",
-   "name": "Mamibot PetVac 280 - робот прахосмукачка с моп, 1800 Pa",
-   "promo": 99.0,
-   "discount": 0.503,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
-   "promo": 46.9,
-   "discount": 0.531,
+   "name": "Прахосмукачка робот Roborock Q Revo Edge 5V1 QRES52-00, 18500 Pa, 5200 mAh, 66W, 3D Картографиране LiDar, Reactive AI, FlexiArm, Станция за зареждане, Автономия до 3 часа, Черен",
+   "promo": 499.9,
+   "discount": 0.667,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски маратонки за широк крак и лесно обуване Bosido BK-505 Beige",
-   "promo": 14.96,
-   "discount": 0.515,
+   "name": "Дамски ортопедични сандали от естествена кожа ST.FLY AQUA III 11025 SECOND SKIN",
+   "promo": 14.99,
+   "discount": 0.867,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
