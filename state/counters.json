@@ -56,8 +56,12 @@
   {
    "price": 38,
    "route_text": "София ⇄ Пафос"
+  },
+  {
+   "price": 113,
+   "route_text": "Варна ⇄ Варшава"
   }
  ],
- "posts": 14,
- "verifies": 4
+ "posts": 15,
+ "verifies": 5
 }
