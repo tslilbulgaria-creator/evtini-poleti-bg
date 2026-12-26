@@ -1,6 +1,6 @@
 {
  "day": "2026-12-26",
- "count": 2,
+ "count": 4,
  "posted": [
   {
    "adv": "alleop.bg",
@@ -15,7 +15,21 @@
    "promo": 14.99,
    "discount": 0.867,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Полилей Sheen 521SHN1128, 136х28 см, Метално тяло, IP20, E27, Черен",
+   "promo": 9.9,
+   "discount": 0.833,
+   "currency": "EUR"
+  },
+  {
+   "adv": "armadabg.eu",
+   "name": "Елегантна дамска бяла чанта 20047WH",
+   "promo": 8.44,
+   "discount": 0.7,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }
