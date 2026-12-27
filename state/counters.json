@@ -64,8 +64,16 @@
   {
    "price": 412,
    "route_text": "Варна ⇄ Дубай"
+  },
+  {
+   "price": 174,
+   "route_text": "Варна ⇄ Лисабон"
+  },
+  {
+   "price": 151,
+   "route_text": "Варна ⇄ Тел Авив"
   }
  ],
- "posts": 16,
+ "posts": 18,
  "verifies": 8
 }
