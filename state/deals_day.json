@@ -1,35 +1,21 @@
 {
- "day": "2026-12-26",
- "count": 4,
+ "day": "2026-12-27",
+ "count": 2,
  "posted": [
   {
    "adv": "alleop.bg",
-   "name": "Прахосмукачка робот Roborock Q Revo Edge 5V1 QRES52-00, 18500 Pa, 5200 mAh, 66W, 3D Картографиране LiDar, Reactive AI, FlexiArm, Станция за зареждане, Автономия до 3 часа, Черен",
-   "promo": 499.9,
-   "discount": 0.667,
+   "name": "Вентилатор за таван с LED лампа 2в1 Beper P206VEN650, 40W, 3 скорости, Таймер, Бял",
+   "promo": 69.9,
+   "discount": 0.805,
    "currency": "EUR"
   },
   {
    "adv": "obui.bg",
-   "name": "Дамски ортопедични сандали от естествена кожа ST.FLY AQUA III 11025 SECOND SKIN",
-   "promo": 14.99,
-   "discount": 0.867,
-   "currency": "EUR"
-  },
-  {
-   "adv": "technomani.bg",
-   "name": "Полилей Sheen 521SHN1128, 136х28 см, Метално тяло, IP20, E27, Черен",
-   "promo": 9.9,
-   "discount": 0.833,
-   "currency": "EUR"
-  },
-  {
-   "adv": "armadabg.eu",
-   "name": "Елегантна дамска бяла чанта 20047WH",
-   "promo": 8.44,
-   "discount": 0.7,
+   "name": "Мъжки обувки от естествена кожа ST.FLY STREAM NAPPA S24 BROWN",
+   "promo": 23.47,
+   "discount": 0.823,
    "currency": "EUR"
   }
  ],
- "teaser": true
+ "teaser": false
 }
