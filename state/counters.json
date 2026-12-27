@@ -12,8 +12,12 @@
   {
    "price": 60,
    "route_text": "Варна ⇄ Хамбург"
+  },
+  {
+   "price": 21,
+   "route_text": "Варна ⇄ Братислава"
   }
  ],
- "posts": 3,
+ "posts": 4,
  "verifies": 8
 }
