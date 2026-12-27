@@ -56,8 +56,16 @@
   {
    "price": 117,
    "route_text": "Бургас ⇄ Виена"
+  },
+  {
+   "price": 91,
+   "route_text": "София ⇄ Палма де Майорка"
+  },
+  {
+   "price": 412,
+   "route_text": "Варна ⇄ Дубай"
   }
  ],
- "posts": 14,
+ "posts": 16,
  "verifies": 8
 }
