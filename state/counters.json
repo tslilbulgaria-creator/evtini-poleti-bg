@@ -72,8 +72,12 @@
   {
    "price": 151,
    "route_text": "Варна ⇄ Тел Авив"
+  },
+  {
+   "price": 122,
+   "route_text": "Варна ⇄ Ница"
   }
  ],
- "posts": 18,
+ "posts": 19,
  "verifies": 8
 }
