@@ -76,8 +76,12 @@
   {
    "price": 122,
    "route_text": "Варна ⇄ Ница"
+  },
+  {
+   "price": 179,
+   "route_text": "Бургас ⇄ Букурещ"
   }
  ],
- "posts": 19,
+ "posts": 20,
  "verifies": 8
 }
