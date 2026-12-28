@@ -24,8 +24,12 @@
   {
    "price": 117,
    "route_text": "Бургас ⇄ Рим"
+  },
+  {
+   "price": 38,
+   "route_text": "София ⇄ Ларнака"
   }
  ],
- "posts": 6,
+ "posts": 7,
  "verifies": 1
 }
