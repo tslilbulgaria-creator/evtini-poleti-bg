@@ -4,8 +4,12 @@
   {
    "price": 30,
    "route_text": "София ⇄ Палермо"
+  },
+  {
+   "price": 42,
+   "route_text": "Варна ⇄ Рим"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 0
 }
