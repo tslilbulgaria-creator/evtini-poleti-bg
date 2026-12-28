@@ -1,6 +1,11 @@
 {
  "day": "2026-12-28",
- "deals": [],
- "posts": 0,
+ "deals": [
+  {
+   "price": 30,
+   "route_text": "София ⇄ Палермо"
+  }
+ ],
+ "posts": 1,
  "verifies": 0
 }
