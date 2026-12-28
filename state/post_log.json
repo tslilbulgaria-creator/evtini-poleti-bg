@@ -5104,5 +5104,19 @@
 "kind": "flight",
 "text": "Бургас ⇄ Будапеща",
 "price": 87
+},
+{
+"t": "2026-12-28T18:44+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 99.9,
+"short": null
+},
+{
+"t": "2026-12-28T18:44+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 30.64,
+"short": null
 }
 ]
