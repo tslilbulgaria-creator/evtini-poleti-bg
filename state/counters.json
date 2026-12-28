@@ -48,8 +48,12 @@
   {
    "price": 113,
    "route_text": "Бургас ⇄ Барселона"
+  },
+  {
+   "price": 38,
+   "route_text": "София ⇄ Пафос"
   }
  ],
- "posts": 12,
+ "posts": 13,
  "verifies": 1
 }
