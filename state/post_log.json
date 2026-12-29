@@ -5196,5 +5196,19 @@
 "kind": "flight",
 "text": "Варна ⇄ Милано",
 "price": 55
+},
+{
+"t": "2026-12-29T17:03+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 99.9,
+"short": null
+},
+{
+"t": "2026-12-29T17:03+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 23.98,
+"short": null
 }
 ]

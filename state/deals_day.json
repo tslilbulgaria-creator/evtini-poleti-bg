@@ -1,6 +1,21 @@
 {
  "day": "2026-12-29",
- "count": 0,
- "posted": [],
+ "count": 2,
+ "posted": [
+  {
+   "adv": "alleop.bg",
+   "name": "Сешоар с безчетков мотор AI AENO HD5 AHD0005B, 1500W, 2 скорости, 3 нива, 67 dB, Гласов контрол, Черен",
+   "promo": 99.9,
+   "discount": 0.699,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки обувки от естествена кожа ST.FLY SEASON III 1 NAPPA COCOA BROWN",
+   "promo": 23.98,
+   "discount": 0.796,
+   "currency": "EUR"
+  }
+ ],
  "teaser": false
 }
