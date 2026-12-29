@@ -1,6 +1,11 @@
 {
  "day": "2026-12-29",
- "deals": [],
- "posts": 0,
+ "deals": [
+  {
+   "price": 29,
+   "route_text": "София ⇄ Бари"
+  }
+ ],
+ "posts": 1,
  "verifies": 0
 }
