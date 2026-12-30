@@ -8,8 +8,12 @@
   {
    "price": 122,
    "route_text": "Варна ⇄ Ница"
+  },
+  {
+   "price": 42,
+   "route_text": "Варна ⇄ Рим"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 1
 }
