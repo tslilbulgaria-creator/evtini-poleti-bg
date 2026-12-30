@@ -56,8 +56,12 @@
   {
    "price": 113,
    "route_text": "Бургас ⇄ Барселона"
+  },
+  {
+   "price": 31,
+   "route_text": "София ⇄ Милано"
   }
  ],
- "posts": 14,
- "verifies": 7
+ "posts": 15,
+ "verifies": 8
 }
