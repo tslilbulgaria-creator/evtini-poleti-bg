@@ -40,8 +40,12 @@
   {
    "price": 82,
    "route_text": "Варна ⇄ Берлин"
+  },
+  {
+   "price": 126,
+   "route_text": "Варна ⇄ Виена"
   }
  ],
- "posts": 10,
- "verifies": 2
+ "posts": 11,
+ "verifies": 3
 }
