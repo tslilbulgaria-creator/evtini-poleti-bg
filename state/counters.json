@@ -28,8 +28,12 @@
   {
    "price": 31,
    "route_text": "София ⇄ Кишинев"
+  },
+  {
+   "price": 117,
+   "route_text": "Бургас ⇄ Рим"
   }
  ],
- "posts": 7,
+ "posts": 8,
  "verifies": 2
 }
