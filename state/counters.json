@@ -44,8 +44,12 @@
   {
    "price": 126,
    "route_text": "Варна ⇄ Виена"
+  },
+  {
+   "price": 87,
+   "route_text": "Бургас ⇄ Будапеща"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 3
 }
