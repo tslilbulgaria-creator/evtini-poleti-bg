@@ -52,8 +52,16 @@
   {
    "price": 46,
    "route_text": "Варна ⇄ Брюксел"
+  },
+  {
+   "price": 174,
+   "route_text": "Варна ⇄ Лисабон"
+  },
+  {
+   "price": 112,
+   "route_text": "Варна ⇄ Аликанте"
   }
  ],
- "posts": 13,
+ "posts": 15,
  "verifies": 8
 }
