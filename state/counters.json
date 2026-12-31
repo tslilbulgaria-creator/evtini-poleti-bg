@@ -60,8 +60,12 @@
   {
    "price": 112,
    "route_text": "Варна ⇄ Аликанте"
+  },
+  {
+   "price": 94,
+   "route_text": "Бургас ⇄ Виена"
   }
  ],
- "posts": 15,
+ "posts": 16,
  "verifies": 8
 }
