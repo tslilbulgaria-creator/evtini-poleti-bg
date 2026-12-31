@@ -4,8 +4,12 @@
   {
    "price": 38,
    "route_text": "София ⇄ Ларнака"
+  },
+  {
+   "price": 132,
+   "route_text": "Варна ⇄ Шарм ел Шейх"
   }
  ],
- "posts": 1,
+ "posts": 2,
  "verifies": 1
 }
