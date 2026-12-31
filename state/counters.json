@@ -40,8 +40,16 @@
   {
    "price": 38,
    "route_text": "София ⇄ Пафос"
+  },
+  {
+   "price": 73,
+   "route_text": "Варна ⇄ Берлин"
+  },
+  {
+   "price": 84,
+   "route_text": "София ⇄ Стокхолм"
   }
  ],
- "posts": 10,
- "verifies": 6
+ "posts": 12,
+ "verifies": 8
 }
