@@ -5374,5 +5374,11 @@
 "kind": "flight",
 "text": "София ⇄ Неапол",
 "price": 30
+},
+{
+"t": "2026-12-31T15:12+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Memmingen",
+"price": 51
 }
 ]
