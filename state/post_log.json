@@ -5386,5 +5386,19 @@
 "kind": "flight",
 "text": "София ⇄ Будапеща",
 "price": 35
+},
+{
+"t": "2026-12-31T16:35+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 54.9,
+"short": null
+},
+{
+"t": "2026-12-31T16:35+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 30.64,
+"short": null
 }
 ]
