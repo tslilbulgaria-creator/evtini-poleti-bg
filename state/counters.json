@@ -8,8 +8,12 @@
   {
    "price": 132,
    "route_text": "Варна ⇄ Шарм ел Шейх"
+  },
+  {
+   "price": 67,
+   "route_text": "Варна ⇄ Франкфурт"
   }
  ],
- "posts": 2,
+ "posts": 3,
  "verifies": 1
 }
