@@ -1,59 +1,6 @@
 {
- "day": "2027-01-01",
- "deals": [
-  {
-   "price": 185,
-   "route_text": "Варна ⇄ Белград"
-  },
-  {
-   "price": 113,
-   "route_text": "Варна ⇄ Кишинев"
-  },
-  {
-   "price": 32,
-   "route_text": "София ⇄ Палермо"
-  },
-  {
-   "price": 36,
-   "route_text": "София ⇄ Рим"
-  },
-  {
-   "price": 58,
-   "route_text": "Варна ⇄ Франкфурт"
-  },
-  {
-   "price": 43,
-   "route_text": "София ⇄ Берлин"
-  },
-  {
-   "price": 103,
-   "route_text": "Варна ⇄ Ница"
-  },
-  {
-   "price": 47,
-   "route_text": "София ⇄ Лондон"
-  },
-  {
-   "price": 43,
-   "route_text": "Варна ⇄ Рим"
-  },
-  {
-   "price": 48,
-   "route_text": "Варна ⇄ Милано"
-  },
-  {
-   "price": 50,
-   "route_text": "София ⇄ Малта"
-  },
-  {
-   "price": 60,
-   "route_text": "София ⇄ Катания"
-  },
-  {
-   "price": 117,
-   "route_text": "Бургас ⇄ Рим"
-  }
- ],
- "posts": 13,
- "verifies": 8
+ "day": "2027-01-02",
+ "deals": [],
+ "posts": 0,
+ "verifies": 0
 }
