@@ -20,6 +20,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import trends
+
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "state"
 POSTED_FILE = STATE / "deals_posted.json"
@@ -37,11 +39,17 @@ FLIGHTS_CHANNEL = os.environ.get("TG_CHANNEL", "")
 DRY_RUN = bool(os.environ.get("DRY_RUN"))
 FB_PAGE_ID = os.environ.get("FB_DEALS_PAGE_ID") or "1554966147694456"
 FB_PAGE_TOKEN = os.environ.get("FB_DEALS_PAGE_TOKEN", "")
+# Telegram groups to share deals into: any group the bot is added to is picked up automatically,
+# plus ids/@usernames listed in TG_SHARE_CHATS (space separated).
+SHARE_FILE = STATE / "share_chats.json"
+SHARE_ENV = [c for c in os.environ.get("TG_SHARE_CHATS", "").split() if c]
+SHARE_PER_DAY = 4         # per group, best deals only, so groups do not see it as spam
+SHARE_MIN_DISCOUNT = 0.45
 
 MIN_DISCOUNT = 0.40       # only real discounts: at least 40% off
 MIN_PRICE = 10.0          # original price at least 10 EUR
 MIN_SAVING = 8.0          # save at least 8 EUR
-MAX_PER_RUN = 2
+MAX_PER_RUN = 2           # runs every ~35 min inside one long job (see deals.yml)
 MAX_PER_DAY = 12
 HOUR_START, HOUR_END = 8, 22
 TEASER_HOUR = 18          # daily teaser in the flights channel after this hour
@@ -191,7 +199,7 @@ def pick(products, posted, now):
         if prev and now - datetime.fromisoformat(prev["at"]) < timedelta(days=REPOST_AFTER_DAYS) \
                 and p["promo"] >= prev["promo"] * 0.95:
             continue
-        p["score"] = p["discount"] * math.log(1 + p["price"] - p["promo"])
+        p["score"] = p["discount"] * math.log(1 + p["price"] - p["promo"]) * trends.boost(p)
         good.append(p)
     good.sort(key=lambda p: p["score"], reverse=True)
     return good
@@ -302,12 +310,57 @@ def publish(p):
     cap = caption(p)
     if p["image"].startswith("http"):
         try:
-            tg("sendPhoto", {"chat_id": DEALS_CHANNEL, "photo": p["image"], "caption": cap, "parse_mode": "HTML"})
-            return
+            r = tg("sendPhoto", {"chat_id": DEALS_CHANNEL, "photo": p["image"], "caption": cap, "parse_mode": "HTML"})
+            return r["result"]["message_id"]
         except Exception as e:  # image URL rejected -> fall back to text
             log("photo failed, sending text:", e)
-    tg("sendMessage", {"chat_id": DEALS_CHANNEL, "text": cap, "parse_mode": "HTML",
-                       "disable_web_page_preview": "false"})
+    r = tg("sendMessage", {"chat_id": DEALS_CHANNEL, "text": cap, "parse_mode": "HTML",
+                           "disable_web_page_preview": "false"})
+    return r["result"]["message_id"]
+
+
+def share_chats():
+    """Groups to share into: saved list + new groups the bot was added to (from Telegram updates)."""
+    saved = load(SHARE_FILE, {})
+    try:
+        url = (f"https://api.telegram.org/bot{TG_BOT_TOKEN}/getUpdates"
+               "?allowed_updates=" + urllib.parse.quote(json.dumps(["message", "channel_post", "my_chat_member"])))
+        with urllib.request.urlopen(url, timeout=30) as r:
+            res = json.loads(r.read().decode())
+        for u in res.get("result", []):
+            m = u.get("my_chat_member") or {}
+            chat = m.get("chat") or {}
+            if chat.get("type") not in ("group", "supergroup"):
+                continue
+            status = (m.get("new_chat_member") or {}).get("status")
+            cid = str(chat["id"])
+            if status in ("member", "administrator"):
+                saved.setdefault(cid, {"title": chat.get("title"), "day": "", "count": 0})
+            elif status in ("left", "kicked", "restricted") and cid in saved:
+                saved.pop(cid)
+    except Exception as e:
+        log("share: updates failed:", e)
+    for c in SHARE_ENV:
+        saved.setdefault(c, {"title": c, "day": "", "count": 0})
+    return saved
+
+
+def share(msg_id, p, chats, today):
+    """Forward a strong deal from the channel into the groups (keeps the channel name on it)."""
+    if not msg_id or p["discount"] < SHARE_MIN_DISCOUNT and trends.boost(p) < 1.5:
+        return
+    for cid, info in list(chats.items()):
+        if info.get("day") != today:
+            info["day"], info["count"] = today, 0
+        if info["count"] >= SHARE_PER_DAY:
+            continue
+        try:
+            tg("forwardMessage", {"chat_id": cid, "from_chat_id": DEALS_CHANNEL, "message_id": msg_id})
+            info["count"] += 1
+        except Exception as e:
+            log("share failed", cid, info.get("title"), e)
+            if "kicked" in str(e) or "not found" in str(e) or "not a member" in str(e):
+                chats.pop(cid, None)
 
 
 def channel_link():
@@ -354,10 +407,16 @@ def run(debug=False):
         day = {"day": now.date().isoformat(), "count": 0, "posted": [], "teaser": False}
 
     if HOUR_START <= now.hour < HOUR_END and DEALS_CHANNEL:
+        trends.prepare(now)
+        chats = share_chats()
+        log(f"sharing into {len(chats)} groups")
         cands = pick(products, posted, now)
         log(f"{len(cands)} candidates after filters")
         used_adv = {d.get("adv") for d in day["posted"][-3:]}
-        cands.sort(key=lambda p: (p["adv"] in used_adv, -p["score"]))  # rotate shops
+        # rotate shops, but a strongly boosted deal (season / trend / shop that sells) can still win
+        cands.sort(key=lambda p: -p["score"] * (0.6 if p["adv"] in used_adv else 1.0))
+        for p in cands[:5]:
+            log(f"top: {p['adv']} −{round(p['discount']*100)}% {p['name'][:50]} score={p['score']:.2f} {p.get('why')}")
         # Pace posts over the day: by hour h we may have posted at most MAX_PER_DAY * share of the window,
         # so the channel does not use up the daily quota by early evening.
         elapsed = (now.hour - HOUR_START + 0.5) / (HOUR_END - HOUR_START)
@@ -374,8 +433,9 @@ def run(debug=False):
             p["short"] = shorten(p["link"], stats=True)  # one tracked link for Telegram + Facebook
             try:
                 if not DRY_RUN:
-                    publish(p)
+                    msg_id = publish(p)
                     publish_facebook(p)
+                    share(msg_id, p, chats, now.date().isoformat())
             except Exception as e:
                 log("publish failed:", e)
                 continue
@@ -387,6 +447,8 @@ def run(debug=False):
             day["count"] += 1
             day["posted"].append({k: p[k] for k in ("adv", "name", "promo", "discount", "currency")})
             log_post("deal", p["adv"], p["promo"], p["short"] if "is.gd/" in p["short"] else None)
+        if not DRY_RUN:
+            save(SHARE_FILE, chats)
 
     if not day["teaser"] and now.hour >= TEASER_HOUR and FLIGHTS_CHANNEL and not DRY_RUN:
         try:
