@@ -44,8 +44,12 @@
   {
    "price": 50,
    "route_text": "София ⇄ Малта"
+  },
+  {
+   "price": 60,
+   "route_text": "София ⇄ Катания"
   }
  ],
- "posts": 11,
+ "posts": 12,
  "verifies": 8
 }
