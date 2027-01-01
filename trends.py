@@ -198,16 +198,16 @@ def refresh_sales(now):
             page += 1
         # commissions name the shop by id only: translate ids to shop names via the advertisers list
         try:
-            adv = _ps("affiliate-advertisers", {"page": 1})
-            print("advertisers sample:", str(adv)[:500])
-            res = adv.get("result") or {}
-            rows = res if isinstance(res, list) else (res.get("advertisers") or list(res.values()))
             names = {}
-            for a in rows if isinstance(rows, list) else []:
-                if isinstance(a, dict):
-                    aid = str(a.get("id") or a.get("advertiser_id") or "")
-                    nm = str(a.get("url") or a.get("website") or a.get("name") or "").lower()
-                    names[aid] = re.sub(r"^https?://(www\.)?", "", nm).strip("/")
+            for page in range(1, 6):
+                res = (_ps("affiliate-advertisers", {"page": page}).get("result") or {})
+                rows = list(res.values()) if isinstance(res, dict) else res
+                rows = [a for a in rows if isinstance(a, dict) and a.get("id")]
+                for a in rows:
+                    nm = str(a.get("url") or a.get("name") or "").lower()
+                    names[str(a["id"])] = re.sub(r"^https?://(www\.)?", "", nm).strip("/")
+                if not rows or all(k in names for k in shops):
+                    break
             shops = {names.get(k, k) or k: v for k, v in shops.items()}
         except Exception as e:
             print("advertiser names failed:", e)
