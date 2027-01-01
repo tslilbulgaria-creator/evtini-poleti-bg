@@ -1,6 +1,15 @@
 {
  "day": "2027-01-01",
- "deals": [],
- "posts": 0,
- "verifies": 0
+ "deals": [
+  {
+   "price": 185,
+   "route_text": "Варна ⇄ Белград"
+  },
+  {
+   "price": 113,
+   "route_text": "Варна ⇄ Кишинев"
+  }
+ ],
+ "posts": 2,
+ "verifies": 3
 }
