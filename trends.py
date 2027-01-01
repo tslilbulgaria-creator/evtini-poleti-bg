@@ -199,6 +199,7 @@ def refresh_sales(now):
         # commissions name the shop by id only: translate ids to shop names via the advertisers list
         try:
             adv = _ps("affiliate-advertisers", {"page": 1})
+            print("advertisers sample:", str(adv)[:500])
             res = adv.get("result") or {}
             rows = res if isinstance(res, list) else (res.get("advertisers") or list(res.values()))
             names = {}
