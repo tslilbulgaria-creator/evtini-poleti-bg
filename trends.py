@@ -196,6 +196,20 @@ def refresh_sales(now):
             if page >= pages or not items:
                 break
             page += 1
+        # commissions name the shop by id only: translate ids to shop names via the advertisers list
+        try:
+            adv = _ps("affiliate-advertisers", {"page": 1})
+            res = adv.get("result") or {}
+            rows = res if isinstance(res, list) else (res.get("advertisers") or list(res.values()))
+            names = {}
+            for a in rows if isinstance(rows, list) else []:
+                if isinstance(a, dict):
+                    aid = str(a.get("id") or a.get("advertiser_id") or "")
+                    nm = str(a.get("url") or a.get("website") or a.get("name") or "").lower()
+                    names[aid] = re.sub(r"^https?://(www\.)?", "", nm).strip("/")
+            shops = {names.get(k, k) or k: v for k, v in shops.items()}
+        except Exception as e:
+            print("advertiser names failed:", e)
         data = {"at": now.isoformat(), "shops": shops, "words": words}
         _save(SALES_FILE, data)
     except Exception as e:
@@ -244,7 +258,8 @@ def boost(p):
             break
     sales = _cache.get("sales", {})
     shop = (p.get("adv") or "").lower()
-    n = sales.get("shops", {}).get(shop, 0)
+    root = shop.split(".")[0]
+    n = sum(v for k, v in sales.get("shops", {}).items() if k == shop or (root and root in k))
     b += SHOP_BOOST.get(shop, 0) + min(0.6, 0.15 * n)
     sold_words = sales.get("words", {})
     if sold_words and any(wd[:7] in sold_words for wd in re.findall(r"[а-яa-z]{5,}", t)):
