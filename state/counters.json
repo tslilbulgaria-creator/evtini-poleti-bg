@@ -48,8 +48,12 @@
   {
    "price": 60,
    "route_text": "София ⇄ Катания"
+  },
+  {
+   "price": 117,
+   "route_text": "Бургас ⇄ Рим"
   }
  ],
- "posts": 12,
+ "posts": 13,
  "verifies": 8
 }
