@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 3,
+ "count": 4,
  "posted": [
   {
    "adv": "obui.bg",
@@ -21,6 +21,13 @@
    "name": "Сешоар за стилизиране, Dreame AMF18A, Airstyle Pro, кафяв",
    "promo": 225.0,
    "discount": 0.436,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Котел за готвене Kinghoff KH 2241, Ловджийски, 4 литра, Емайлиран, Черен",
+   "promo": 47.99,
+   "discount": 0.53,
    "currency": "EUR"
   }
  ],

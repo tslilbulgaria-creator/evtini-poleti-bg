@@ -5571,5 +5571,12 @@
 "kind": "flight",
 "text": "София ⇄ Ларнака",
 "price": 40
+},
+{
+"t": "2027-01-02T12:30+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 47.99,
+"short": null
 }
 ]
