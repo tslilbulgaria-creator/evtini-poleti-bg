@@ -5591,5 +5591,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Хамбург",
 "price": 63
+},
+{
+"t": "2027-01-02T14:16+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 43.9,
+"short": null
 }
 ]

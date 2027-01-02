@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 5,
+ "count": 6,
  "posted": [
   {
    "adv": "obui.bg",
@@ -35,6 +35,13 @@
    "name": "Дамски боти челси от естествена кожа с пух Bosido Classic Black",
    "promo": 30.64,
    "discount": 0.592,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
+   "promo": 43.9,
+   "discount": 0.561,
    "currency": "EUR"
   }
  ],
