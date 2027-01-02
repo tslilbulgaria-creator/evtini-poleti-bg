@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 9,
+ "count": 10,
  "posted": [
   {
    "adv": "obui.bg",
@@ -64,7 +64,14 @@
    "promo": 30.64,
    "discount": 0.589,
    "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Газова печка Termomax TR42G, 4200W, 3 степени, Керамични пити ODS сензор, До 40 кв.м, Черен",
+   "promo": 69.9,
+   "discount": 0.543,
+   "currency": "EUR"
   }
  ],
- "teaser": false
+ "teaser": true
 }

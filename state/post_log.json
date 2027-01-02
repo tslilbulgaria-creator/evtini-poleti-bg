@@ -5655,5 +5655,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Берлин",
 "price": 83
+},
+{
+"t": "2027-01-02T19:26+02:00",
+"kind": "deal",
+"text": "technomani.bg",
+"price": 69.9,
+"short": null
 }
 ]
