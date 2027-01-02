@@ -5630,5 +5630,11 @@
 "kind": "flight",
 "text": "София ⇄ Неапол",
 "price": 35
+},
+{
+"t": "2027-01-02T17:00+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Memmingen",
+"price": 53
 }
 ]
