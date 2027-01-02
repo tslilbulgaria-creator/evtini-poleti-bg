@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 2,
+ "count": 3,
  "posted": [
   {
    "adv": "obui.bg",
@@ -14,6 +14,13 @@
    "name": "Магическо одеяло, светещо в тъмното Rila Crafts",
    "promo": 2.9,
    "discount": 0.854,
+   "currency": "EUR"
+  },
+  {
+   "adv": "airtrade.bg",
+   "name": "Сешоар за стилизиране, Dreame AMF18A, Airstyle Pro, кафяв",
+   "promo": 225.0,
+   "discount": 0.436,
    "currency": "EUR"
   }
  ],
