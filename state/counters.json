@@ -1,6 +1,11 @@
 {
  "day": "2027-01-02",
- "deals": [],
- "posts": 0,
- "verifies": 0
+ "deals": [
+  {
+   "price": 31,
+   "route_text": "София ⇄ Милано"
+  }
+ ],
+ "posts": 1,
+ "verifies": 2
 }
