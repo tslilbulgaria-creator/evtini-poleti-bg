@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 6,
+ "count": 7,
  "posted": [
   {
    "adv": "obui.bg",
@@ -42,6 +42,13 @@
    "name": "Керамична печка Muhler MCW-2035, 2000W, 3 степени, LED дисплей, Таймер, Дистанционно, Бял",
    "promo": 43.9,
    "discount": 0.561,
+   "currency": "EUR"
+  },
+  {
+   "adv": "robopolis.bg",
+   "name": "Braava jet m6 – роботизирана подомиячка бяла",
+   "promo": 399.0,
+   "discount": 0.421,
    "currency": "EUR"
   }
  ],
