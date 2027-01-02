@@ -5546,5 +5546,11 @@
 "text": "technomani.bg",
 "price": 2.9,
 "short": null
+},
+{
+"t": "2027-01-02T09:46+02:00",
+"kind": "flight",
+"text": "Варна ⇄ Дортмунд",
+"price": 59
 }
 ]
