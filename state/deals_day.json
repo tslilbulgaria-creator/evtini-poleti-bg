@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 7,
+ "count": 8,
  "posted": [
   {
    "adv": "obui.bg",
@@ -49,6 +49,13 @@
    "name": "Braava jet m6 – роботизирана подомиячка бяла",
    "promo": 399.0,
    "discount": 0.421,
+   "currency": "EUR"
+  },
+  {
+   "adv": "alleop.bg",
+   "name": "Готварска печка с керамичен плот Oliver Voltz OV51441E45, 4300 W, 45L, 90-230C, Вентилатор, Осветление, Черен",
+   "promo": 134.99,
+   "discount": 0.4,
    "currency": "EUR"
   }
  ],

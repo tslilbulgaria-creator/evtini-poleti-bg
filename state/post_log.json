@@ -5617,5 +5617,12 @@
 "text": "robopolis.bg",
 "price": 399.0,
 "short": null
+},
+{
+"t": "2027-01-02T16:02+02:00",
+"kind": "deal",
+"text": "alleop.bg",
+"price": 134.99,
+"short": null
 }
 ]
