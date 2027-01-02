@@ -5598,5 +5598,11 @@
 "text": "technomani.bg",
 "price": 43.9,
 "short": null
+},
+{
+"t": "2027-01-02T14:23+02:00",
+"kind": "flight",
+"text": "София ⇄ Бари",
+"price": 30
 }
 ]
