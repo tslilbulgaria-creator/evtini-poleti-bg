@@ -5643,5 +5643,11 @@
 "text": "obui.bg",
 "price": 30.64,
 "short": null
+},
+{
+"t": "2027-01-02T17:26+02:00",
+"kind": "flight",
+"text": "София ⇄ Memmingen",
+"price": 41
 }
 ]
