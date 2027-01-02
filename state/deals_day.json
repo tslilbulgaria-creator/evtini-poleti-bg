@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 8,
+ "count": 9,
  "posted": [
   {
    "adv": "obui.bg",
@@ -56,6 +56,13 @@
    "name": "Готварска печка с керамичен плот Oliver Voltz OV51441E45, 4300 W, 45L, 90-230C, Вентилатор, Осветление, Черен",
    "promo": 134.99,
    "discount": 0.4,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти от естествена кожа с пух Bosido Classic Grey",
+   "promo": 30.64,
+   "discount": 0.589,
    "currency": "EUR"
   }
  ],

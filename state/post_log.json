@@ -5636,5 +5636,12 @@
 "kind": "flight",
 "text": "Варна ⇄ Memmingen",
 "price": 53
+},
+{
+"t": "2027-01-02T17:12+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 30.64,
+"short": null
 }
 ]
