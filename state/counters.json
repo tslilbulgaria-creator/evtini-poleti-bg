@@ -16,8 +16,12 @@
   {
    "price": 40,
    "route_text": "София ⇄ Ларнака"
+  },
+  {
+   "price": 63,
+   "route_text": "Варна ⇄ Хамбург"
   }
  ],
- "posts": 4,
+ "posts": 5,
  "verifies": 2
 }
