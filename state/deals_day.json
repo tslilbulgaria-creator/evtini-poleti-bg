@@ -1,12 +1,19 @@
 {
  "day": "2027-01-02",
- "count": 1,
+ "count": 2,
  "posted": [
   {
    "adv": "obui.bg",
    "name": "Мъжки боти от естествена кожа ST.FLY SPACE MAN 11 4109 Beige",
    "promo": 30.64,
    "discount": 0.745,
+   "currency": "EUR"
+  },
+  {
+   "adv": "technomani.bg",
+   "name": "Магическо одеяло, светещо в тъмното Rila Crafts",
+   "promo": 2.9,
+   "discount": 0.854,
    "currency": "EUR"
   }
  ],
