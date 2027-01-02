@@ -5624,5 +5624,11 @@
 "text": "alleop.bg",
 "price": 134.99,
 "short": null
+},
+{
+"t": "2027-01-02T16:09+02:00",
+"kind": "flight",
+"text": "София ⇄ Неапол",
+"price": 35
 }
 ]
