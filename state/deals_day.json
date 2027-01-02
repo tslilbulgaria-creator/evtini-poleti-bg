@@ -1,6 +1,14 @@
 {
  "day": "2027-01-02",
- "count": 0,
- "posted": [],
+ "count": 1,
+ "posted": [
+  {
+   "adv": "obui.bg",
+   "name": "Мъжки боти от естествена кожа ST.FLY SPACE MAN 11 4109 Beige",
+   "promo": 30.64,
+   "discount": 0.745,
+   "currency": "EUR"
+  }
+ ],
  "teaser": false
 }

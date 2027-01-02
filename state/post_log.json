@@ -5526,5 +5526,12 @@
 "kind": "flight",
 "text": "Бургас ⇄ Рим",
 "price": 117
+},
+{
+"t": "2027-01-02T08:29+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 30.64,
+"short": null
 }
 ]
