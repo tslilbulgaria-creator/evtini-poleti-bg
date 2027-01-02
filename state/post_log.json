@@ -5578,5 +5578,12 @@
 "text": "alleop.bg",
 "price": 47.99,
 "short": null
+},
+{
+"t": "2027-01-02T13:06+02:00",
+"kind": "deal",
+"text": "obui.bg",
+"price": 30.64,
+"short": null
 }
 ]

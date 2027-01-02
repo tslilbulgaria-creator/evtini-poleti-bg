@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 4,
+ "count": 5,
  "posted": [
   {
    "adv": "obui.bg",
@@ -28,6 +28,13 @@
    "name": "Котел за готвене Kinghoff KH 2241, Ловджийски, 4 литра, Емайлиран, Черен",
    "promo": 47.99,
    "discount": 0.53,
+   "currency": "EUR"
+  },
+  {
+   "adv": "obui.bg",
+   "name": "Дамски боти челси от естествена кожа с пух Bosido Classic Black",
+   "promo": 30.64,
+   "discount": 0.592,
    "currency": "EUR"
   }
  ],
